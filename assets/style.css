@@ -308,3 +308,14 @@ html,body{overflow-x:clip}
 .nav{-webkit-backdrop-filter:none;backdrop-filter:none;transform:translateZ(0)}
 main,section{max-width:100%}
 .partenaires{overflow:hidden;padding:56px 0}
+
+/* Lien depuis la carte de l'accueil */
+.offre .lien-detail{display:inline-flex;align-items:center;gap:6px;margin-top:20px;font-size:14px;font-weight:500;color:var(--vision)}
+.offre .lien-detail .ico{width:18px;height:18px;transition:transform .15s}
+.offre .lien-detail:hover .ico{transform:translateX(3px)}
+
+/* v12 — deux boutons de veille */
+.demo-btns{display:flex;flex-direction:column;gap:10px;align-items:stretch}
+.demo .demo-btns .btn{align-self:stretch;justify-content:center;text-align:center}
+.btn-secondaire.violet{color:var(--elan);border-color:var(--elan)}
+.btn-secondaire.violet:hover{background:rgba(109,47,247,.06)}

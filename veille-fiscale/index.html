@@ -1,0 +1,734 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Veille Fiscalité · Comptabilité · Audit — Air Digital Vision</title>
+<meta name="claude:search" content="Tableau de veille réglementaire en fiscalité, comptabilité et audit, mis à jour chaque matin à partir de sources officielles. On y recherche, filtre et met de côté les publications, et on compare des outils de veille open source et payants. Page claire avec une bannière bleu nuit, des cartes et des encarts partenaires étiquetés.">
+<meta name="description" content="Chaque matin, les publications officielles en fiscalité, comptabilité et audit, triées et résumées par Air Digital Vision.">
+<meta name="theme-color" content="#010C1F">
+<meta property="og:title" content="Veille Fiscalité · Comptabilité · Audit — Air Digital Vision">
+<meta property="og:description" content="Les publications officielles du jour, triées pour les cabinets, TPE et institutions.">
+<meta property="og:image" content="logo-adv-nuit.png">
+<link rel="icon" type="image/png" href="favicon.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Montserrat:wght@500;600&family=Rajdhani:wght@600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --vision:#0259F5; --elan:#6D2FF7; --signal:#25BBFD;
+  --nuit:#010C1F; --marine:#000D3A; --ardoise:#575962;
+  --air:#FBFBFB; --blanc:#FFFFFF;
+  --line:#E6E8EE; --line-soft:#EEF0F5; --tint:#F2F6FF;
+  --grad:linear-gradient(45deg,#25BBFD 0%,#0259F5 50%,#6D2FF7 100%);
+  --shadow:0 1px 2px rgba(0,13,58,.04),0 4px 16px rgba(0,13,58,.06);
+  --shadow-h:0 2px 4px rgba(0,13,58,.06),0 12px 32px rgba(0,13,58,.10);
+  --r:8px; --r-lg:16px;
+  --f-title:"Rajdhani",Arial,sans-serif; --f-text:"Inter",Arial,sans-serif; --f-label:"Montserrat",Arial,sans-serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:88px}
+body{margin:0;background:var(--air);color:var(--marine);font:400 16px/1.6 var(--f-text);-webkit-font-smoothing:antialiased}
+img{max-width:100%;display:block}
+a{color:var(--vision)}
+button,input,select{font:inherit;color:inherit}
+:focus-visible{outline:2px solid var(--vision);outline-offset:2px;border-radius:4px}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.wrap{max-width:1200px;margin:0 auto;padding:0 24px}
+@media(min-width:1024px){.wrap{padding:0 64px}}
+.label{font:500 12px/1.4 var(--f-label);text-transform:uppercase;letter-spacing:.15em;color:var(--vision)}
+h1,h2,h3{font-family:var(--f-title);margin:0;color:var(--marine)}
+h1{font-weight:700;font-size:32px;line-height:1.2}
+h2{font-weight:600;font-size:26px;line-height:1.25}
+h3{font-weight:600;font-size:20px;line-height:1.3}
+@media(min-width:768px){h1{font-size:44px}h2{font-size:32px}h3{font-size:22px}}
+.rule{height:2px;width:56px;background:var(--grad);border-radius:2px;margin:12px 0 0}
+
+/* Boutons (charte : principal Bleu Vision, secondaire contour) */
+.btn{display:inline-flex;align-items:center;gap:8px;border-radius:var(--r);padding:10px 18px;font-weight:500;font-size:15px;text-decoration:none;border:1.5px solid transparent;cursor:pointer;transition:transform .15s,box-shadow .15s,background .15s}
+.btn-primary{background:var(--vision);color:#fff}
+.btn-primary:hover{background:#0149cc}
+.btn-cta{background:var(--grad);color:#fff;box-shadow:0 6px 18px rgba(2,89,245,.28)}
+.btn-cta:hover{transform:translateY(-1px);box-shadow:0 10px 24px rgba(109,47,247,.32)}
+.btn-ghost{border-color:var(--vision);color:var(--vision);background:transparent}
+.btn-ghost:hover{background:var(--tint)}
+.btn-ghost-dark{border-color:rgba(255,255,255,.35);color:#fff}
+.btn-ghost-dark:hover{background:rgba(255,255,255,.08)}
+.btn svg{width:18px;height:18px}
+
+/* En-tête */
+.topbar{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.92);backdrop-filter:saturate(1.4) blur(10px);border-bottom:1px solid var(--line)}
+.topbar .wrap{display:flex;align-items:center;gap:24px;height:72px}
+.brand img{height:52px;width:auto}
+.nav{display:none;gap:4px;margin-left:auto}
+.nav a{color:var(--marine);text-decoration:none;font-size:15px;font-weight:500;padding:8px 12px;border-radius:var(--r)}
+.nav a:hover,.nav a[aria-current="true"]{color:var(--vision);background:var(--tint)}
+.topbar .btn{margin-left:auto}
+@media(min-width:900px){.nav{display:flex}.topbar .btn{margin-left:8px}}
+@media(max-width:520px){.topbar .btn span{display:none}.brand img{height:38px}}
+
+/* Héros nuit */
+.hero{position:relative;background:var(--nuit);color:#fff;overflow:hidden;padding:56px 0 120px}
+.hero .label{color:var(--signal)}
+.hero h1{color:#fff;margin-top:14px;max-width:20ch}
+.hero h1 em{font-style:normal;background:linear-gradient(90deg,#25BBFD,#8f6bff);-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero p.lead{color:rgba(255,255,255,.78);max-width:58ch;margin:16px 0 28px;font-size:17px}
+.hero-actions{display:flex;flex-wrap:wrap;gap:12px}
+.hero-grid{display:grid;gap:40px;position:relative;z-index:2}
+@media(min-width:960px){.hero-grid{grid-template-columns:1.25fr .9fr;align-items:center}}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.1);border-radius:var(--r-lg);overflow:hidden}
+.stat{background:rgba(1,12,31,.85);padding:20px 16px}
+.stat b{display:block;font:700 34px/1 var(--f-title);color:#fff}
+.stat span{display:block;margin-top:6px;font-size:13px;color:rgba(255,255,255,.65);line-height:1.4}
+.stats-note{grid-column:1/-1;background:rgba(1,12,31,.85);padding:12px 16px;font-size:13px;color:rgba(255,255,255,.7);display:flex;align-items:center;gap:8px}
+.pulse{width:8px;height:8px;border-radius:50%;background:var(--signal);box-shadow:0 0 0 0 rgba(37,187,253,.6);animation:pulse 2s infinite}
+@keyframes pulse{70%{box-shadow:0 0 0 10px rgba(37,187,253,0)}100%{box-shadow:0 0 0 0 rgba(37,187,253,0)}}
+.wave{position:absolute;left:0;right:0;bottom:0;height:150px;z-index:1;pointer-events:none;opacity:.9}
+
+/* Barre d'outils de veille */
+.toolbar{position:relative;z-index:40;background:var(--air);padding:16px 0 12px;margin-top:-44px}
+.toolbar-inner{background:#fff;border:1px solid var(--line);border-radius:var(--r-lg);box-shadow:var(--shadow);padding:12px;display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+.search{position:relative;flex:1 1 280px}
+.search svg{position:absolute;left:12px;top:50%;transform:translateY(-50%);width:18px;height:18px;color:var(--ardoise)}
+.search input{width:100%;border:1px solid var(--line);background:var(--air);border-radius:var(--r);padding:10px 40px 10px 40px;font-size:15px;outline:none;transition:border .15s,background .15s}
+.search input:focus{border-color:var(--vision);background:#fff}
+.search kbd{position:absolute;right:10px;top:50%;transform:translateY(-50%);font:500 11px var(--f-label);color:var(--ardoise);border:1px solid var(--line);border-radius:4px;padding:2px 6px;background:#fff}
+.chips{display:flex;gap:6px;flex-wrap:wrap}
+.chip{border:1px solid var(--line);background:#fff;border-radius:999px;padding:7px 14px;font-size:14px;font-weight:500;cursor:pointer;display:inline-flex;align-items:center;gap:6px;transition:all .15s}
+.chip:hover{border-color:var(--vision);color:var(--vision)}
+.chip[aria-pressed="true"]{background:var(--marine);border-color:var(--marine);color:#fff}
+.chip .n{font:600 11px var(--f-label);background:var(--line-soft);color:var(--ardoise);border-radius:999px;padding:1px 7px}
+.chip[aria-pressed="true"] .n{background:rgba(255,255,255,.18);color:#fff}
+.sort{border:1px solid var(--line);border-radius:var(--r);padding:8px 10px;background:#fff;font-size:14px;cursor:pointer}
+
+/* Disposition principale */
+.main{display:grid;grid-template-columns:minmax(0,1fr);gap:32px;padding-top:16px;padding-bottom:72px}
+.main>main,.aside{min-width:0}
+@media(min-width:1024px){.main{grid-template-columns:minmax(0,1fr) 320px}}
+.feed-head{display:flex;justify-content:space-between;align-items:baseline;gap:12px;margin:8px 0 16px}
+.feed-head p{margin:0;color:var(--ardoise);font-size:14px}
+.feed{display:grid;grid-template-columns:minmax(0,1fr);gap:16px}
+@media(min-width:720px){.feed{grid-template-columns:repeat(2,minmax(0,1fr))}}
+
+/* Cartes article */
+.card{background:#fff;border:1px solid var(--line);border-radius:var(--r-lg);padding:20px;box-shadow:var(--shadow);display:flex;flex-direction:column;gap:10px;transition:box-shadow .2s,transform .2s,border-color .2s;position:relative}
+.card:hover{box-shadow:var(--shadow-h);transform:translateY(-2px);border-color:#d6dcf0}
+.card-top{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.tag{font:500 11px/1 var(--f-label);letter-spacing:.12em;text-transform:uppercase;padding:6px 8px;border-radius:6px}
+.tag-Fiscalité{background:#EAF1FF;color:var(--vision)}
+.tag-Comptabilité{background:#F1EBFF;color:var(--elan)}
+.tag-Audit{background:#E6F6FF;color:#0369a1}
+.tag-default{background:var(--line-soft);color:var(--ardoise)}
+.new{font:600 11px/1 var(--f-label);letter-spacing:.08em;color:#fff;background:var(--grad);padding:5px 8px;border-radius:6px}
+.date{margin-left:auto;font-size:13px;color:var(--ardoise);white-space:nowrap}
+.card h3{font-size:20px;line-height:1.3}
+.card h3 a{color:var(--marine);text-decoration:none;background-image:linear-gradient(var(--vision),var(--vision));background-size:0 1.5px;background-repeat:no-repeat;background-position:0 100%;transition:background-size .25s,color .15s}
+.card h3 a:hover{color:var(--vision);background-size:100% 1.5px}
+.card h3 a::after{content:"";position:absolute;inset:0;border-radius:var(--r-lg)}
+.card p{margin:0;font-size:14px;color:var(--ardoise);display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.card-foot{margin-top:auto;padding-top:12px;border-top:1px solid var(--line-soft);display:flex;align-items:center;gap:8px}
+.src{font-size:13px;color:var(--ardoise);display:flex;align-items:center;gap:6px;min-width:0}
+.src span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.src::before{content:"";flex:none;width:6px;height:6px;border-radius:1px;background:var(--vision);box-shadow:4px 4px 0 -1px var(--signal)}
+.icon-btn{position:relative;z-index:2;flex:none;width:34px;height:34px;display:grid;place-items:center;border-radius:var(--r);border:1px solid transparent;background:transparent;color:var(--ardoise);cursor:pointer;transition:all .15s}
+.icon-btn:first-of-type{margin-left:auto}
+.icon-btn:hover{background:var(--tint);color:var(--vision)}
+.icon-btn[aria-pressed="true"]{color:var(--elan)}
+.icon-btn[aria-pressed="true"] svg{fill:currentColor}
+.icon-btn svg{width:18px;height:18px}
+mark{background:#DDE8FF;color:inherit;border-radius:3px;padding:0 2px}
+
+/* Encart sponsorisé dans le fil : natif mais identifiable */
+.sponso{background:linear-gradient(#fff,#fff) padding-box,linear-gradient(45deg,rgba(37,187,253,.5),rgba(2,89,245,.35),rgba(109,47,247,.5)) border-box;border:1px solid transparent}
+.sponso .ad-label{font:500 11px/1 var(--f-label);letter-spacing:.12em;text-transform:uppercase;color:var(--ardoise);display:flex;align-items:center;gap:6px}
+.sponso .ad-label::before{content:"";flex:none;width:14px;height:14px;border-radius:4px;background:url(favicon.png) center/cover}
+.sponso .ad-label.dmc::before{background:var(--marine)}
+.sponso h3 a{color:var(--marine)}
+.sponso p{-webkit-line-clamp:unset;display:block}
+.sponso .card-top{flex-wrap:nowrap}
+.sponso .go{position:relative;z-index:2;font-size:14px;font-weight:600;color:var(--vision);text-decoration:none;display:inline-flex;align-items:center;gap:6px;margin-top:auto}
+.sponso .go:hover{gap:10px}
+.sponso .why{position:relative;z-index:2;margin-left:auto;white-space:nowrap;flex:none;border:0;background:none;font-size:12px;color:var(--ardoise);cursor:pointer;text-decoration:underline dotted}
+
+/* États */
+.empty{grid-column:1/-1;text-align:center;padding:48px 24px;background:#fff;border:1px dashed var(--line);border-radius:var(--r-lg);color:var(--ardoise)}
+.empty h3{margin-bottom:6px}
+.skel{height:190px;border-radius:var(--r-lg);background:linear-gradient(90deg,#f0f2f7 25%,#f8f9fc 50%,#f0f2f7 75%);background-size:200% 100%;animation:sk 1.2s infinite}
+@keyframes sk{to{background-position:-200% 0}}
+
+/* Colonne latérale */
+.aside{display:flex;flex-direction:column;gap:16px}
+@media(min-width:1024px){.aside{position:sticky;top:176px;align-self:start}}
+.panel{background:#fff;border:1px solid var(--line);border-radius:var(--r-lg);padding:20px;box-shadow:var(--shadow)}
+.panel h3{font-size:19px;margin:6px 0 10px}
+.steps{list-style:none;margin:0;padding:0;display:grid;gap:12px;counter-reset:s}
+.steps li{display:grid;grid-template-columns:28px 1fr;gap:10px;font-size:14px;color:var(--ardoise);counter-increment:s}
+.steps li::before{content:counter(s);width:28px;height:28px;border-radius:8px;display:grid;place-items:center;background:var(--tint);color:var(--vision);font:700 15px var(--f-title)}
+.steps b{color:var(--marine);font-weight:600;display:block}
+.subscribe{background:var(--nuit);color:#fff;border:0;position:relative;overflow:hidden}
+.subscribe .label{color:var(--signal)}
+.subscribe h3{color:#fff}
+.subscribe p{color:rgba(255,255,255,.72);font-size:14px;margin:0 0 16px}
+.subscribe .btn{width:100%;justify-content:center}
+.side-ad{border-style:dashed}
+.side-ad .ad-label{font:500 11px/1 var(--f-label);letter-spacing:.12em;text-transform:uppercase;color:var(--ardoise)}
+.side-ad p{font-size:14px;color:var(--ardoise);margin:0 0 12px}
+.side-ad a{font-size:14px;font-weight:600;text-decoration:none}
+.srclist{list-style:none;margin:0;padding:0;font-size:14px}
+.srclist li{display:flex;justify-content:space-between;gap:8px;padding:8px 0;border-bottom:1px solid var(--line-soft);color:var(--ardoise)}
+.srclist li:last-child{border:0}
+.srclist b{color:var(--marine);font-weight:500}
+
+
+/* Bandeau partenaires */
+.partners{padding:8px 0 56px}
+.partners .ad-label{font:500 11px/1 var(--f-label);letter-spacing:.12em;text-transform:uppercase;color:var(--ardoise);display:block;margin-bottom:12px}
+.pgrid{display:grid;gap:16px;grid-template-columns:minmax(0,1fr)}
+@media(min-width:860px){.pgrid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.pcard{border-radius:var(--r-lg);padding:28px;display:flex;flex-direction:column;gap:10px;position:relative;overflow:hidden;border:1px solid var(--line);background:#fff;box-shadow:var(--shadow);transition:transform .2s,box-shadow .2s}
+.pcard:hover{transform:translateY(-2px);box-shadow:var(--shadow-h)}
+.pcard .tagl{font:500 11px/1 var(--f-label);letter-spacing:.12em;text-transform:uppercase;color:var(--ardoise)}
+.pcard h3{font-size:28px}
+.pcard .sub{font:500 13px var(--f-label);letter-spacing:.06em;color:var(--vision)}
+.pcard p{margin:0;color:var(--ardoise);font-size:15px;max-width:46ch}
+.pcard .btn{align-self:flex-start;margin-top:8px}
+.pcard.nuit{background:var(--nuit);border-color:var(--nuit)}
+.pcard.nuit h3{color:#fff}.pcard.nuit p{color:rgba(255,255,255,.75)}.pcard.nuit .sub{color:var(--signal)}.pcard.nuit .tagl{color:rgba(255,255,255,.55)}
+.pcard.nuit::after{content:"";position:absolute;right:-30px;bottom:-30px;width:150px;height:150px;background:url(favicon.png) center/cover;opacity:.12;border-radius:28px;transform:rotate(-12deg)}
+.pcard.clair::after{content:"";position:absolute;right:0;top:0;bottom:0;width:6px;background:var(--grad)}
+.side-ads{display:grid;gap:16px}
+/* Section outils */
+.section{padding:80px 0;border-top:1px solid var(--line)}
+.section-head{max-width:680px;margin-bottom:32px}
+.section-head p{color:var(--ardoise);margin:16px 0 0}
+.seg{display:inline-flex;background:#fff;border:1px solid var(--line);border-radius:999px;padding:4px;gap:2px}
+.seg button{border:0;background:transparent;padding:8px 16px;border-radius:999px;font-size:14px;font-weight:500;cursor:pointer;color:var(--ardoise)}
+.seg button[aria-pressed="true"]{background:var(--vision);color:#fff}
+.tools-ctrl{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin-bottom:24px}
+.tools{display:grid;gap:16px}
+@media(min-width:640px){.tools{grid-template-columns:1fr 1fr}}
+@media(min-width:1024px){.tools{grid-template-columns:repeat(3,1fr)}}
+.tool{background:#fff;border:1px solid var(--line);border-radius:var(--r-lg);padding:20px;display:flex;flex-direction:column;gap:10px;box-shadow:var(--shadow);transition:box-shadow .2s,transform .2s}
+.tool:hover{box-shadow:var(--shadow-h);transform:translateY(-2px)}
+.tool-head{display:flex;align-items:center;justify-content:space-between;gap:8px}
+.tool h3{font-size:22px}
+.kind{font:500 11px/1 var(--f-label);letter-spacing:.1em;text-transform:uppercase;padding:6px 8px;border-radius:6px;white-space:nowrap}
+.kind-open{background:#E7F8EF;color:#0f7a43}
+.kind-payant{background:#F1EBFF;color:var(--elan)}
+.tool .model{font-size:13px;color:var(--ardoise)}
+.tool p{margin:0;font-size:14px;color:var(--marine)}
+.tool .ideal{font-size:13px;color:var(--ardoise);background:var(--air);border-radius:var(--r);padding:10px 12px;border-left:2px solid var(--signal)}
+.tool .needs{display:flex;flex-wrap:wrap;gap:6px}
+.tool .needs span{font-size:12px;color:var(--ardoise);border:1px solid var(--line);border-radius:999px;padding:2px 10px}
+.tool a.more{margin-top:auto;font-size:14px;font-weight:600;text-decoration:none;display:inline-flex;gap:6px;align-items:center}
+.tool-feature{background:var(--nuit);color:#fff;border:0;position:relative;overflow:hidden}
+.tool-feature h3{color:#fff}
+.tool-feature p{color:rgba(255,255,255,.8)}
+.tool-feature .ad-label{font:500 11px/1 var(--f-label);letter-spacing:.12em;text-transform:uppercase;color:var(--signal)}
+.tool-feature .btn{align-self:flex-start;margin-top:auto}
+.tool-feature::after{content:"";position:absolute;right:-40px;bottom:-40px;width:160px;height:160px;background:url(favicon.png) center/cover;opacity:.08;border-radius:32px;transform:rotate(-12deg)}
+.legend{font-size:13px;color:var(--ardoise);margin-top:20px}
+
+/* Pile conseillée */
+.stack{display:grid;gap:16px;margin-top:40px}
+@media(min-width:900px){.stack{grid-template-columns:repeat(3,1fr)}}
+.stack-card{border-radius:var(--r-lg);padding:24px;background:#fff;border:1px solid var(--line)}
+.stack-card .label{display:block;margin-bottom:8px}
+.stack-card h3{font-size:22px;margin-bottom:8px}
+.stack-card ol{margin:0;padding-left:18px;color:var(--ardoise);font-size:14px}
+.stack-card li{margin:4px 0}
+.stack-card .price{margin-top:12px;font:600 14px var(--f-text);color:var(--marine)}
+
+/* Offres ADV */
+.offers{background:var(--nuit);color:#fff;border:0}
+.offers h2{color:#fff}
+.offers .section-head p{color:rgba(255,255,255,.72)}
+.offers .label{color:var(--signal)}
+.offer-grid{display:grid;gap:16px}
+@media(min-width:900px){.offer-grid{grid-template-columns:repeat(3,1fr)}}
+.offer{border:1px solid rgba(255,255,255,.12);border-radius:var(--r-lg);padding:24px;background:rgba(255,255,255,.03);display:flex;flex-direction:column;gap:12px;transition:border-color .2s,background .2s}
+.offer:hover{border-color:rgba(37,187,253,.5);background:rgba(255,255,255,.05)}
+.offer .num{font:700 14px var(--f-label);letter-spacing:.15em;color:var(--signal)}
+.offer h3{color:#fff;font-size:24px}
+.offer q{color:rgba(255,255,255,.85);font-style:italic;quotes:"« " " »"}
+.offer ul{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+.offer li{display:flex;gap:10px;font-size:14px;color:rgba(255,255,255,.75)}
+.offer li::before{content:"";flex:none;margin-top:7px;width:8px;height:8px;border-radius:2px;background:var(--grad)}
+.offer .btn{margin-top:auto;align-self:flex-start}
+.signature{margin-top:40px;text-align:center;font:500 13px var(--f-label);letter-spacing:.2em;color:rgba(255,255,255,.55)}
+
+/* Pied de page */
+footer{background:#fff;border-top:1px solid var(--line);padding:48px 0 32px;font-size:14px;color:var(--ardoise)}
+.foot{display:grid;gap:32px}
+@media(min-width:900px){.foot{grid-template-columns:1.3fr 1fr 1fr}}
+.foot img{height:56px;width:auto;margin-bottom:12px}
+.foot h4{font:500 12px var(--f-label);letter-spacing:.15em;text-transform:uppercase;color:var(--marine);margin:0 0 12px}
+.foot ul{list-style:none;margin:0;padding:0;display:grid;gap:6px}
+.foot a{color:var(--ardoise);text-decoration:none}
+.foot a:hover{color:var(--vision)}
+.legal{margin-top:32px;padding-top:20px;border-top:1px solid var(--line-soft);display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between;font-size:13px}
+
+/* Toast */
+.toast{opacity:0;visibility:hidden;position:fixed;left:50%;bottom:24px;transform:translate(-50%,120px);background:var(--marine);color:#fff;padding:10px 16px;border-radius:var(--r);font-size:14px;box-shadow:var(--shadow-h);transition:transform .25s;z-index:100}
+.toast.show{transform:translate(-50%,0);opacity:1;visibility:visible}
+.backtop{position:fixed;right:20px;bottom:20px;width:44px;height:44px;border-radius:12px;border:0;background:var(--vision);color:#fff;display:grid;place-items:center;cursor:pointer;opacity:0;pointer-events:none;transition:opacity .2s;z-index:60;box-shadow:var(--shadow-h)}
+.backtop.on{opacity:1;pointer-events:auto}
+
+
+@media(min-width:768px){.toolbar{position:sticky;top:72px}}
+@media(max-width:767px){
+  .toolbar-inner{gap:10px}
+  .toolbar .chips{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;flex:1 1 100%;margin:0 -12px;padding:0 12px}
+  .toolbar .chips::-webkit-scrollbar{display:none}
+  .chip{white-space:nowrap}
+  .search kbd{display:none}
+  .stat b{font-size:28px}
+}
+@media(max-width:1023px){.aside{display:grid;gap:16px}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<a href="#veille" class="sr-only">Aller au fil de veille</a>
+
+<header class="topbar">
+  <div class="wrap">
+    <a class="brand" href="#" aria-label="Air Digital Vision — accueil"><img src="logo-adv.png" alt="Air Digital Vision" width="440" height="133"></a>
+    <nav class="nav" aria-label="Navigation principale">
+      <a href="#veille">Veille du jour</a>
+      <a href="#outils">Outils de veille</a>
+      <a href="#offres">Nos offres</a>
+    </nav>
+    <a class="btn btn-cta" href="#" data-mail="Recevoir la veille par e-mail">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 6h16v12H4z"/><path d="m4 7 8 6 8-6"/></svg>
+      <span>Recevoir la veille</span>
+    </a>
+  </div>
+</header>
+
+<section class="hero" aria-labelledby="hero-title">
+  <div class="wrap hero-grid">
+    <div>
+      <span class="label">Veille . Automatisation. Performance</span>
+      <h1 id="hero-title">Fiscalité, comptabilité, audit : <em>l'essentiel du jour</em>, sans chercher.</h1>
+      <p class="lead">Chaque matin, nous récupérons les nouvelles publications du BOFiP, de l’ANC et de la H2A, article par article, avec le lien direct vers le texte. Vous filtrez, vous lisez, vous agissez.</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#veille">Lire la veille du jour</a>
+        <a class="btn btn-ghost btn-ghost-dark" href="#outils">Équiper ma propre veille</a>
+      </div>
+    </div>
+    <div class="stats" aria-label="Chiffres de la veille">
+      <div class="stat"><b id="st-total">–</b><span>publications suivies</span></div>
+      <div class="stat"><b id="st-src">–</b><span>sources officielles</span></div>
+      <div class="stat"><b id="st-new">–</b><span>nouvelles cette semaine</span></div>
+      <div class="stats-note"><span class="pulse" aria-hidden="true"></span><span id="st-maj">Mise à jour automatique chaque matin</span></div>
+    </div>
+  </div>
+  <svg class="wave" id="wave" viewBox="0 0 1440 150" preserveAspectRatio="none" aria-hidden="true"></svg>
+</section>
+
+<div class="toolbar" id="veille">
+  <div class="wrap">
+    <div class="toolbar-inner" role="search">
+      <label class="search">
+        <span class="sr-only">Rechercher dans la veille</span>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+        <input id="q" type="search" placeholder="TVA, IS, CAC, durabilité…" autocomplete="off">
+        <kbd aria-hidden="true">/</kbd>
+      </label>
+      <div class="chips" id="chips" role="group" aria-label="Filtrer par domaine"></div>
+      <label><span class="sr-only">Trier</span>
+        <select class="sort" id="sort">
+          <option value="date">Plus récentes</option>
+          <option value="source">Par source</option>
+        </select>
+      </label>
+    </div>
+  </div>
+</div>
+
+<div class="wrap main">
+  <main>
+    <div class="feed-head">
+      <h2>Veille du jour</h2>
+      <p id="count" aria-live="polite"></p>
+    </div>
+    <div class="feed" id="feed">
+      <div class="skel"></div><div class="skel"></div><div class="skel"></div><div class="skel"></div>
+    </div>
+  </main>
+
+  <aside class="aside" aria-label="Informations complémentaires">
+    <div class="panel subscribe">
+      <span class="label">Chaque matin</span>
+      <h3>La veille dans votre boîte mail</h3>
+      <p>Un e-mail court, classé par domaine. Rien à installer, désinscription en un clic.</p>
+      <a class="btn btn-cta" href="#" data-mail="Recevoir la veille par e-mail">M'inscrire</a>
+    </div>
+
+    <div class="panel">
+      <span class="label">Comment ça marche</span>
+      <h3>Trois étapes, zéro effort</h3>
+      <ol class="steps">
+        <li><div><b>Collecte</b>Les flux officiels sont lus automatiquement chaque matin.</div></li>
+        <li><div><b>Tri</b>Chaque publication est classée : fiscalité, comptabilité ou audit.</div></li>
+        <li><div><b>Diffusion</b>Le tableau se met à jour et l'e-mail part.</div></li>
+      </ol>
+    </div>
+
+    <div id="side-ad" class="side-ads"></div>
+
+    <div class="panel">
+      <span class="label">Sources suivies</span>
+      <ul class="srclist" id="srclist"></ul>
+    </div>
+  </aside>
+</div>
+
+<section class="partners" aria-label="Espace partenaire">
+  <div class="wrap">
+    <span class="ad-label">Publicité · Nos partenaires</span>
+    <div class="pgrid" id="pgrid"></div>
+  </div>
+</section>
+
+<section class="section" id="outils" aria-labelledby="outils-title">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="label">Boîte à outils</span>
+      <h2 id="outils-title">Montez votre propre veille, gratuite ou clé en main</h2>
+      <div class="rule"></div>
+      <p>Open source pour garder la main sur vos données, payant pour démarrer vite. Choisissez votre besoin, on vous montre les outils qui y répondent.</p>
+    </div>
+
+    <div class="tools-ctrl">
+      <div class="seg" role="group" aria-label="Type de solution" id="seg">
+        <button aria-pressed="true" data-t="all">Toutes</button>
+        <button aria-pressed="false" data-t="open">Open source</button>
+        <button aria-pressed="false" data-t="payant">Payantes</button>
+      </div>
+      <div class="chips" id="needs" role="group" aria-label="Filtrer par besoin"></div>
+    </div>
+
+    <div class="tools" id="tools"></div>
+    <p class="legend">Modèles tarifaires indicatifs : vérifiez les conditions à jour sur le site de chaque éditeur. Air Digital Vision n'est pas rémunérée par les éditeurs cités.</p>
+
+    <div class="stack">
+      <div class="stack-card">
+        <span class="label">Pile 100 % open source</span>
+        <h3>Souveraine</h3>
+        <ol><li>FreshRSS pour lire les flux</li><li>changedetection.io pour les pages sans flux</li><li>n8n + Ollama pour trier, résumer et envoyer</li></ol>
+        <div class="price">Logiciels gratuits · hébergement à prévoir</div>
+      </div>
+      <div class="stack-card">
+        <span class="label">Pile mixte</span>
+        <h3>Rapide</h3>
+        <ol><li>Inoreader pour les flux et les règles</li><li>Visualping sur 3 à 5 pages critiques</li><li>Make pour pousser vers Outlook ou Teams</li></ol>
+        <div class="price">Freemium · quelques abonnements</div>
+      </div>
+      <div class="stack-card">
+        <span class="label">Pile experte</span>
+        <h3>Cabinet</h3>
+        <ol><li>Doctrine ou Lefebvre Dalloz pour l'analyse</li><li>Ce tableau de veille pour les sources officielles</li><li>Diffusion ciblée par associé</li></ol>
+        <div class="price">Abonnements professionnels</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section offers" id="offres" aria-labelledby="offres-title">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="label">Air Digital Vision</span>
+      <h2 id="offres-title">Besoin d'aller plus loin ?</h2>
+      <div class="rule"></div>
+      <p>Nous accompagnons TPE, cabinets, associations, collectivités et écoles, avec une préférence pour les outils souverains.</p>
+    </div>
+    <div class="offer-grid" id="offer-grid"></div>
+    <p class="signature">APPRENDRE. MAÎTRISER. ÉVOLUER.</p>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="foot">
+      <div>
+        <img src="logo-adv.png" alt="Air Digital Vision" width="440" height="133">
+        <p>Veille réglementaire automatisée à partir de sources publiques. Les résumés ne remplacent pas la lecture du texte officiel.</p>
+      </div>
+      <div>
+        <h4>La veille</h4>
+        <ul>
+          <li><a href="#veille">Veille du jour</a></li>
+          <li><a href="#outils">Outils de veille</a></li>
+          <li><a href="#" data-mail="Recevoir la veille par e-mail">Recevoir par e-mail</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <ul>
+          <li><a href="#" data-mail="Contact depuis la veille" id="mail-link">contact@airdigitalvision.org</a></li>
+          <li><a href="https://airdigitalvision.org" rel="noopener">airdigitalvision.org</a></li>
+          <li>La Rampe, 22 rue Pierre Grange<br>94120 Fontenay-sous-Bois</li>
+        </ul>
+      </div>
+    </div>
+    <div class="legal">
+      <span>© <span id="yr"></span> Air Digital Vision. Les encarts marqués « Sponsorisé » ou « Partenaire » sont de la publicité.</span>
+      <span>Réalisation <a href="https://dmc-technologies.fr" rel="noopener">DMC Technologies</a></span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status"></div>
+<button class="backtop" id="backtop" aria-label="Revenir en haut">
+  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m6 14 6-6 6 6"/></svg>
+</button>
+
+<script src="config.js"></script>
+<script>
+(() => {
+  "use strict";
+  const $ = s => document.querySelector(s);
+  const CONTACT = window.ADV_CONTACT || "contact@airdigitalvision.org";
+  const SPONSORS = window.ADV_SPONSORS || [];
+  const SOLUTIONS = window.ADV_SOLUTIONS || [];
+  const BESOINS = window.ADV_BESOINS || {};
+  const OFFRES = window.ADV_OFFRES || [];
+  const UTM = window.ADV_UTM || "";
+
+  /* ---------- utilitaires ---------- */
+  const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+  const safeUrl = u => { try { const x = new URL(u, location.href); return /^(https?|mailto):$/.test(x.protocol) ? x.href : "#"; } catch { return "#"; } };
+  const norm = s => String(s ?? "").toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, "");
+  const parseDate = d => { const m = /^(\d{2})\/(\d{2})\/(\d{4})$/.exec(d || ""); return m ? new Date(+m[3], +m[2]-1, +m[1]) : new Date(0); };
+  const today = new Date(); today.setHours(0,0,0,0);
+  const daysAgo = d => Math.round((today - parseDate(d)) / 864e5);
+  const relDate = d => { const n = daysAgo(d); return n <= 0 ? "Aujourd'hui" : n === 1 ? "Hier" : n < 7 ? `Il y a ${n} jours` : d; };
+  const mailto = subj => `mailto:${CONTACT}?subject=${encodeURIComponent(subj)}`;
+  const withUtm = (u, camp) => u.startsWith("mailto:") ? u : u + (u.includes("?") ? "&" : "?") + UTM + encodeURIComponent(camp || "");
+  const store = {
+    get(k, d){ try { return JSON.parse(localStorage.getItem(k)) ?? d; } catch { return d; } },
+    set(k, v){ try { localStorage.setItem(k, JSON.stringify(v)); } catch {} }
+  };
+  const highlight = (text, q) => {
+    const t = esc(text); if (!q) return t;
+    const words = q.trim().split(/\s+/).filter(w => w.length > 1).map(w => w.replace(/[.*+?^${}()|[\]\\]/g, "\\$&"));
+    return words.length ? t.replace(new RegExp(`(${words.join("|")})`, "gi"), "<mark>$1</mark>") : t;
+  };
+  const toast = msg => { const t = $("#toast"); t.textContent = msg; t.classList.add("show"); clearTimeout(toast.h); toast.h = setTimeout(() => t.classList.remove("show"), 2200); };
+
+  document.querySelectorAll("[data-mail]").forEach(a => a.href = mailto(a.dataset.mail));
+  $("#yr").textContent = today.getFullYear();
+
+  /* ---------- vague de points (motif charte) ---------- */
+  (function wave(){
+    const svg = $("#wave"); let html = "";
+    const cols = ["#25BBFD", "#0259F5", "#6D2FF7"];
+    for (let r = 0; r < 9; r++) {
+      for (let x = 0; x <= 1440; x += 14) {
+        const y = 95 + Math.sin(x / 180 + r * .45) * (28 + r * 2) + Math.cos(x / 90 + r) * 8 + r * 5;
+        const c = cols[Math.min(2, Math.floor(x / 480))];
+        const op = (.15 + .7 * Math.sin(Math.PI * x / 1440)) * (1 - r * .07);
+        html += `<circle cx="${x}" cy="${y.toFixed(1)}" r="${(1.1 + r * .08).toFixed(2)}" fill="${c}" opacity="${op.toFixed(2)}"/>`;
+      }
+    }
+    svg.innerHTML = html;
+  })();
+
+  /* ---------- fil de veille ---------- */
+  let articles = [];
+  const state = { q: "", cat: "Toutes", sort: "date" };
+  let saved = new Set(store.get("adv-saved", []));
+  const feedSponsors = SPONSORS.filter(s => s.emplacement === "fil");
+
+  const ICON_SAVE = `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 3h12v18l-6-4-6 4z"/></svg>`;
+  const ICON_COPY = `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M10 14a4 4 0 0 0 5.66 0l3-3a4 4 0 0 0-5.66-5.66l-1 1"/><path d="M14 10a4 4 0 0 0-5.66 0l-3 3a4 4 0 0 0 5.66 5.66l1-1"/></svg>`;
+  const ARROW = `<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg>`;
+
+  function cardHTML(a){
+    const id = a.lien || a.titre;
+    const cat = a.categorie || "Général";
+    const isNew = daysAgo(a.date) <= 2;
+    const resume = a.resume && norm(a.resume) !== norm(a.titre) ? a.resume : "";
+    const on = saved.has(id);
+    return `<article class="card">
+      <div class="card-top">
+        <span class="tag ${["Fiscalité","Comptabilité","Audit"].includes(cat) ? "tag-" + cat : "tag-default"}">${esc(cat)}</span>
+        ${isNew ? `<span class="new">Nouveau</span>` : ""}
+        <time class="date" datetime="${esc(a.date)}" title="${esc(a.date)}">${esc(relDate(a.date))}</time>
+      </div>
+      <h3><a href="${safeUrl(a.lien)}" target="_blank" rel="noopener">${highlight(a.titre, state.q)}</a></h3>
+      ${resume ? `<p>${highlight(resume, state.q)}</p>` : ""}
+      <div class="card-foot">
+        <span class="src" title="${esc(a.source)}"><span>${esc(a.source || "Source officielle")}</span></span>
+        <button class="icon-btn" data-save="${esc(id)}" aria-pressed="${on}" aria-label="${on ? "Retirer de « À lire »" : "Ajouter à « À lire »"}" title="À lire plus tard">${ICON_SAVE}</button>
+        <button class="icon-btn" data-copy="${esc(safeUrl(a.lien))}" aria-label="Copier le lien" title="Copier le lien">${ICON_COPY}</button>
+      </div>
+    </article>`;
+  }
+
+  function sponsoHTML(s){
+    return `<article class="card sponso" aria-label="Contenu sponsorisé">
+      <div class="card-top"><span class="ad-label ${/dmc/i.test(s.annonceur || "") ? "dmc" : ""}">${esc(s.etiquette || "Sponsorisé")}</span>
+        <button class="why" data-why="${esc(s.annonceur || "Air Digital Vision")}" title="Pourquoi cet encart ?">Pourquoi ?</button></div>
+      <h3><a href="${safeUrl(withUtm(s.lien, s.campagne))}" rel="sponsored noopener" target="_blank">${esc(s.titre)}</a></h3>
+      <p>${esc(s.texte)}</p>
+      <a class="go" href="${safeUrl(withUtm(s.lien, s.campagne))}" rel="sponsored noopener" target="_blank" tabindex="-1">${esc(s.cta)} ${ARROW}</a>
+    </article>`;
+  }
+
+  function filtered(){
+    const q = norm(state.q);
+    let list = articles.filter(a => {
+      const inCat = state.cat === "Toutes" ? true : state.cat === "À lire" ? saved.has(a.lien || a.titre) : (a.categorie || "").includes(state.cat);
+      const inQ = !q || norm(`${a.titre} ${a.resume} ${a.source} ${a.categorie}`).includes(q);
+      return inCat && inQ;
+    });
+    list.sort(state.sort === "source"
+      ? (x, y) => (x.source || "").localeCompare(y.source || "", "fr") || parseDate(y.date) - parseDate(x.date)
+      : (x, y) => parseDate(y.date) - parseDate(x.date));
+    return list;
+  }
+
+  function render(){
+    const list = filtered();
+    const feed = $("#feed");
+    $("#count").textContent = `${list.length} publication${list.length > 1 ? "s" : ""}${state.cat !== "Toutes" ? " · " + state.cat : ""}${state.q ? ` · « ${state.q} »` : ""}`;
+    if (!list.length) {
+      feed.innerHTML = `<div class="empty"><h3>${state.cat === "À lire" ? "Rien à lire plus tard pour l'instant" : "Aucune publication ne correspond"}</h3>
+        <p>${state.cat === "À lire" ? "Cliquez sur l'icône signet d'une publication pour la garder ici." : "Essayez un autre mot-clé ou revenez sur « Toutes »."}</p>
+        ${state.q || state.cat !== "Toutes" ? `<button class="btn btn-ghost" id="reset">Effacer les filtres</button>` : ""}</div>`;
+      const r = $("#reset"); if (r) r.onclick = () => { state.q = ""; $("#q").value = ""; setCat("Toutes"); };
+      return;
+    }
+    // Encart sponsorisé discret : après le 4e article, puis tous les 8 (seulement si la liste est assez longue)
+    let html = "", si = 0;
+    list.forEach((a, i) => {
+      html += cardHTML(a);
+      const pos = i + 1;
+      if (feedSponsors.length && !state.q && list.length >= 4 && (pos === 4 || (pos > 4 && (pos - 4) % 6 === 0))) {
+        html += sponsoHTML(feedSponsors[si++ % feedSponsors.length]);
+      }
+    });
+    if (feedSponsors.length && !state.q && list.length < 4 && list.length >= 2) html += sponsoHTML(feedSponsors[0]);
+    feed.innerHTML = html;
+  }
+
+  function renderChips(){
+    const cats = ["Toutes", ...Array.from(new Set(articles.map(a => a.categorie).filter(Boolean))).sort(), "À lire"];
+    const count = c => c === "Toutes" ? articles.length : c === "À lire" ? articles.filter(a => saved.has(a.lien || a.titre)).length : articles.filter(a => (a.categorie || "").includes(c)).length;
+    $("#chips").innerHTML = cats.map(c => `<button class="chip" data-cat="${esc(c)}" aria-pressed="${c === state.cat}">${c === "À lire" ? "★ " : ""}${esc(c)} <span class="n">${count(c)}</span></button>`).join("");
+  }
+  function setCat(c){ state.cat = c; renderChips(); render(); }
+
+  function renderStats(){
+    const sources = new Set(articles.map(a => a.source).filter(Boolean));
+    $("#st-total").textContent = articles.length;
+    $("#st-src").textContent = sources.size;
+    $("#st-new").textContent = articles.filter(a => daysAgo(a.date) <= 7).length;
+    const last = articles.map(a => parseDate(a.date)).sort((a, b) => b - a)[0];
+    if (last && +last) $("#st-maj").textContent = `Dernière publication le ${last.toLocaleDateString("fr-FR", { day: "numeric", month: "long", year: "numeric" })}`;
+    const bySrc = {}; articles.forEach(a => { bySrc[a.source] = (bySrc[a.source] || 0) + 1; });
+    $("#srclist").innerHTML = Object.entries(bySrc).sort((a, b) => b[1] - a[1]).map(([s, n]) => `<li><b>${esc(s)}</b><span>${n}</span></li>`).join("");
+  }
+
+  async function load(){
+    try {
+      const res = await fetch("data.json", { cache: "no-store" });
+      if (!res.ok) throw new Error(res.status);
+      const data = await res.json();
+      articles = Array.isArray(data) ? data : (data.articles || []);
+    } catch (e) {
+      articles = [];
+      $("#feed").innerHTML = `<div class="empty"><h3>La veille n'a pas encore été générée</h3><p>Lancez le workflow « Veille Automatique » dans GitHub Actions pour créer le premier fichier de données.</p></div>`;
+      $("#count").textContent = "";
+      renderChips(); return;
+    }
+    renderChips(); renderStats(); render();
+  }
+
+  /* événements fil */
+  $("#chips").addEventListener("click", e => { const b = e.target.closest("[data-cat]"); if (b) setCat(b.dataset.cat); });
+  let t; $("#q").addEventListener("input", e => { clearTimeout(t); t = setTimeout(() => { state.q = e.target.value.trim(); render(); }, 150); });
+  $("#sort").addEventListener("change", e => { state.sort = e.target.value; render(); });
+  $("#feed").addEventListener("click", e => {
+    const s = e.target.closest("[data-save]");
+    if (s) { const id = s.dataset.save; saved.has(id) ? saved.delete(id) : saved.add(id); store.set("adv-saved", [...saved]);
+      toast(saved.has(id) ? "Ajouté à « À lire »" : "Retiré de « À lire »"); renderChips(); render(); return; }
+    const c = e.target.closest("[data-copy]");
+    if (c) { (navigator.clipboard?.writeText(c.dataset.copy) || Promise.reject()).then(() => toast("Lien copié"), () => toast("Copie impossible sur ce navigateur")); return; }
+    const w = e.target.closest("[data-why]"); if (w) toast(`Encart publicitaire de ${w.dataset.why}, sans lien avec votre recherche.`);
+  });
+  document.addEventListener("keydown", e => {
+    if (e.key === "/" && !/input|textarea|select/i.test(document.activeElement.tagName)) { e.preventDefault(); $("#q").focus(); }
+    if (e.key === "Escape" && document.activeElement === $("#q")) { $("#q").value = ""; state.q = ""; render(); }
+  });
+
+  /* ---------- encarts colonne ---------- */
+  $("#side-ad").innerHTML = SPONSORS.filter(s => s.emplacement === "colonne").map(side => `<div class="panel side-ad"><span class="ad-label">${esc(side.etiquette || "Partenaire")}</span>
+    <h3>${esc(side.titre)}</h3><p>${esc(side.texte)}</p>
+    <a href="${safeUrl(withUtm(side.lien, side.campagne))}" rel="sponsored noopener" target="_blank">${esc(side.cta)} →</a></div>`).join("");
+
+  /* ---------- bandeau partenaires ---------- */
+  const band = SPONSORS.filter(s => s.emplacement === "bandeau");
+  if (band.length) $("#pgrid").innerHTML = band.map(b => `<article class="pcard ${b.style === "nuit" ? "nuit" : "clair"}">
+    <span class="tagl">${esc(b.etiquette || "Partenaire")}</span>
+    <h3>${esc(b.titre)}</h3>${b.sousTitre ? `<span class="sub">${esc(b.sousTitre)}</span>` : ""}
+    <p>${esc(b.texte)}</p>
+    <a class="btn ${b.style === "nuit" ? "btn-cta" : "btn-ghost"}" href="${safeUrl(withUtm(b.lien, b.campagne))}" rel="sponsored noopener" target="_blank">${esc(b.cta)}</a>
+  </article>`).join("");
+  else document.querySelector(".partners").remove();
+
+  /* ---------- outils de veille ---------- */
+  const tstate = { type: "all", need: "tous" };
+  const featured = SPONSORS.find(s => s.emplacement === "outils");
+  function renderNeeds(){
+    const opts = [["tous", "Tous les besoins"], ...Object.entries(BESOINS)];
+    $("#needs").innerHTML = opts.map(([k, v]) => `<button class="chip" data-need="${k}" aria-pressed="${k === tstate.need}">${esc(v)}</button>`).join("");
+  }
+  function renderTools(){
+    const list = SOLUTIONS.filter(s => (tstate.type === "all" || s.type === tstate.type) && (tstate.need === "tous" || s.besoins.includes(tstate.need)));
+    let html = list.map(s => `<article class="tool">
+      <div class="tool-head"><h3>${esc(s.nom)}</h3><span class="kind kind-${s.type}">${s.type === "open" ? "Open source" : "Payant"}</span></div>
+      <div class="model">${esc(s.modele)} · ${esc(s.licence)}</div>
+      <p>${esc(s.pitch)}</p>
+      <div class="ideal"><strong>Idéal pour :</strong> ${esc(s.ideal)}</div>
+      <div class="needs">${s.besoins.map(b => `<span>${esc(BESOINS[b] || b)}</span>`).join("")}</div>
+      <a class="more" href="${safeUrl(s.url)}" target="_blank" rel="noopener">Découvrir ${ARROW}</a>
+    </article>`);
+    if (featured && list.length) {
+      const pos = Math.min(2, list.length);
+      html.splice(pos, 0, `<article class="tool tool-feature" aria-label="Contenu partenaire">
+        <span class="ad-label">${esc(featured.etiquette)}</span>
+        <h3>${esc(featured.titre)}</h3><p>${esc(featured.texte)}</p>
+        <a class="btn btn-cta" href="${safeUrl(withUtm(featured.lien, featured.campagne))}" rel="sponsored noopener" target="_blank">${esc(featured.cta)}</a>
+      </article>`);
+    }
+    $("#tools").innerHTML = html.join("") || `<div class="empty"><h3>Aucun outil pour ce filtre</h3><p>Essayez un autre besoin.</p></div>`;
+  }
+  $("#seg").addEventListener("click", e => { const b = e.target.closest("[data-t]"); if (!b) return;
+    tstate.type = b.dataset.t; $("#seg").querySelectorAll("button").forEach(x => x.setAttribute("aria-pressed", x === b)); renderTools(); });
+  $("#needs").addEventListener("click", e => { const b = e.target.closest("[data-need]"); if (!b) return; tstate.need = b.dataset.need; renderNeeds(); renderTools(); });
+
+  /* ---------- offres ---------- */
+  $("#offer-grid").innerHTML = OFFRES.map(o => `<article class="offer">
+    <span class="num">OFFRE ${esc(o.num)}</span><h3>${esc(o.titre)}</h3><q>${esc(o.question)}</q>
+    <ul>${o.etapes.map(e => `<li>${esc(e)}</li>`).join("")}</ul>
+    <a class="btn btn-primary" href="${mailto("Offre " + o.sujet)}">En parler</a>
+  </article>`).join("");
+
+  /* ---------- navigation ---------- */
+  const bt = $("#backtop");
+  addEventListener("scroll", () => bt.classList.toggle("on", scrollY > 900), { passive: true });
+  bt.onclick = () => scrollTo({ top: 0 });
+  const links = [...document.querySelectorAll(".nav a")];
+  const io = new IntersectionObserver(es => es.forEach(en => { if (en.isIntersecting) links.forEach(l => l.setAttribute("aria-current", l.getAttribute("href") === "#" + en.target.id)); }), { rootMargin: "-40% 0px -55% 0px" });
+  ["veille", "outils", "offres"].forEach(id => io.observe(document.getElementById(id)));
+
+  renderNeeds(); renderTools(); load();
+})();
+</script>
+</body>
+</html>

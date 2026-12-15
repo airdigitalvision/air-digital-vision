@@ -1,0 +1,869 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Veille IT — Air Digital Vision</title>
+<meta name="description" content="La veille IT quotidienne d'Air Digital Vision : alertes de sécurité, vulnérabilités, lois et réglementation, données personnelles, IA et cloud, à partir de sources officielles.">
+<meta name="theme-color" content="#010C1F">
+<link rel="icon" type="image/png" href="assets/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&family=Montserrat:wght@500&family=Rajdhani:wght@600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --vision:#0259F5;--elan:#6D2FF7;--cyan:#25BBFD;--nuit:#010C1F;--marine:#000D3A;--ardoise:#575962;
+  --air:#FBFBFB;--blanc:#fff;--trait:#E3E6EF;--doux:#F3F5FA;
+  --grad:linear-gradient(45deg,#25BBFD 0%,#0259F5 50%,#6D2FF7 100%);--filet:linear-gradient(90deg,#0259F5,#6D2FF7);
+  --ombre:0 2px 16px rgba(0,13,58,.07);--ombre-h:0 8px 28px rgba(0,13,58,.12);
+  --critique:#C62F2F;--critique-f:#FDECEC;--important:#B4610A;--important-f:#FFF3E2;--parc:#0B84C9;
+  --f-titre:'Rajdhani',Arial,sans-serif;--f-texte:'Inter',Arial,sans-serif;--f-label:'Montserrat',Arial,sans-serif;
+  --marge:56px;
+}
+@media(max-width:768px){:root{--marge:16px}}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:170px}
+body{background:var(--air);color:var(--marine);font-family:var(--f-texte);font-size:16px;line-height:1.6;-webkit-font-smoothing:antialiased}
+body.bloque{overflow:hidden}
+a{color:inherit;text-decoration:none}
+img{display:block;max-width:100%}
+button,input,select{font:inherit;color:inherit}
+button{cursor:pointer}
+.ico{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:square;stroke-linejoin:miter;flex-shrink:0}
+:focus-visible{outline:2px solid var(--vision);outline-offset:2px}
+.conteneur{max-width:1240px;margin:0 auto;padding:0 var(--marge)}
+.label{font-family:var(--f-label);font-weight:500;font-size:12px;letter-spacing:.15em;text-transform:uppercase;color:var(--vision)}
+h1,h2,h3{font-family:var(--f-titre);color:var(--marine)}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+
+/* ---------- Héros compact ---------- */
+.hero{position:relative;background:var(--nuit);color:#fff;overflow:hidden;padding:20px 0 96px}
+.hero::before{content:'';position:absolute;inset:0;background:radial-gradient(ellipse 45% 60% at 10% 10%,rgba(2,89,245,.25),transparent 70%),radial-gradient(ellipse 40% 50% at 95% 20%,rgba(109,47,247,.2),transparent 70%);pointer-events:none}
+.hero-vague{position:absolute;left:0;right:0;bottom:0;width:100%;height:120px;object-fit:cover;object-position:top;opacity:.8;pointer-events:none}
+.hero .conteneur{position:relative;z-index:1}
+.hero-haut{display:flex;justify-content:space-between;align-items:center;gap:16px;margin-bottom:36px}
+.hero-haut img{height:42px;width:auto}
+.hero-nav{display:flex;gap:6px;align-items:center}
+.hero-nav a{font-size:14px;color:rgba(255,255,255,.78);padding:8px 12px;border-radius:8px}
+.hero-nav a:hover{color:#fff;background:rgba(255,255,255,.07)}
+.hero-nav a.cta{background:var(--grad);color:#fff;font-weight:500;display:flex;align-items:center;gap:8px}
+.hero-nav a.cta .ico{width:16px;height:16px}
+@media(max-width:760px){.hero-nav a:not(.cta){display:none}}
+.hero-corps{display:grid;grid-template-columns:1.1fr 1fr;gap:40px;align-items:end}
+@media(max-width:960px){.hero-corps{grid-template-columns:1fr;gap:28px}}
+.hero .label{color:var(--cyan);margin-bottom:12px;display:flex;align-items:center;gap:10px}
+.direct{width:8px;height:8px;border-radius:50%;background:#2BD67B;box-shadow:0 0 0 0 rgba(43,214,123,.6);animation:pouls 2s infinite}
+@keyframes pouls{70%{box-shadow:0 0 0 10px rgba(43,214,123,0)}100%{box-shadow:0 0 0 0 rgba(43,214,123,0)}}
+.hero h1{color:#fff;font-size:46px;line-height:1.08;margin-bottom:12px}
+.hero h1 span{color:var(--cyan)}
+.hero p.intro{color:rgba(255,255,255,.78);max-width:56ch;font-size:16px}
+.maj{margin-top:14px;font-size:13.5px;color:rgba(255,255,255,.6);display:flex;flex-wrap:wrap;gap:4px 16px}
+.maj b{color:#fff;font-weight:500}
+.stats{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.stat{display:flex;align-items:center;gap:14px;background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.12);border-radius:12px;padding:14px 16px;text-align:left;transition:background .15s,border-color .15s;color:#fff}
+.stat:hover{background:rgba(255,255,255,.09);border-color:rgba(37,187,253,.5)}
+.stat .v{font-family:var(--f-titre);font-weight:700;font-size:32px;line-height:1;min-width:42px}
+.stat .n{font-size:13px;color:rgba(255,255,255,.72);line-height:1.35}
+.stat.rouge .v{color:#FF7B7B}.stat.cyan .v{color:var(--cyan)}
+@media(max-width:768px){.stat{flex-direction:column;align-items:flex-start;gap:4px}.panneau-pied small{display:none}.hero h1{font-size:32px}.hero{padding-bottom:80px}.hero-vague{height:90px}.hero-haut{margin-bottom:24px}.stat .v{font-size:26px;min-width:32px}.stat{padding:12px}}
+
+/* ---------- Profils (premier passage) ---------- */
+.profils{margin-top:-56px;position:relative;z-index:2;background:var(--blanc);border:1px solid var(--trait);border-radius:16px;box-shadow:var(--ombre-h);padding:22px 24px;display:flex;flex-wrap:wrap;align-items:center;gap:14px 20px}
+.profils h2{font-size:22px;line-height:1.2}
+.profils p{font-size:14px;color:var(--ardoise)}
+.profils .choix{display:flex;flex-wrap:wrap;gap:8px;margin-left:auto}
+.profil{display:inline-flex;align-items:center;gap:8px;border:1px solid var(--trait);background:var(--blanc);border-radius:10px;padding:10px 14px;font-size:14px;font-weight:500;transition:all .15s}
+.profil:hover{border-color:var(--vision);color:var(--vision);box-shadow:0 0 0 3px rgba(2,89,245,.08)}
+.profil .ico{width:18px;height:18px;color:var(--vision)}
+.profils[hidden]{display:none}
+.pied-carte span{white-space:nowrap}
+.profils .fermer{background:none;border:none;color:var(--ardoise);font-size:13px;text-decoration:underline}
+
+/* ---------- Barre ---------- */
+.barre{position:sticky;top:0;z-index:30;background:rgba(251,251,251,.96);backdrop-filter:blur(12px);border-bottom:1px solid var(--trait);margin-top:24px}
+.barre .conteneur{padding-top:12px;padding-bottom:10px;display:flex;flex-direction:column;gap:10px}
+.ligne-outils{display:flex;gap:8px;align-items:center}
+.recherche{flex:1;position:relative;min-width:0}
+.recherche .ico{position:absolute;left:12px;top:50%;transform:translateY(-50%);color:var(--ardoise);width:18px;height:18px}
+.recherche input{width:100%;border:1px solid var(--trait);background:var(--blanc);border-radius:10px;padding:11px 44px 11px 40px;font-size:15px;outline:none}
+.recherche input:focus{border-color:var(--vision);box-shadow:0 0 0 3px rgba(2,89,245,.12)}
+.recherche kbd{position:absolute;right:12px;top:50%;transform:translateY(-50%);font-family:var(--f-texte);font-size:12px;color:var(--ardoise);border:1px solid var(--trait);border-radius:5px;padding:0 6px;background:var(--air)}
+@media(max-width:760px){.recherche kbd{display:none}}
+.btn-outil{display:inline-flex;align-items:center;gap:8px;border:1px solid var(--trait);background:var(--blanc);border-radius:10px;padding:10px 14px;font-size:14px;font-weight:500;white-space:nowrap;transition:all .15s}
+.btn-outil:hover{border-color:var(--vision);color:var(--vision)}
+.btn-outil .ico{width:18px;height:18px}
+.btn-outil .pastille-nb{background:var(--vision);color:#fff;border-radius:20px;font-size:11.5px;padding:0 7px;line-height:18px}
+.bascule-vue{display:inline-flex;border:1px solid var(--trait);border-radius:10px;overflow:hidden;background:var(--blanc)}
+.bascule-vue button{border:none;background:none;padding:10px 12px;color:var(--ardoise);display:flex}
+.bascule-vue button[aria-pressed="true"]{background:var(--marine);color:#fff}
+@media(max-width:600px){.btn-outil .txt{display:none}}
+.puces-themes{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;padding-bottom:2px;mask-image:linear-gradient(90deg,#000 92%,transparent)}
+.puces-themes::-webkit-scrollbar{display:none}
+.puce{display:inline-flex;align-items:center;gap:7px;white-space:nowrap;padding:7px 13px;border-radius:40px;border:1px solid var(--trait);background:var(--blanc);font-size:13.5px;font-weight:500;color:var(--ardoise);transition:all .15s}
+.puce .ico{width:15px;height:15px}
+.puce .nb{font-size:11.5px;background:var(--doux);border-radius:20px;padding:0 7px;color:var(--ardoise)}
+.puce:hover{border-color:var(--vision);color:var(--vision)}
+.puce[aria-pressed="true"]{background:var(--marine);border-color:var(--marine);color:#fff}
+.puce[aria-pressed="true"] .nb{background:rgba(255,255,255,.18);color:#fff}
+.puce.speciale{border-style:dashed}
+.puce.speciale[aria-pressed="true"]{border-style:solid}
+.sep-v{width:1px;background:var(--trait);margin:4px 4px;flex-shrink:0}
+.point-nouveau{width:7px;height:7px;border-radius:50%;background:var(--cyan)}
+.actifs{display:flex;flex-wrap:wrap;gap:6px;align-items:center;font-size:13px;color:var(--ardoise)}
+.actifs:empty{display:none}
+.filtre-actif{display:inline-flex;align-items:center;gap:6px;background:rgba(2,89,245,.07);color:var(--vision);border-radius:20px;padding:3px 6px 3px 11px;font-weight:500}
+.filtre-actif button{border:none;background:none;color:inherit;display:flex;padding:2px;border-radius:50%}
+.filtre-actif button:hover{background:rgba(2,89,245,.12)}
+.filtre-actif .ico{width:14px;height:14px}
+.actifs .effacer{border:none;background:none;color:var(--ardoise);text-decoration:underline;font-size:13px}
+.actifs .resultats{margin-left:auto;font-weight:500;color:var(--marine)}
+
+/* ---------- Sujets du moment ---------- */
+.tendances{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-bottom:28px}
+.tendances .label{font-size:11px;color:var(--ardoise);margin-right:4px}
+.tendance{border:1px solid var(--trait);background:var(--blanc);border-radius:20px;padding:4px 12px;font-size:13px;color:var(--marine);transition:all .15s}
+.tendance:hover{border-color:var(--elan);color:var(--elan)}
+.tendance small{color:var(--ardoise);margin-left:4px}
+
+/* ---------- Panneau de filtres ---------- */
+.voile{position:fixed;inset:0;background:rgba(1,12,31,.45);z-index:60;opacity:0;pointer-events:none;transition:opacity .2s}
+.voile.ouvert{opacity:1;pointer-events:auto}
+.panneau{position:fixed;top:0;right:0;bottom:0;width:min(440px,100vw);background:var(--blanc);z-index:61;transform:translateX(100%);transition:transform .25s ease;display:flex;flex-direction:column;box-shadow:-10px 0 40px rgba(0,13,58,.18)}
+.panneau.ouvert{transform:none}
+@media(max-width:600px){.panneau{top:auto;left:0;width:100%;height:88vh;border-radius:18px 18px 0 0;transform:translateY(100%)}}
+.panneau-tete{display:flex;align-items:center;justify-content:space-between;padding:18px 22px;border-bottom:1px solid var(--trait)}
+.panneau-tete h2{font-size:24px}
+.panneau-tete button{border:none;background:var(--doux);border-radius:8px;padding:6px;display:flex}
+.panneau-corps{flex:1;overflow-y:auto;padding:8px 22px 22px}
+.groupe{padding:18px 0;border-bottom:1px solid var(--trait)}
+.groupe:last-child{border-bottom:none}
+.groupe h3{font-size:17px;margin-bottom:4px;display:flex;align-items:center;gap:8px}
+.groupe h3 .ico{width:18px;height:18px;color:var(--vision)}
+.groupe p.aide{font-size:13px;color:var(--ardoise);margin-bottom:10px}
+.options{display:flex;flex-wrap:wrap;gap:6px}
+.opt{border:1px solid var(--trait);background:var(--blanc);border-radius:8px;padding:7px 12px;font-size:13.5px;color:var(--marine);transition:all .12s}
+.opt:hover{border-color:var(--vision)}
+.opt[aria-pressed="true"]{background:var(--vision);border-color:var(--vision);color:#fff}
+.opt.parc[aria-pressed="true"]{background:var(--parc);border-color:var(--parc)}
+.interrupteur{display:flex;align-items:center;justify-content:space-between;gap:12px;font-size:14px;padding:6px 0;cursor:pointer}
+.interrupteur input{appearance:none;width:40px;height:22px;border-radius:20px;background:#D5D8E2;position:relative;cursor:pointer;transition:background .15s;flex-shrink:0}
+.interrupteur input::after{content:'';position:absolute;top:3px;left:3px;width:16px;height:16px;border-radius:50%;background:#fff;transition:left .15s;box-shadow:0 1px 3px rgba(0,0,0,.2)}
+.interrupteur input:checked{background:var(--vision)}
+.interrupteur input:checked::after{left:21px}
+.panneau-pied{padding:14px 22px;border-top:1px solid var(--trait);display:flex;gap:10px;align-items:center}
+.panneau-pied small{font-size:12px;color:var(--ardoise);flex:1}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;border-radius:8px;padding:11px 20px;font-weight:500;font-size:14.5px;border:2px solid var(--vision)}
+.btn-primaire{background:var(--vision);color:#fff}
+.btn-primaire:hover{box-shadow:0 6px 18px rgba(2,89,245,.3)}
+.btn-secondaire{background:transparent;color:var(--vision)}
+.panneau-pied .btn{white-space:nowrap}
+.panneau-pied .btn-primaire{flex:1}
+.btn-grad{background:var(--grad);border:none;color:#fff;padding:13px 24px}
+
+/* ---------- Contenu ---------- */
+main{padding:32px 0 72px}
+.bandeau-demo{background:#FFF8E6;border:1px solid #F2D58A;color:#6B4E00;border-radius:10px;padding:10px 16px;font-size:14px;margin-bottom:24px}
+.bloc{margin-bottom:56px}
+.bloc-tete{display:flex;align-items:center;gap:14px;margin-bottom:18px;flex-wrap:wrap}
+.pastille{width:44px;height:44px;border-radius:12px;display:flex;align-items:center;justify-content:center;flex-shrink:0}
+.pastille .ico{width:22px;height:22px}
+.bloc-tete h2{font-size:28px;font-weight:600;line-height:1.1}
+.bloc-tete p{font-size:14px;color:var(--ardoise)}
+.bloc-tete .voir{margin-left:auto;font-size:14px;font-weight:500;color:var(--vision);display:inline-flex;align-items:center;gap:6px;background:none;border:none}
+.bloc-tete .voir .ico{width:16px;height:16px;transition:transform .15s}
+.bloc-tete .voir:hover .ico{transform:translateX(3px)}
+
+.une{background:var(--nuit);border-radius:16px;padding:24px;color:#fff;position:relative;overflow:hidden}
+.une::before{content:'';position:absolute;inset:0;background:radial-gradient(ellipse 50% 60% at 100% 0,rgba(198,47,47,.25),transparent 70%);pointer-events:none}
+.une .bloc-tete h2{color:#fff}.une .bloc-tete p{color:rgba(255,255,255,.7)}
+.une .pastille{background:rgba(255,123,123,.15);color:#FF7B7B}
+.grille-une{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;position:relative}
+@media(max-width:960px){.grille-une{grid-template-columns:1fr}}
+.bloc-parc{background:linear-gradient(135deg,rgba(37,187,253,.08),rgba(2,89,245,.05));border:1px solid rgba(11,132,201,.25);border-radius:16px;padding:24px}
+.bloc-parc .pastille{background:rgba(11,132,201,.12);color:var(--parc)}
+
+.grille{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.grille>*,.grille-une>*{min-width:0}
+@media(max-width:1024px){.grille{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:640px){.grille{grid-template-columns:1fr}}
+.carte{position:relative;background:var(--blanc);border:1px solid var(--trait);border-radius:12px;padding:18px 18px 14px;box-shadow:var(--ombre);display:flex;flex-direction:column;gap:9px;transition:transform .2s,box-shadow .2s,opacity .2s;border-top:3px solid var(--c,var(--vision))}
+.carte:hover{transform:translateY(-2px);box-shadow:var(--ombre-h)}
+.carte.lu{opacity:.62}
+.carte.lu:hover{opacity:1}
+.carte h3{font-size:18px;font-weight:600;line-height:1.28}
+.carte h3 a:hover{color:var(--vision)}
+.carte p.resume{font-size:14px;color:var(--ardoise);display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.carte.deplie p.resume{-webkit-line-clamp:unset}
+.carte-une{background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.12);border-top:3px solid #FF7B7B;color:#fff;box-shadow:none}
+.carte-une:hover{background:rgba(255,255,255,.09)}
+.carte-une h3{color:#fff}
+.carte-une p.resume{color:rgba(255,255,255,.7)}
+.etiquettes{display:flex;flex-wrap:wrap;gap:5px;align-items:center}
+.tag{font-family:var(--f-label);font-weight:500;font-size:10px;letter-spacing:.1em;text-transform:uppercase;border-radius:20px;padding:3px 8px;background:var(--doux);color:var(--ardoise);border:1px solid var(--trait);line-height:1.3}
+.tag.critique{background:var(--critique-f);color:var(--critique);border-color:#F4C2C2}
+.tag.important{background:var(--important-f);color:var(--important);border-color:#F2D3A8}
+.tag.theme{background:transparent;color:var(--c);border-color:currentColor}
+.tag.kev{background:var(--critique);color:#fff;border-color:var(--critique)}
+.tag.parc{background:var(--parc);color:#fff;border-color:var(--parc)}
+.tag.nouveau{background:var(--cyan);color:var(--nuit);border-color:var(--cyan)}
+.carte-une .tag{background:rgba(255,255,255,.08);border-color:rgba(255,255,255,.2);color:rgba(255,255,255,.85)}
+.carte-une .tag.critique,.carte-une .tag.kev{background:#C62F2F;color:#fff;border-color:#C62F2F}
+.carte-une .tag.parc{background:var(--parc);color:#fff}
+.carte-une .tag.nouveau{background:var(--cyan);color:var(--nuit)}
+.pied-carte{margin-top:auto;display:flex;align-items:center;gap:8px;font-size:12.5px;color:var(--ardoise);padding-top:6px;border-top:1px solid var(--trait)}
+.carte-une .pied-carte{border-color:rgba(255,255,255,.12);color:rgba(255,255,255,.6)}
+.pied-carte b{font-weight:500;color:var(--marine);overflow:hidden;text-overflow:ellipsis;white-space:nowrap;max-width:60%}
+.carte-une .pied-carte b{color:#fff}
+.actions{margin-left:auto;display:flex;gap:2px}
+.act{border:none;background:none;border-radius:6px;padding:5px;display:flex;color:var(--ardoise);transition:all .12s}
+.act .ico{width:17px;height:17px}
+.act:hover{background:var(--doux);color:var(--vision)}
+.carte-une .act{color:rgba(255,255,255,.6)}
+.carte-une .act:hover{background:rgba(255,255,255,.1);color:#fff}
+.act[aria-pressed="true"]{color:var(--elan)}
+.act[aria-pressed="true"] .ico{fill:currentColor}
+.carte-une .act[aria-pressed="true"]{color:#C9B3FF}
+
+/* Liste compacte */
+.liste{background:var(--blanc);border:1px solid var(--trait);border-radius:12px;box-shadow:var(--ombre);overflow:hidden}
+.ligne{display:grid;grid-template-columns:10px 1fr auto auto;gap:14px;align-items:center;padding:11px 16px;border-bottom:1px solid var(--trait);font-size:14px}
+.ligne:last-child{border-bottom:none}
+.ligne:hover{background:var(--air)}
+.ligne.lu{opacity:.6}
+.ligne .pt{width:10px;height:10px;border-radius:3px;background:var(--c)}
+.ligne .t{min-width:0}
+.ligne .t a{font-weight:500;color:var(--marine)}
+.ligne .t a:hover{color:var(--vision)}
+.ligne .t .s{display:block;font-size:12.5px;color:var(--ardoise)}
+.ligne .etiquettes{justify-content:flex-end}
+.ligne .q{font-size:12.5px;color:var(--ardoise);white-space:nowrap;display:flex;align-items:center;gap:4px}
+@media(max-width:700px){.ligne{grid-template-columns:10px 1fr auto}.ligne .etiquettes{grid-column:2/-1;justify-content:flex-start}}
+
+/* Vulnérabilités */
+.liste-cve{background:var(--blanc);border:1px solid var(--trait);border-radius:12px;box-shadow:var(--ombre);overflow:hidden}
+.cve{display:grid;grid-template-columns:150px 78px 1fr auto;gap:14px;align-items:center;padding:12px 18px;border-bottom:1px solid var(--trait);font-size:14px}
+.cve:last-child{border-bottom:none}
+.cve:hover{background:var(--air)}
+.cve.parc{background:rgba(37,187,253,.06);box-shadow:inset 3px 0 0 var(--parc)}
+.cve .id{font-family:var(--f-titre);font-weight:700;font-size:17px;color:var(--marine)}
+.cve .id:hover{color:var(--vision)}
+.cve .id.avis{font-family:var(--f-label);font-weight:500;font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--ardoise)}
+.score{font-family:var(--f-titre);font-weight:700;font-size:16px;text-align:center;border-radius:6px;padding:2px 0;color:#fff;background:var(--important)}
+.score.c{background:var(--critique)}
+.score.k{background:var(--marine);font-size:12px;letter-spacing:.06em}
+.score.txt{font-family:var(--f-label);font-weight:500;font-size:10px;letter-spacing:.08em;text-transform:uppercase;padding:4px 0}
+.cve .desc{color:var(--ardoise);display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.cve .desc b{color:var(--marine);font-weight:500}
+.cve .desc a:hover b{color:var(--vision)}
+.cve .quand{font-size:12.5px;color:var(--ardoise);white-space:nowrap;display:flex;align-items:center;gap:4px}
+@media(max-width:760px){.cve{grid-template-columns:auto 1fr;gap:6px 12px}.cve .desc,.cve .quand{grid-column:1/-1}.score{padding:2px 10px;justify-self:start;min-width:54px}}
+
+.jour{font-family:var(--f-label);font-weight:500;font-size:12px;letter-spacing:.15em;text-transform:uppercase;color:var(--ardoise);margin:28px 0 12px;display:flex;align-items:center;gap:12px}
+.jour::after{content:'';flex:1;height:1px;background:var(--trait)}
+.plus{display:block;margin:22px auto 0;background:var(--blanc);border:2px solid var(--vision);color:var(--vision);border-radius:8px;padding:11px 24px;font-weight:500}
+.plus:hover{background:rgba(2,89,245,.06)}
+.vide{text-align:center;color:var(--ardoise);padding:56px 20px;background:var(--blanc);border:1px dashed var(--trait);border-radius:12px}
+.vide h3{font-size:22px;margin-bottom:6px;color:var(--marine)}
+.vide .options{justify-content:center;margin-top:16px}
+
+/* ---------- Newsletter ---------- */
+.newsletter{background:var(--nuit);color:#fff;border-radius:20px;padding:40px;display:grid;grid-template-columns:1fr 1.15fr;gap:40px;position:relative;overflow:hidden;margin-bottom:56px}
+.newsletter::before{content:'';position:absolute;inset:0;background:radial-gradient(ellipse 50% 70% at 0 100%,rgba(2,89,245,.3),transparent 70%),radial-gradient(ellipse 40% 60% at 100% 0,rgba(109,47,247,.25),transparent 70%);pointer-events:none}
+.newsletter>*{position:relative}
+.newsletter h2{color:#fff;font-size:34px;line-height:1.1;margin:10px 0 12px}
+.newsletter h2 span{color:var(--cyan)}
+.newsletter .label{color:var(--cyan)}
+.newsletter p{color:rgba(255,255,255,.78);font-size:15px}
+.newsletter ul{list-style:none;margin-top:18px;display:flex;flex-direction:column;gap:8px}
+.newsletter li{display:flex;gap:10px;font-size:14.5px;color:rgba(255,255,255,.85)}
+.newsletter li .ico{color:var(--cyan);width:18px;height:18px;margin-top:3px}
+@media(max-width:900px){.newsletter{grid-template-columns:1fr;padding:28px 22px;gap:24px}}
+.form-nl{background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.14);border-radius:14px;padding:22px;display:flex;flex-direction:column;gap:14px}
+.form-nl label.titre{font-size:13px;font-weight:500;color:rgba(255,255,255,.85);display:block;margin-bottom:6px}
+.form-nl input[type=email]{width:100%;border:1px solid rgba(255,255,255,.25);background:rgba(255,255,255,.08);color:#fff;border-radius:8px;padding:12px 14px;font-size:15px;outline:none}
+.form-nl input[type=email]::placeholder{color:rgba(255,255,255,.45)}
+.form-nl input[type=email]:focus{border-color:var(--cyan);box-shadow:0 0 0 3px rgba(37,187,253,.2)}
+.form-nl .options .opt{background:rgba(255,255,255,.06);border-color:rgba(255,255,255,.2);color:#fff}
+.form-nl .options .opt[aria-pressed="true"]{background:var(--cyan);border-color:var(--cyan);color:var(--nuit)}
+.form-nl .consent{display:flex;gap:10px;font-size:13px;color:rgba(255,255,255,.75);align-items:flex-start;cursor:pointer}
+.form-nl .consent input{margin-top:3px;width:16px;height:16px;accent-color:var(--cyan);flex-shrink:0}
+.form-nl .consent a{color:#fff;text-decoration:underline}
+.form-nl .msg{font-size:14px;border-radius:8px;padding:10px 12px}
+.form-nl .msg.ok{background:rgba(43,214,123,.15);color:#9EF0C3}
+.form-nl .msg.err{background:rgba(255,123,123,.15);color:#FFB3B3}
+.form-nl .resume-parc{font-size:12.5px;color:rgba(255,255,255,.6)}
+
+/* Sources */
+.sources{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+@media(max-width:960px){.sources{grid-template-columns:1fr 1fr}}
+@media(max-width:600px){.sources{grid-template-columns:1fr}}
+.src{display:flex;align-items:center;gap:10px;background:var(--blanc);border:1px solid var(--trait);border-radius:8px;padding:9px 13px;font-size:13.5px}
+.src .pt{width:8px;height:8px;border-radius:50%;background:#1FA971;flex-shrink:0}
+.src.ko .pt{background:#C9CBD3}
+.src.ko{color:var(--ardoise)}
+.src span.n{margin-left:auto;font-size:12px;color:var(--ardoise);white-space:nowrap}
+.src a:hover{color:var(--vision)}
+details.sources-plie summary{cursor:pointer;list-style:none}
+details.sources-plie summary::-webkit-details-marker{display:none}
+details.sources-plie summary .voir{pointer-events:none}
+details.sources-plie[open] summary .voir .ico{transform:rotate(90deg)}
+
+footer{background:var(--nuit);color:rgba(255,255,255,.7);padding:36px 0;font-size:14px}
+footer .conteneur{display:flex;flex-wrap:wrap;gap:18px;align-items:center;justify-content:space-between}
+footer img{height:42px;width:auto}
+footer a{color:#fff;border-bottom:1px solid rgba(255,255,255,.3)}
+footer .sig{font-family:var(--f-label);letter-spacing:.2em;font-size:12px;color:rgba(255,255,255,.5);width:100%;border-top:1px solid rgba(255,255,255,.1);padding-top:16px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
+footer .sig button{background:none;border:none;color:rgba(255,255,255,.6);font-family:var(--f-texte);letter-spacing:0;font-size:12.5px;text-decoration:underline}
+
+.toast{position:fixed;left:50%;bottom:24px;transform:translate(-50%,20px);background:var(--marine);color:#fff;border-radius:10px;padding:10px 18px;font-size:14px;opacity:0;pointer-events:none;transition:all .2s;z-index:80;box-shadow:var(--ombre-h)}
+.toast.vu{opacity:1;transform:translate(-50%,0)}
+.haut{position:fixed;right:20px;bottom:20px;width:44px;height:44px;border-radius:50%;background:var(--marine);color:#fff;border:none;display:flex;align-items:center;justify-content:center;box-shadow:var(--ombre-h);opacity:0;pointer-events:none;transition:opacity .2s;z-index:40}
+.haut.vu{opacity:1;pointer-events:auto}
+.haut .ico{transform:rotate(-90deg)}
+.squelette{height:150px;border-radius:12px;background:linear-gradient(90deg,#F0F2F7 25%,#E6E9F1 50%,#F0F2F7 75%);background-size:200% 100%;animation:sq 1.4s infinite;margin-bottom:14px}
+@keyframes sq{to{background-position:-200% 0}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-bouclier" viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></symbol>
+  <symbol id="i-alerte" viewBox="0 0 24 24"><path d="M12 3 2 21h20z"/><path d="M12 10v5M12 18v.5"/></symbol>
+  <symbol id="i-balance" viewBox="0 0 24 24"><path d="M12 3v18M7 21h10M5 7h14"/><path d="m5 7-3 7a3 3 0 0 0 6 0zM19 7l-3 7a3 3 0 0 0 6 0z"/></symbol>
+  <symbol id="i-cadenas" viewBox="0 0 24 24"><rect x="4" y="11" width="16" height="10"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></symbol>
+  <symbol id="i-ia" viewBox="0 0 24 24"><rect x="6" y="6" width="12" height="12"/><path d="M9 2v4M15 2v4M9 18v4M15 18v4M2 9h4M2 15h4M18 9h4M18 15h4"/><path d="M10 10h4v4h-4z"/></symbol>
+  <symbol id="i-cloud" viewBox="0 0 24 24"><path d="M17.5 19H7a5 5 0 1 1 .9-9.9A6 6 0 0 1 19.5 11 4 4 0 0 1 17.5 19z"/></symbol>
+  <symbol id="i-immeuble" viewBox="0 0 24 24"><path d="M3 21h18M6 17v-6M10 17v-6M14 17v-6M18 17v-6M12 3l8 5H4z"/></symbol>
+  <symbol id="i-code" viewBox="0 0 24 24"><path d="m8 6-6 6 6 6M16 6l6 6-6 6"/></symbol>
+  <symbol id="i-tous" viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/></symbol>
+  <symbol id="i-loupe" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m21 21-5-5"/></symbol>
+  <symbol id="i-fleche" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+  <symbol id="i-feu" viewBox="0 0 24 24"><path d="M12 22a7 7 0 0 0 7-7c0-4-3-6-4-10-2 2-3 4-3 6-1-1-2-2-2-4-3 2-5 5-5 8a7 7 0 0 0 7 7z"/></symbol>
+  <symbol id="i-source" viewBox="0 0 24 24"><path d="M4 11a9 9 0 0 1 9 9"/><path d="M4 4a16 16 0 0 1 16 16"/><rect x="4" y="18" width="2" height="2"/></symbol>
+  <symbol id="i-filtres" viewBox="0 0 24 24"><path d="M3 6h18M6 12h12M10 18h4"/></symbol>
+  <symbol id="i-cartes" viewBox="0 0 24 24"><rect x="3" y="3" width="8" height="8"/><rect x="13" y="3" width="8" height="8"/><rect x="3" y="13" width="8" height="8"/><rect x="13" y="13" width="8" height="8"/></symbol>
+  <symbol id="i-liste" viewBox="0 0 24 24"><path d="M9 6h12M9 12h12M9 18h12"/><rect x="3" y="5" width="2" height="2"/><rect x="3" y="11" width="2" height="2"/><rect x="3" y="17" width="2" height="2"/></symbol>
+  <symbol id="i-signet" viewBox="0 0 24 24"><path d="M6 3h12v18l-6-5-6 5z"/></symbol>
+  <symbol id="i-vu" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></symbol>
+  <symbol id="i-lien" viewBox="0 0 24 24"><path d="M10 13a5 5 0 0 0 7.5.5l3-3a5 5 0 0 0-7-7l-1.7 1.7"/><path d="M14 11a5 5 0 0 0-7.5-.5l-3 3a5 5 0 0 0 7 7l1.7-1.7"/></symbol>
+  <symbol id="i-x" viewBox="0 0 24 24"><path d="M18 6 6 18M6 6l12 12"/></symbol>
+  <symbol id="i-mail" viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16"/><path d="m22 6-10 7L2 6"/></symbol>
+  <symbol id="i-serveur" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="7"/><rect x="3" y="14" width="18" height="7"/><path d="M7 6.5h.01M7 17.5h.01"/></symbol>
+  <symbol id="i-horloge" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></symbol>
+  <symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></symbol>
+  <symbol id="i-cravate" viewBox="0 0 24 24"><path d="M9 3h6l-1.5 4L16 18l-4 3-4-3 2.5-11z"/></symbol>
+  <symbol id="i-oeil" viewBox="0 0 24 24"><path d="M2 12s4-7 10-7 10 7 10 7-4 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></symbol>
+  <symbol id="i-etoile" viewBox="0 0 24 24"><path d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1-4.4-4.3 6.1-.9z"/></symbol>
+</svg>
+
+<header class="hero">
+  <div class="conteneur">
+    <div class="hero-haut">
+      <a href="https://airdigitalvision.org/" aria-label="Air Digital Vision, retour au site"><img src="assets/logo-nuit.png" alt="Air Digital Vision" width="126" height="42"></a>
+      <nav class="hero-nav" aria-label="Raccourcis">
+        <a href="#contenu">Actualités</a>
+        <a href="#bloc-sources">Sources</a>
+        <a href="https://airdigitalvision.org/">Air Digital Vision</a>
+        <a class="cta" href="#newsletter"><svg class="ico"><use href="#i-mail"/></svg>Recevoir par email</a>
+      </nav>
+    </div>
+    <div class="hero-corps">
+      <div>
+        <p class="label"><span class="direct" aria-hidden="true"></span>Veille IT · mise à jour chaque matin</p>
+        <h1>L'actualité tech <span>qui compte</span> pour votre organisation</h1>
+        <p class="intro">Sécurité, vulnérabilités, lois, données personnelles, IA et cloud, uniquement depuis des sources officielles. Triée par thème et par importance.</p>
+        <div class="maj" id="maj"><span>Chargement des données…</span></div>
+      </div>
+      <div class="stats" id="stats"></div>
+    </div>
+  </div>
+  <img class="hero-vague" src="assets/vague.png" alt="" aria-hidden="true">
+</header>
+
+<div class="conteneur"><section class="profils" id="profils" hidden aria-labelledby="profils-titre"></section></div>
+
+<div class="barre">
+  <div class="conteneur">
+    <div class="ligne-outils">
+      <label class="recherche"><span class="sr">Rechercher</span><svg class="ico"><use href="#i-loupe"/></svg><input id="q" type="search" placeholder="Rechercher : NIS 2, Fortinet, RGPD, rançongiciel…" autocomplete="off"><kbd>/</kbd></label>
+      <button class="btn-outil" id="ouvrir-filtres" aria-haspopup="dialog"><svg class="ico"><use href="#i-filtres"/></svg><span class="txt">Filtres</span><span class="pastille-nb" id="nb-filtres" hidden></span></button>
+      <div class="bascule-vue" role="group" aria-label="Affichage">
+        <button id="vue-cartes" aria-pressed="true" title="Cartes"><svg class="ico"><use href="#i-cartes"/></svg><span class="sr">Cartes</span></button>
+        <button id="vue-liste" aria-pressed="false" title="Liste"><svg class="ico"><use href="#i-liste"/></svg><span class="sr">Liste</span></button>
+      </div>
+    </div>
+    <nav class="puces-themes" id="puces" aria-label="Thèmes et vues"></nav>
+    <div class="actifs" id="actifs" aria-live="polite"></div>
+  </div>
+</div>
+
+<main>
+  <div class="conteneur">
+    <div id="tendances"></div>
+    <div id="contenu"><div class="squelette"></div><div class="squelette"></div></div>
+
+    <section class="newsletter" id="newsletter" aria-labelledby="nl-titre">
+      <div>
+        <p class="label">Newsletter</p>
+        <h2 id="nl-titre">Votre veille <span>dans votre boîte mail</span></h2>
+        <p>Recevez chaque matin, ou chaque lundi, uniquement les thèmes qui vous concernent.</p>
+        <ul>
+          <li><svg class="ico"><use href="#i-vu"/></svg>Les alertes critiques en premier</li>
+          <li><svg class="ico"><use href="#i-vu"/></svg>Un signalement si un produit de votre parc est concerné</li>
+          <li><svg class="ico"><use href="#i-vu"/></svg>Pas d'email les jours sans nouveauté pour vous</li>
+          <li><svg class="ico"><use href="#i-vu"/></svg>Désinscription en un clic, à tout moment</li>
+        </ul>
+      </div>
+      <form class="form-nl" id="form-nl" novalidate>
+        <div><label class="titre" for="nl-email">Adresse email professionnelle</label><input type="email" id="nl-email" name="EMAIL" placeholder="prenom.nom@entreprise.fr" required autocomplete="email"></div>
+        <div><span class="titre" style="font-size:13px;font-weight:500;color:rgba(255,255,255,.85);display:block;margin-bottom:6px">Thèmes</span><div class="options" id="nl-themes"></div></div>
+        <div><span class="titre" style="font-size:13px;font-weight:500;color:rgba(255,255,255,.85);display:block;margin-bottom:6px">Quoi et quand</span>
+          <div class="options" id="nl-niveau"><button type="button" class="opt" data-v="tout" aria-pressed="false">Tout</button><button type="button" class="opt" data-v="importants" aria-pressed="true">Importants et critiques</button></div>
+          <div class="options" id="nl-frequence" style="margin-top:6px"><button type="button" class="opt" data-v="quotidienne" aria-pressed="true">Chaque matin</button><button type="button" class="opt" data-v="hebdomadaire" aria-pressed="false">Chaque lundi</button></div>
+        </div>
+        <p class="resume-parc" id="nl-parc"></p>
+        <label class="consent"><input type="checkbox" id="nl-consent" required><span>J'accepte de recevoir la newsletter Veille IT d'Air Digital Vision. Mon adresse est conservée par notre prestataire d'emailing (Brevo) et je peux me désinscrire à tout moment. <a id="lien-confid" href="#" target="_blank" rel="noopener">Politique de confidentialité</a></span></label>
+        <div class="msg" id="nl-msg" hidden role="status"></div>
+        <button class="btn btn-grad" type="submit" id="nl-envoyer"><svg class="ico"><use href="#i-mail"/></svg>Je m'inscris</button>
+      </form>
+    </section>
+
+    <details class="bloc sources-plie" id="bloc-sources" hidden>
+      <summary class="bloc-tete">
+        <div class="pastille" style="background:rgba(2,89,245,.08);color:var(--vision)"><svg class="ico"><use href="#i-source"/></svg></div>
+        <div><h2>Nos sources</h2><p id="resume-sources">Publications officielles, lues automatiquement chaque matin.</p></div>
+        <span class="voir">Afficher<svg class="ico"><use href="#i-fleche"/></svg></span>
+      </summary>
+      <div class="sources" id="sources"></div>
+    </details>
+  </div>
+</main>
+
+<footer>
+  <div class="conteneur">
+    <a href="https://airdigitalvision.org/" style="border:none"><img src="assets/logo-nuit.png" alt="Air Digital Vision" width="126" height="42"></a>
+    <p>Un outil <a href="https://airdigitalvision.org/">Air Digital Vision</a>. Les contenus appartiennent à leurs éditeurs. · <a href="mailto:contact@airdigitalvision.org">Nous contacter</a></p>
+    <div class="sig"><span>APPRENDRE. MAÎTRISER. ÉVOLUER.</span><button type="button" id="effacer-prefs">Effacer mes préférences sur cet appareil</button></div>
+  </div>
+</footer>
+
+<div class="voile" id="voile"></div>
+<aside class="panneau" id="panneau" role="dialog" aria-modal="true" aria-labelledby="panneau-titre" aria-hidden="true">
+  <div class="panneau-tete"><h2 id="panneau-titre">Filtres</h2><button type="button" id="fermer-filtres" aria-label="Fermer"><svg class="ico"><use href="#i-x"/></svg></button></div>
+  <div class="panneau-corps" id="panneau-corps"></div>
+  <div class="panneau-pied"><small>Vos choix sont enregistrés sur cet appareil.</small><button type="button" class="btn btn-secondaire" id="reinit">Réinitialiser</button><button type="button" class="btn btn-primaire" id="appliquer">Voir <span id="nb-appliquer"></span></button></div>
+</aside>
+
+<div class="toast" id="toast" role="status"></div>
+<button class="haut" id="haut" aria-label="Revenir en haut"><svg class="ico"><use href="#i-fleche"/></svg></button>
+
+<script src="config.js"></script>
+<script>
+(function(){
+  'use strict';
+  var CFG = window.VEILLE_CONFIG || {};
+  var STYLE = {
+    securite:       {c:'#0259F5', f:'rgba(2,89,245,.08)',   i:'bouclier', d:'Alertes, avis et menaces publiés par les autorités'},
+    vulnerabilites: {c:'#C62F2F', f:'rgba(198,47,47,.08)',  i:'alerte',   d:'Failles graves et failles activement exploitées'},
+    lois:           {c:'#6D2FF7', f:'rgba(109,47,247,.08)', i:'balance',  d:'Textes, obligations, sanctions et consultations'},
+    donnees:        {c:'#7A3FE0', f:'rgba(122,63,224,.08)', i:'cadenas',  d:'RGPD, vie privée, décisions des autorités'},
+    ia:             {c:'#0B84C9', f:'rgba(37,187,253,.12)', i:'ia',       d:'Annonces des éditeurs et encadrement de l\'IA'},
+    cloud:          {c:'#0259F5', f:'rgba(2,89,245,.08)',   i:'cloud',    d:'Infrastructures, hébergement et souveraineté'},
+    transformation: {c:'#000D3A', f:'rgba(0,13,58,.06)',    i:'immeuble', d:'Politiques publiques et transformation numérique'},
+    dev:            {c:'#575962', f:'rgba(87,89,98,.08)',   i:'code',     d:'Outils et pratiques de développement'}
+  };
+  var PROFILS = {
+    dirigeant: {nom:'Dirigeant·e', i:'cravate', themes:['securite','lois','donnees','ia','transformation'], importance:'importants'},
+    dsi:       {nom:'Responsable informatique', i:'serveur', themes:['securite','vulnerabilites','cloud','dev'], importance:'tout'},
+    juriste:   {nom:'Juriste ou DPO', i:'balance', themes:['lois','donnees','ia'], importance:'tout'},
+    dev:       {nom:'Développeur·se', i:'code', themes:['dev','vulnerabilites','cloud','ia'], importance:'tout'}
+  };
+  var NIVEAUX = {critique:'Critique', important:'Important'};
+  var ORIGINES = {FR:'France', UE:'Europe', INT:'International'};
+  var SUJETS = ['NIS 2','RGPD','AI Act','DORA','Cyber Resilience Act','rançongiciel','hameçonnage','fuite de données','souveraineté','SecNumCloud','zero-day','facturation électronique','post-quantique','IA générative'];
+  var PAR_BLOC = 6, PAR_PAGE = 30, CLE = 'adv-veille-v1';
+
+  // ---------- Préférences (stockées dans le navigateur)
+  var DEFAUT = {profil:null, mesThemes:[], parc:[], seulementParc:false, periode:'21', importance:'tout', origines:[], fr:false, masquerLus:false, affichage:'cartes', enregistres:{}, lus:{}, derniereVisite:null, profilsVus:false};
+  var P = charger();
+  function charger(){
+    try{ var o=JSON.parse(localStorage.getItem(CLE)||'{}'); var r={}; for(var k in DEFAUT) r[k]=(k in o)?o[k]:JSON.parse(JSON.stringify(DEFAUT[k])); return r; }
+    catch(e){ return JSON.parse(JSON.stringify(DEFAUT)); }
+  }
+  function sauver(){ try{ localStorage.setItem(CLE,JSON.stringify(P)); }catch(e){} }
+  var visitePrecedente = P.derniereVisite ? new Date(P.derniereVisite) : null;
+  setTimeout(function(){ P.derniereVisite=new Date().toISOString(); sauver(); }, 4000);
+
+  // ---------- État de la page (non enregistré)
+  var V = {vue:'tout', q:'', page:1};
+  var D=null, THEMES=[], NOMS={}, PRODUITS=[];
+  var $=function(id){return document.getElementById(id);};
+  function esc(s){return String(s==null?'':s).replace(/[&<>"']/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c];});}
+  function lienSur(u){return /^https?:\/\//i.test(u||'')?u:'#';}
+  function ico(n){return '<svg class="ico"><use href="#i-'+n+'"/></svg>';}
+  function st(id){return STYLE[id]||{c:'#0259F5',f:'rgba(2,89,245,.08)',i:'tous',d:''};}
+  function sans(s){return (s||'').normalize('NFD').replace(/[̀-ͯ]/g,'').toLowerCase();}
+  function idDe(e){ if(e.id) return e.id; var s=e.lien||e.titre||'',h=0; for(var i=0;i<s.length;i++){h=(h*31+s.charCodeAt(i))|0;} return 'x'+(h>>>0).toString(36); }
+  function ilYa(iso){ if(!iso) return ''; var d=new Date(iso),h=(Date.now()-d)/36e5;
+    if(h<1) return 'il y a moins d\'1 h'; if(h<24) return 'il y a '+Math.floor(h)+' h'; if(h<48) return 'hier';
+    if(h<168) return 'il y a '+Math.floor(h/24)+' j'; return d.toLocaleDateString('fr-FR',{day:'numeric',month:'short'}); }
+  function jourDe(iso){ if(!iso) return 'Date inconnue'; var d=new Date(iso),a=new Date();a.setHours(0,0,0,0);var j=new Date(d);j.setHours(0,0,0,0);
+    var n=Math.round((a-j)/864e5); if(n===0) return 'Aujourd\'hui'; if(n===1) return 'Hier'; return d.toLocaleDateString('fr-FR',{weekday:'long',day:'numeric',month:'long'}); }
+  function rang(e){return e.niveau==='critique'?0:e.niveau==='important'?1:2;}
+  function estNouveau(e){return visitePrecedente && e.date && new Date(e.date)>visitePrecedente;}
+  function parcDe(e){ if(!P.parc.length) return []; var p=e.produits||[]; return P.parc.filter(function(x){return p.indexOf(x)>-1;}); }
+  function origine(e){ return e.pays==='FR'?'FR':e.pays==='UE'?'UE':'INT'; }
+  function toast(t){ var el=$('toast'); el.textContent=t; el.classList.add('vu'); clearTimeout(toast.m); toast.m=setTimeout(function(){el.classList.remove('vu');},2200); }
+
+  // ---------- Chargement
+  fetch('data.json',{cache:'no-store'}).then(function(r){if(!r.ok) throw 0; return r.json();}).then(function(json){
+    if(Array.isArray(json)) json={elements:json.map(function(x){return {titre:x.titre,lien:x.lien,resume:x.resume,source:x.source,date:x.date_iso,theme:'securite',themes:['securite'],niveau:'info',cve:x.cve,cvss:x.cvss};})};
+    json.elements.forEach(function(e){ e.id=idDe(e); e.themes=e.themes||[e.theme]; e.produits=e.produits||[]; e._t=sans(e.titre+' '+(e.resume||'')+' '+e.source+' '+(e.produit||'')+' '+e.produits.join(' ')); });
+    D=json;
+    THEMES=(json.themes&&json.themes.length)?json.themes:Object.keys(STYLE).map(function(k){return {id:k,nom:k};});
+    THEMES.forEach(function(t){NOMS[t.id]=t.nom;});
+    PRODUITS=json.produits||[];
+    var h=location.hash.slice(1); if(NOMS[h]||['enregistres','nouveautes','mavieille','tout'].indexOf(h)>-1) V.vue=h;
+    else if(P.mesThemes.length) V.vue='mavieille';
+    entete(); profils(); tout(); sources(); newsletter();
+  }).catch(function(){
+    $('maj').innerHTML='<span>Données indisponibles pour le moment.</span>';
+    $('contenu').innerHTML='<div class="vide"><h3>Les actualités arrivent</h3><p>Le fichier de veille n\'a pas encore été généré. Il est mis à jour automatiquement chaque matin.</p></div>';
+    newsletter();
+  });
+
+  function tout(){ puces(); actifs(); tendances(); afficher(); }
+
+  // ---------- En-tête et chiffres
+  function entete(){
+    var g=D.genere_le?new Date(D.genere_le):null, S=D.sources||[];
+    var ok=S.filter(function(s){return s.ok;}).length;
+    $('maj').innerHTML=(g?'<span>Mise à jour : <b>'+esc(g.toLocaleDateString('fr-FR',{weekday:'long',day:'numeric',month:'long'}))+' à '+esc(g.toLocaleTimeString('fr-FR',{hour:'2-digit',minute:'2-digit'}))+'</b></span>':'')+
+      (S.length?'<span><b>'+ok+'</b>/'+S.length+' sources consultées</span>':'');
+    var E=D.elements, sem=Date.now()-7*864e5;
+    var crit=E.filter(function(e){return (e.niveau==='critique'&&e.theme!=='vulnerabilites'||e.kev)&&new Date(e.date)>sem;}).length;
+    var nouv=E.filter(estNouveau).length;
+    var C=[
+      {v:crit,n:'alertes critiques cette semaine',cls:'rouge',f:function(){V.vue='tout';P.importance='critiques';P.periode='7';}},
+      {v:visitePrecedente?nouv:E.filter(function(e){return Date.now()-new Date(e.date)<864e5;}).length,n:visitePrecedente?'nouveautés depuis votre dernière visite':'publications des dernières 24 h',cls:'cyan',f:function(){ if(visitePrecedente){V.vue='nouveautes';} else {V.vue='tout';P.periode='1';} }},
+      {v:E.filter(function(e){return e.themes.indexOf('lois')>-1||e.themes.indexOf('donnees')>-1;}).length,n:'lois, réglementation et RGPD',f:function(){V.vue='lois';}},
+      {v:E.filter(function(e){return e.theme==='vulnerabilites';}).length,n:'vulnérabilités graves suivies',f:function(){V.vue='vulnerabilites';}}
+    ];
+    $('stats').innerHTML=C.map(function(c,i){return '<button class="stat '+(c.cls||'')+'" data-i="'+i+'"><span class="v">'+c.v+'</span><span class="n">'+c.n+'</span></button>';}).join('');
+    Array.prototype.forEach.call($('stats').children,function(b){b.onclick=function(){C[+b.dataset.i].f();V.page=1;sauver();changer();allerContenu();};});
+  }
+
+  // ---------- Profils
+  function profils(){
+    var el=$('profils');
+    if(P.profilsVus){ el.hidden=true; return; }
+    el.hidden=false;
+    el.innerHTML='<div><h2 id="profils-titre">Personnalisez votre veille</h2><p>Choisissez un profil : nous gardons les bons thèmes. Vous pourrez tout modifier dans « Filtres ».</p></div><div class="choix">'+
+      Object.keys(PROFILS).map(function(k){return '<button class="profil" data-p="'+k+'">'+ico(PROFILS[k].i)+esc(PROFILS[k].nom)+'</button>';}).join('')+
+      '<button class="fermer" data-p="">Plus tard</button></div>';
+    Array.prototype.forEach.call(el.querySelectorAll('button'),function(b){b.onclick=function(){
+      if(b.dataset.p) appliquerProfil(b.dataset.p);
+      P.profilsVus=true; sauver(); el.hidden=true;
+    };});
+  }
+  function appliquerProfil(k){
+    var p=PROFILS[k]; if(!p){ P.profil=null; P.mesThemes=[]; return; }
+    P.profil=k; P.mesThemes=p.themes.slice(); P.importance=p.importance; V.vue='mavieille'; V.page=1; sauver(); changer();
+    toast('Profil « '+p.nom+' » appliqué');
+  }
+
+  // ---------- Filtrage
+  function filtrer(opts){
+    opts=opts||{};
+    var lim=Date.now()-(+P.periode)*864e5, q=sans(V.q).trim(), mots=q?q.split(/\s+/):[];
+    var vue=opts.vue!==undefined?opts.vue:V.vue;
+    return D.elements.filter(function(e){
+      if(vue==='enregistres') return !!P.enregistres[e.id] && (!mots.length||mots.every(function(m){return e._t.indexOf(m)>-1;}));
+      if(vue==='nouveautes'){ if(!estNouveau(e)) return false; }
+      else if(vue==='mavieille'){ if(P.mesThemes.length&&!e.themes.some(function(t){return P.mesThemes.indexOf(t)>-1;})&&!parcDe(e).length) return false; }
+      else if(vue!=='tout'&&e.themes.indexOf(vue)<0) return false;
+      if(vue!=='nouveautes'&&e.date&&new Date(e.date)<lim) return false;
+      if(P.importance==='importants'&&e.niveau==='info') return false;
+      if(P.importance==='critiques'&&e.niveau!=='critique') return false;
+      if(P.origines.length&&P.origines.indexOf(origine(e))<0) return false;
+      if(P.fr&&e.langue!=='fr') return false;
+      if(P.masquerLus&&P.lus[e.id]) return false;
+      if(P.seulementParc&&P.parc.length&&!parcDe(e).length) return false;
+      if(mots.length&&!mots.every(function(m){return e._t.indexOf(m)>-1;})) return false;
+      return true;
+    });
+  }
+  function nbFiltres(){ return (P.periode!=='21')+(P.importance!=='tout')+(P.origines.length>0)+(P.fr?1:0)+(P.masquerLus?1:0)+(P.seulementParc&&P.parc.length?1:0); }
+
+  // ---------- Puces de vues et thèmes
+  function puces(){
+    var h='', compte=function(v){return filtrer({vue:v}).length;};
+    if(P.mesThemes.length) h+=bouton('mavieille','etoile','Ma veille',compte('mavieille'),'speciale');
+    h+=bouton('tout','tous','Tout',compte('tout'));
+    if(visitePrecedente){ var n=compte('nouveautes'); if(n||V.vue==='nouveautes') h+=bouton('nouveautes',null,'Nouveautés',n,'speciale',true); }
+    var ne=Object.keys(P.enregistres).length; if(ne||V.vue==='enregistres') h+=bouton('enregistres','signet','Enregistrés',filtrer({vue:'enregistres'}).length,'speciale');
+    h+='<span class="sep-v" aria-hidden="true"></span>';
+    THEMES.forEach(function(t){ h+=bouton(t.id,st(t.id).i,t.nom,compte(t.id),'',false,st(t.id).c); });
+    $('puces').innerHTML=h;
+    Array.prototype.forEach.call($('puces').querySelectorAll('.puce'),function(b){b.onclick=function(){V.vue=b.dataset.v;V.page=1;changer();};});
+    var a=$('puces').querySelector('[aria-pressed="true"]'); if(a&&a.scrollIntoView) a.scrollIntoView({block:'nearest',inline:'center'});
+  }
+  function bouton(v,i,nom,n,cls,point,couleur){
+    var actif=V.vue===v;
+    return '<button class="puce '+(cls||'')+'" data-v="'+esc(v)+'" aria-pressed="'+actif+'">'+
+      (point?'<span class="point-nouveau"></span>':i?'<span style="display:flex;color:'+(actif?'#fff':(couleur||'inherit'))+'">'+ico(i)+'</span>':'')+
+      esc(nom)+' <span class="nb">'+n+'</span></button>';
+  }
+
+  // ---------- Filtres actifs
+  function actifs(){
+    var L=filtrer(), f=[];
+    if(V.q) f.push(['Recherche : « '+V.q+' »',function(){V.q='';$('q').value='';}]);
+    if(P.periode!=='21') f.push([{'1':'24 dernières heures','7':'7 derniers jours'}[P.periode],function(){P.periode='21';}]);
+    if(P.importance!=='tout') f.push([P.importance==='critiques'?'Critiques seulement':'Importants et critiques',function(){P.importance='tout';}]);
+    P.origines.forEach(function(o){f.push([ORIGINES[o],function(){P.origines=P.origines.filter(function(x){return x!==o;});}]);});
+    if(P.fr) f.push(['En français',function(){P.fr=false;}]);
+    if(P.masquerLus) f.push(['Non lus',function(){P.masquerLus=false;}]);
+    if(P.seulementParc&&P.parc.length) f.push(['Mon parc ('+P.parc.length+')',function(){P.seulementParc=false;}]);
+    var h=f.map(function(x,i){return '<span class="filtre-actif">'+esc(x[0])+'<button data-i="'+i+'" aria-label="Retirer le filtre '+esc(x[0])+'">'+ico('x')+'</button></span>';}).join('');
+    if(f.length>1) h+='<button class="effacer" id="tout-effacer">Tout effacer</button>';
+    if(f.length) h+='<span class="resultats">'+L.length+' résultat'+(L.length>1?'s':'')+'</span>';
+    $('actifs').innerHTML=h;
+    Array.prototype.forEach.call($('actifs').querySelectorAll('.filtre-actif button'),function(b){b.onclick=function(){f[+b.dataset.i][1]();V.page=1;sauver();changer();};});
+    var te=$('tout-effacer'); if(te) te.onclick=function(){reinitFiltres();V.q='';$('q').value='';changer();};
+    var n=nbFiltres(); $('nb-filtres').hidden=!n; $('nb-filtres').textContent=n;
+  }
+  function reinitFiltres(){ P.periode='21';P.importance='tout';P.origines=[];P.fr=false;P.masquerLus=false;P.seulementParc=false;V.page=1;sauver(); }
+
+  // ---------- Sujets du moment (calculés sur les données)
+  function tendances(){
+    if(V.q||V.vue==='enregistres'){ $('tendances').innerHTML=''; return; }
+    var L=filtrer(), comptes=[];
+    SUJETS.forEach(function(s){ var m=sans(s), n=L.filter(function(e){return e._t.indexOf(m)>-1;}).length; if(n) comptes.push([s,n]); });
+    var prod={}; L.forEach(function(e){ e.produits.forEach(function(p){prod[p]=(prod[p]||0)+1;}); });
+    Object.keys(prod).forEach(function(p){ if(prod[p]>1) comptes.push([p,prod[p]]); });
+    comptes.sort(function(a,b){return b[1]-a[1];}); comptes=comptes.slice(0,8);
+    $('tendances').innerHTML=comptes.length?'<div class="tendances"><span class="label">Sujets du moment</span>'+comptes.map(function(c){return '<button class="tendance" data-s="'+esc(c[0])+'">'+esc(c[0])+'<small>'+c[1]+'</small></button>';}).join('')+'</div>':'';
+    Array.prototype.forEach.call($('tendances').querySelectorAll('.tendance'),function(b){b.onclick=function(){V.q=b.dataset.s;$('q').value=V.q;V.page=1;changer();};});
+  }
+
+  // ---------- Gabarits
+  function etiquettes(e,courant){
+    var h='', pc=parcDe(e);
+    if(estNouveau(e)) h+='<span class="tag nouveau">Nouveau</span>';
+    if(pc.length) h+='<span class="tag parc" title="Concerne votre parc informatique">'+esc(pc.join(', '))+'</span>';
+    if(e.kev) h+='<span class="tag kev">Exploitée</span>';
+    if(NIVEAUX[e.niveau]&&!(e.kev&&e.niveau==='critique')) h+='<span class="tag '+e.niveau+'">'+NIVEAUX[e.niveau]+'</span>';
+    e.themes.forEach(function(t){ if(t!==courant&&NOMS[t]) h+='<span class="tag theme" style="--c:'+st(t).c+'">'+esc(NOMS[t])+'</span>'; });
+    if(e.langue&&e.langue!=='fr') h+='<span class="tag">'+esc(e.langue.toUpperCase())+'</span>';
+    return h?'<div class="etiquettes">'+h+'</div>':'';
+  }
+  function actions(e){
+    var enr=!!P.enregistres[e.id], lu=!!P.lus[e.id];
+    return '<span class="actions">'+
+      '<button class="act" data-a="enr" data-id="'+e.id+'" aria-pressed="'+enr+'" title="'+(enr?'Retirer des enregistrés':'Enregistrer pour plus tard')+'">'+ico('signet')+'</button>'+
+      '<button class="act" data-a="lu" data-id="'+e.id+'" aria-pressed="'+lu+'" title="'+(lu?'Marquer comme non lu':'Marquer comme lu')+'">'+ico('vu')+'</button>'+
+      '<button class="act" data-a="lien" data-id="'+e.id+'" title="Copier le lien">'+ico('lien')+'</button></span>';
+  }
+  function lienA(e,txt){ return '<a href="'+esc(lienSur(e.lien))+'" target="_blank" rel="noopener" data-lu="'+e.id+'">'+txt+'</a>'; }
+  function carte(e,courant,une){
+    return '<article class="carte'+(une?' carte-une':'')+(P.lus[e.id]?' lu':'')+'" style="--c:'+st(e.theme).c+'">'+etiquettes(e,courant)+
+      '<h3>'+lienA(e,esc(e.titre))+'</h3>'+(e.resume?'<p class="resume">'+esc(e.resume)+'</p>':'')+
+      '<div class="pied-carte"><b>'+esc(e.source)+'</b><span>'+esc(ilYa(e.date))+'</span>'+actions(e)+'</div></article>';
+  }
+  function ligne(e,courant){
+    return '<div class="ligne'+(P.lus[e.id]?' lu':'')+'" style="--c:'+st(e.theme).c+'"><span class="pt"></span><span class="t">'+lienA(e,esc(e.titre))+
+      '<span class="s">'+esc(e.source)+' · '+esc(ilYa(e.date))+'</span></span>'+etiquettes(e,courant)+'<span class="q">'+actions(e)+'</span></div>';
+  }
+  function ligneCve(e){
+    var pc=parcDe(e).length?' parc':'';
+    if(!e.cve){
+      return '<div class="cve'+pc+'"><span class="id avis">'+esc(e.source.split(' — ')[0])+'</span>'+
+        (NIVEAUX[e.niveau]?'<span class="score '+(e.niveau==='critique'?'c':'')+' txt">'+NIVEAUX[e.niveau]+'</span>':'<span></span>')+
+        '<span class="desc">'+lienA(e,'<b>'+esc(e.titre)+'</b>')+(e.resume?' · '+esc(e.resume):'')+'</span><span class="quand">'+esc(ilYa(e.date))+actions(e)+'</span></div>';
+    }
+    var s=e.kev?'<span class="score k">KEV</span>':(e.cvss!=null?'<span class="score'+(e.cvss>=9?' c':'')+'" title="Score CVSS sur 10">'+esc(e.cvss)+'</span>':'<span></span>');
+    var nom=e.kev&&e.titre?'<b>'+esc(e.titre.replace(/^CVE-\d+-\d+\s*—\s*/,''))+'.</b> ':(e.produit?'<b>'+esc(e.produit)+'</b> · ':'');
+    return '<div class="cve'+pc+'">'+lienA(e,esc(e.cve)).replace('<a ','<a class="id" ')+s+
+      '<span class="desc">'+nom+esc(e.resume||'')+'</span><span class="quand">'+esc(ilYa(e.date))+actions(e)+'</span></div>';
+  }
+  function tete(id,n,bouton,titre,desc,pastille){
+    var s=st(id);
+    return '<div class="bloc-tete"><div class="pastille" style="'+(pastille||'background:'+s.f+';color:'+s.c)+'">'+ico(s.i)+'</div>'+
+      '<div><h2>'+esc(titre||NOMS[id]||id)+'</h2><p>'+n+' publication'+(n>1?'s':'')+' · '+esc(desc||s.d)+'</p></div>'+
+      (bouton?'<button class="voir" data-v="'+esc(id)+'">Tout voir'+ico('fleche')+'</button>':'')+'</div>';
+  }
+  function recents(L){return L.slice().sort(function(a,b){return (b.date||'')>(a.date||'')?1:-1;});}
+  function parPriorite(L){return L.slice().sort(function(a,b){return (parcDe(b).length-parcDe(a).length)||(rang(a)-rang(b))||((b.date||'')>(a.date||'')?1:-1);});}
+  function rendre(L,courant){
+    if(courant==='vulnerabilites') return '<div class="liste-cve">'+L.map(ligneCve).join('')+'</div>';
+    if(P.affichage==='liste') return '<div class="liste">'+L.map(function(e){return ligne(e,courant);}).join('')+'</div>';
+    return '<div class="grille">'+L.map(function(e){return carte(e,courant);}).join('')+'</div>';
+  }
+
+  // ---------- Affichage principal
+  function afficher(){
+    var L=filtrer(), h='';
+    if(D.demo) h+='<div class="bandeau-demo"><b>Aperçu avec des données d\'exemple.</b> Les vraies actualités apparaîtront après la première collecte automatique.</div>';
+    if(!L.length){
+      var msg=V.vue==='enregistres'?'<h3>Aucune publication enregistrée</h3><p>Cliquez sur l\'icône signet d\'une actualité pour la retrouver ici.</p>':
+        '<h3>Aucune publication</h3><p>Aucun résultat avec ces filtres.</p><div class="options">'+
+        (P.periode!=='21'?'<button class="opt" data-x="periode">Élargir à 21 jours</button>':'')+
+        (P.importance!=='tout'?'<button class="opt" data-x="importance">Toutes les importances</button>':'')+
+        (V.q?'<button class="opt" data-x="q">Effacer la recherche</button>':'')+
+        (V.vue!=='tout'?'<button class="opt" data-x="tout">Voir tous les thèmes</button>':'')+'</div>';
+      $('contenu').innerHTML=h+'<div class="vide">'+msg+'</div>';
+      Array.prototype.forEach.call($('contenu').querySelectorAll('[data-x]'),function(b){b.onclick=function(){var x=b.dataset.x;
+        if(x==='periode')P.periode='21'; if(x==='importance')P.importance='tout'; if(x==='q'){V.q='';$('q').value='';} if(x==='tout')V.vue='tout'; sauver(); changer();};});
+      return;
+    }
+    var vueGroupee=(V.vue==='tout'||V.vue==='mavieille')&&!V.q;
+    if(vueGroupee){
+      var sem=Date.now()-7*864e5, vus={};
+      var une=recents(L.filter(function(e){return e.niveau==='critique'&&new Date(e.date)>sem&&(e.theme!=='vulnerabilites'||e.kev);})).slice(0,6);
+      if(une.length){ une.forEach(function(e){vus[e.id]=1;});
+        h+='<section class="bloc une"><div class="bloc-tete"><div class="pastille">'+ico('feu')+'</div><div><h2>À traiter en priorité</h2><p>Alertes critiques et failles exploitées des 7 derniers jours</p></div></div><div class="grille-une">'+une.map(function(e){return carte(e,null,true);}).join('')+'</div></section>'; }
+      if(P.parc.length){
+        var lp=parPriorite(L.filter(function(e){return parcDe(e).length;}));
+        h+='<section class="bloc bloc-parc"><div class="bloc-tete"><div class="pastille">'+ico('serveur')+'</div><div><h2>Votre parc informatique</h2><p>'+(lp.length?lp.length+' publication'+(lp.length>1?'s':'')+' concernant '+esc(P.parc.join(', ')):'Rien ne concerne '+esc(P.parc.join(', '))+' sur la période. Bonne nouvelle.')+'</p></div><button class="voir" id="modifier-parc">Modifier'+ico('fleche')+'</button></div>'+(lp.length?rendre(lp.slice(0,PAR_BLOC),null):'')+'</section>';
+      }
+      var ordre=THEMES.slice();
+      if(V.vue==='mavieille') ordre=ordre.filter(function(t){return P.mesThemes.indexOf(t.id)>-1;});
+      ordre.forEach(function(t){
+        var lt=L.filter(function(e){return e.themes.indexOf(t.id)>-1;}); if(!lt.length) return;
+        var choix=t.id==='vulnerabilites'?parPriorite(lt).slice(0,8):recents(lt).slice(0,PAR_BLOC);
+        h+='<section class="bloc" id="t-'+esc(t.id)+'">'+tete(t.id,lt.length,lt.length>choix.length)+rendre(choix,t.id)+'</section>';
+      });
+    } else {
+      var id=V.vue, liste=(id==='vulnerabilites'?parPriorite(L):V.q?parPriorite(L):recents(L)), vis=liste.slice(0,V.page*PAR_PAGE);
+      var titre={tout:'Résultats',mavieille:'Ma veille',nouveautes:'Nouveautés',enregistres:'Enregistrés'}[id];
+      var desc={nouveautes:'depuis votre dernière visite',enregistres:'à relire plus tard',tout:'triés par pertinence',mavieille:'triés par pertinence'}[id];
+      var pst=titre?'background:rgba(2,89,245,.08);color:var(--vision)':null;
+      h+='<section class="bloc">'+(titre?tete('x',L.length,false,titre,desc,pst).replace(ico('tous'),ico(id==='enregistres'?'signet':id==='nouveautes'?'horloge':'loupe')):tete(id,L.length,false));
+      if(id==='vulnerabilites'||V.q||P.affichage==='liste') h+=rendre(vis,id);
+      else { var jour='',ouvert=false; vis.forEach(function(e){ var j=jourDe(e.date); if(j!==jour){ if(ouvert) h+='</div>'; h+='<p class="jour">'+esc(j)+'</p><div class="grille">'; ouvert=true; jour=j; } h+=carte(e,id); }); if(ouvert) h+='</div>'; }
+      if(liste.length>vis.length) h+='<button class="plus" id="plus">Afficher plus ('+(liste.length-vis.length)+' restantes)</button>';
+      h+='</section>';
+    }
+    $('contenu').innerHTML=h;
+    Array.prototype.forEach.call($('contenu').querySelectorAll('.voir[data-v]'),function(b){b.onclick=function(){V.vue=b.dataset.v;V.page=1;changer();allerContenu();};});
+    var mp=$('modifier-parc'); if(mp) mp.onclick=function(){ouvrirFiltres('parc');};
+    var p=$('plus'); if(p) p.onclick=function(){V.page++;afficher();};
+  }
+
+  // Actions sur les cartes (délégation)
+  document.addEventListener('click',function(ev){
+    var a=ev.target.closest('[data-lu]');
+    if(a&&!P.lus[a.dataset.lu]){ P.lus[a.dataset.lu]=Date.now(); sauver(); setTimeout(function(){ var c=a.closest('.carte,.ligne'); if(c) c.classList.add('lu'); var b=document.querySelector('.act[data-a="lu"][data-id="'+a.dataset.lu+'"]'); if(b) b.setAttribute('aria-pressed','true'); },300); return; }
+    var b=ev.target.closest('.act'); if(!b) return;
+    var id=b.dataset.id, e=D.elements.filter(function(x){return x.id===id;})[0]; if(!e) return;
+    if(b.dataset.a==='enr'){ if(P.enregistres[id]) delete P.enregistres[id]; else P.enregistres[id]=Date.now(); sauver(); toast(P.enregistres[id]?'Ajouté à vos enregistrés':'Retiré de vos enregistrés'); puces(); if(V.vue==='enregistres') afficher(); else b.setAttribute('aria-pressed',!!P.enregistres[id]); }
+    if(b.dataset.a==='lu'){ if(P.lus[id]) delete P.lus[id]; else P.lus[id]=Date.now(); sauver(); if(P.masquerLus) tout(); else { b.setAttribute('aria-pressed',!!P.lus[id]); var c=b.closest('.carte,.ligne'); if(c) c.classList.toggle('lu',!!P.lus[id]); } }
+    if(b.dataset.a==='lien'){ var u=e.lien; (navigator.clipboard?navigator.clipboard.writeText(u):Promise.reject()).then(function(){toast('Lien copié');},function(){prompt('Copiez le lien :',u);}); }
+  });
+
+  // ---------- Panneau de filtres
+  var brouillon=null;
+  function ouvrirFiltres(focus){
+    brouillon=JSON.parse(JSON.stringify(P)); dessinerPanneau();
+    $('panneau').classList.add('ouvert'); $('voile').classList.add('ouvert'); $('panneau').setAttribute('aria-hidden','false'); document.body.classList.add('bloque');
+    setTimeout(function(){ var el=focus?$('g-'+focus):null; if(el) el.scrollIntoView({block:'start'}); $('fermer-filtres').focus(); },260);
+  }
+  function fermerFiltres(){ $('panneau').classList.remove('ouvert'); $('voile').classList.remove('ouvert'); $('panneau').setAttribute('aria-hidden','true'); document.body.classList.remove('bloque'); $('ouvrir-filtres').focus(); }
+  function opts(groupe,liste,courant,multi,cls){
+    return '<div class="options" data-g="'+groupe+'" data-multi="'+(multi?1:0)+'">'+liste.map(function(o){
+      var on=multi?courant.indexOf(o[0])>-1:courant===o[0];
+      return '<button type="button" class="opt '+(cls||'')+'" data-v="'+esc(o[0])+'" aria-pressed="'+on+'">'+esc(o[1])+'</button>';}).join('')+'</div>';
+  }
+  function dessinerPanneau(){
+    var B=brouillon, h='';
+    h+='<div class="groupe"><h3>'+ico('etoile')+'Mon profil</h3><p class="aide">Choisit les thèmes de « Ma veille ».</p>'+opts('profil',Object.keys(PROFILS).map(function(k){return [k,PROFILS[k].nom];}),B.profil||'',false)+'</div>';
+    h+='<div class="groupe"><h3>'+ico('tous')+'Mes thèmes</h3><p class="aide">Les thèmes affichés dans « Ma veille » et proposés pour la newsletter.</p>'+opts('mesThemes',THEMES.map(function(t){return [t.id,t.nom];}),B.mesThemes,true)+'</div>';
+    h+='<div class="groupe" id="g-parc"><h3>'+ico('serveur')+'Mon parc informatique</h3><p class="aide">Sélectionnez les produits que vous utilisez : les publications qui les citent sont signalées et remontées en premier.</p>'+
+      opts('parc',PRODUITS.map(function(p){return [p,p];}),B.parc,true,'parc')+
+      '<label class="interrupteur" style="margin-top:10px">Afficher seulement ce qui concerne mon parc<input type="checkbox" data-k="seulementParc"'+(B.seulementParc?' checked':'')+'></label></div>';
+    h+='<div class="groupe"><h3>'+ico('horloge')+'Période</h3>'+opts('periode',[['1','24 heures'],['7','7 jours'],['21','21 jours']],B.periode,false)+'</div>';
+    h+='<div class="groupe"><h3>'+ico('alerte')+'Importance</h3>'+opts('importance',[['tout','Tout'],['importants','Importants et critiques'],['critiques','Critiques seulement']],B.importance,false)+'</div>';
+    h+='<div class="groupe"><h3>'+ico('globe')+'Origine des sources</h3><p class="aide">Aucune sélection = toutes les origines.</p>'+opts('origines',[['FR','France'],['UE','Europe'],['INT','International']],B.origines,true)+
+      '<label class="interrupteur" style="margin-top:10px">Publications en français seulement<input type="checkbox" data-k="fr"'+(B.fr?' checked':'')+'></label></div>';
+    h+='<div class="groupe"><h3>'+ico('oeil')+'Lecture</h3><label class="interrupteur">Masquer ce que j\'ai déjà lu<input type="checkbox" data-k="masquerLus"'+(B.masquerLus?' checked':'')+'></label></div>';
+    $('panneau-corps').innerHTML=h;
+    Array.prototype.forEach.call($('panneau-corps').querySelectorAll('.options'),function(g){
+      g.onclick=function(ev){ var b=ev.target.closest('.opt'); if(!b) return; var k=g.dataset.g, v=b.dataset.v;
+        if(g.dataset.multi==='1'){ var a=brouillon[k], i=a.indexOf(v); if(i>-1) a.splice(i,1); else a.push(v); if(k==='mesThemes') brouillon.profil=null; }
+        else if(k==='profil'){ if(brouillon.profil===v){brouillon.profil=null;} else {brouillon.profil=v; brouillon.mesThemes=PROFILS[v].themes.slice(); brouillon.importance=PROFILS[v].importance;} }
+        else brouillon[k]=v;
+        dessinerPanneau(); };
+    });
+    Array.prototype.forEach.call($('panneau-corps').querySelectorAll('input[data-k]'),function(c){c.onchange=function(){brouillon[c.dataset.k]=c.checked;compterBrouillon();};});
+    compterBrouillon();
+  }
+  function compterBrouillon(){ var sauv=P; P=brouillon; var vue=V.vue; if(vue==='mavieille'&&!P.mesThemes.length) vue='tout'; var n=filtrer({vue:vue}).length; P=sauv; $('nb-appliquer').textContent=n+' résultat'+(n>1?'s':''); }
+  $('ouvrir-filtres').onclick=function(){ouvrirFiltres();};
+  $('fermer-filtres').onclick=fermerFiltres; $('voile').onclick=fermerFiltres;
+  $('appliquer').onclick=function(){ var avaitThemes=P.mesThemes.length; P=brouillon; if(P.mesThemes.length&&!avaitThemes) V.vue='mavieille'; if(V.vue==='mavieille'&&!P.mesThemes.length) V.vue='tout'; V.page=1; sauver(); fermerFiltres(); changer(); majNewsletter(); };
+  $('reinit').onclick=function(){ brouillon.periode='21';brouillon.importance='tout';brouillon.origines=[];brouillon.fr=false;brouillon.masquerLus=false;brouillon.seulementParc=false; dessinerPanneau(); };
+
+  // ---------- Recherche, clavier, affichage
+  var minuteur;
+  $('q').addEventListener('input',function(){clearTimeout(minuteur);var v=this.value;minuteur=setTimeout(function(){V.q=v.trim();V.page=1;changer();},200);});
+  document.addEventListener('keydown',function(ev){
+    if(ev.key==='/'&&!/input|textarea|select/i.test(document.activeElement.tagName)){ev.preventDefault();$('q').focus();}
+    if(ev.key==='Escape'){ if($('panneau').classList.contains('ouvert')) fermerFiltres(); else if(document.activeElement===$('q')&&V.q){$('q').value='';V.q='';changer();} }
+  });
+  function majVue(){ $('vue-cartes').setAttribute('aria-pressed',P.affichage==='cartes'); $('vue-liste').setAttribute('aria-pressed',P.affichage==='liste'); }
+  $('vue-cartes').onclick=function(){P.affichage='cartes';sauver();majVue();afficher();};
+  $('vue-liste').onclick=function(){P.affichage='liste';sauver();majVue();afficher();};
+  majVue();
+  if(window.matchMedia('(max-width:600px)').matches) $('q').placeholder='Rechercher…';
+  function changer(){ var h=V.vue==='tout'||(V.vue==='mavieille')?'':'#'+V.vue; history.replaceState(null,'',location.pathname+location.search+h); tout(); }
+  function allerContenu(){ var y=document.querySelector('.barre').getBoundingClientRect().top+window.scrollY; window.scrollTo({top:y,behavior:'smooth'}); }
+  window.addEventListener('scroll',function(){ $('haut').classList.toggle('vu',window.scrollY>900); },{passive:true});
+  $('haut').onclick=function(){window.scrollTo({top:0,behavior:'smooth'});};
+  $('effacer-prefs').onclick=function(){ if(!confirm('Effacer vos thèmes, votre parc, vos enregistrés et l\'historique de lecture sur cet appareil ?')) return; try{localStorage.removeItem(CLE);}catch(e){} location.hash=''; location.reload(); };
+
+  // ---------- Sources
+  function sources(){
+    var S=(D.sources||[]).slice().sort(function(a,b){return (b.ok-a.ok)||(b.nombre-a.nombre);}); if(!S.length) return;
+    $('bloc-sources').hidden=false;
+    var ok=S.filter(function(s){return s.ok;}).length;
+    $('resume-sources').textContent=ok+' sources officielles consultées sur '+S.length+' lors de la dernière collecte.';
+    $('sources').innerHTML=S.map(function(s){return '<div class="src'+(s.ok?'':' ko')+'"><span class="pt" title="'+(s.ok?'Consultée':'Indisponible lors de la dernière collecte')+'"></span><a href="'+esc(lienSur(s.url))+'" target="_blank" rel="noopener">'+esc(s.nom)+'</a><span class="n">'+(s.ok?s.nombre:'indisponible')+'</span></div>';}).join('');
+  }
+
+  // ---------- Newsletter (Brevo)
+  var NL={themes:[],niveau:'importants',frequence:'quotidienne'};
+  function newsletter(){
+    $('lien-confid').href=CFG.confidentialiteUrl||'#';
+    var T=THEMES.length?THEMES:Object.keys(STYLE).map(function(k){return {id:k,nom:k};});
+    NL.themes=P.mesThemes.length?P.mesThemes.slice():['securite','vulnerabilites','lois','donnees'];
+    function dessiner(){ $('nl-themes').innerHTML=T.map(function(t){return '<button type="button" class="opt" data-v="'+t.id+'" aria-pressed="'+(NL.themes.indexOf(t.id)>-1)+'">'+esc(t.nom)+'</button>';}).join(''); }
+    dessiner();
+    $('nl-themes').onclick=function(ev){var b=ev.target.closest('.opt');if(!b)return;var i=NL.themes.indexOf(b.dataset.v);if(i>-1)NL.themes.splice(i,1);else NL.themes.push(b.dataset.v);dessiner();};
+    ['niveau','frequence'].forEach(function(k){ $('nl-'+k).onclick=function(ev){var b=ev.target.closest('.opt');if(!b)return;NL[k]=b.dataset.v;Array.prototype.forEach.call(this.children,function(x){x.setAttribute('aria-pressed',x===b);});}; });
+    majNewsletter();
+    $('form-nl').onsubmit=inscrire;
+  }
+  function majNewsletter(){ $('nl-parc').innerHTML=P.parc.length?'Votre parc ('+esc(P.parc.join(', '))+') sera aussi surveillé dans vos emails.':'Astuce : renseignez « Mon parc informatique » dans les filtres pour être prévenu quand vos outils sont concernés.'; }
+  function message(t,ok){ var m=$('nl-msg'); m.hidden=false; m.className='msg '+(ok?'ok':'err'); m.textContent=t; }
+  function inscrire(ev){
+    ev.preventDefault();
+    var email=$('nl-email').value.trim();
+    if(!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email)) return message('Saisissez une adresse email valide.');
+    if(!NL.themes.length) return message('Choisissez au moins un thème.');
+    if(!$('nl-consent').checked) return message('Cochez la case d\'accord pour vous inscrire.');
+    if(!CFG.brevoFormUrl){ return message('Les inscriptions ouvrent bientôt. En attendant, écrivez-nous à '+(CFG.contact||'contact@airdigitalvision.org')+'.'); }
+    var fd=new FormData();
+    fd.append('EMAIL',email); fd.append('THEMES',NL.themes.join(',')); fd.append('NIVEAU',NL.niveau); fd.append('FREQUENCE',NL.frequence);
+    fd.append('PARC',P.parc.join(',')); fd.append('OPT_IN','1'); fd.append('email_address_check',''); fd.append('locale','fr');
+    $('nl-envoyer').disabled=true;
+    fetch(CFG.brevoFormUrl,{method:'POST',body:fd,mode:'no-cors'}).then(function(){
+      message('Merci ! Un email de confirmation vient de vous être envoyé. Cliquez sur le lien qu\'il contient pour activer votre inscription.',true);
+      $('form-nl').reset(); P.newsletter=true;
+    }).catch(function(){ message('L\'inscription n\'a pas abouti. Réessayez dans un instant.'); }).then(function(){ $('nl-envoyer').disabled=false; });
+  }
+})();
+</script>
+</body>
+</html>
