@@ -319,3 +319,4 @@ main,section{max-width:100%}
 .demo .demo-btns .btn{align-self:stretch;justify-content:center;text-align:center}
 .btn-secondaire.violet{color:var(--elan);border-color:var(--elan)}
 .btn-secondaire.violet:hover{background:rgba(109,47,247,.06)}
+.defile-piste img[alt="Visa"],.defile-piste img[alt="Stripe"],.defile-piste img[alt="Matrix"]{max-height:40px}
