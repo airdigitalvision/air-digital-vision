@@ -769,7 +769,7 @@ footer{background:#fff;border-top:1px solid var(--line);padding:48px 0 32px;font
     fd.append("EMAIL", email); fd.append("OPT_IN", "1"); fd.append("email_address_check", ""); fd.append("locale", "fr"); fd.append("html_type", "simple");
     $("#nl-send").disabled = true;
     fetch(url, { method: "POST", body: fd, mode: "no-cors" })
-      .then(() => { $("#nl-form").reset(); say("Demande envoyée. Surveillez votre boîte mail pour confirmer l'inscription.", true); },
+      .then(() => { $("#nl-form").reset(); say("Demande envoyée. Ouvrez l'e-mail reçu et cliquez sur le bouton pour confirmer. Rien reçu ? Regardez dans vos indésirables.", true); },
             () => say("L'inscription n'a pas abouti. Réessayez dans un instant."))
       .finally(() => { $("#nl-send").disabled = false; });
   });
