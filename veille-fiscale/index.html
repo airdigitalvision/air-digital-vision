@@ -171,6 +171,15 @@ mark{background:#DDE8FF;color:inherit;border-radius:3px;padding:0 2px}
 .subscribe h3{color:#fff}
 .subscribe p{color:rgba(255,255,255,.72);font-size:14px;margin:0 0 16px}
 .subscribe .btn{width:100%;justify-content:center}
+.nl-form{display:grid;gap:10px}
+.nl-form input[type=email]{width:100%;min-width:0;border:1px solid rgba(255,255,255,.3);background:rgba(255,255,255,.08);color:#fff;border-radius:var(--r);padding:11px 14px;font-size:16px}
+.nl-form input[type=email]::placeholder{color:rgba(255,255,255,.55)}
+.nl-form input[type=email]:focus{outline:2px solid var(--signal);outline-offset:1px}
+.nl-form .consent{display:flex;gap:8px;align-items:flex-start;font-size:13px;line-height:1.45;color:rgba(255,255,255,.75);cursor:pointer}
+.nl-form .consent input{margin:2px 0 0;width:16px;height:16px;flex-shrink:0;accent-color:var(--signal)}
+.nl-form .consent a{color:#fff}
+.subscribe .nl-msg{margin:0;font-size:14px;color:#FFB3B3}
+.subscribe .nl-msg.ok{color:#9EF0C3}
 .side-ad{border-style:dashed}
 .side-ad .ad-label{font:500 11px/1 var(--f-label);letter-spacing:.12em;text-transform:uppercase;color:var(--ardoise)}
 .side-ad p{font-size:14px;color:var(--ardoise);margin:0 0 12px}
@@ -202,6 +211,18 @@ mark{background:#DDE8FF;color:inherit;border-radius:3px;padding:0 2px}
 .section{padding:80px 0;border-top:1px solid var(--line)}
 .section-head{max-width:680px;margin-bottom:32px}
 .section-head p{color:var(--ardoise);margin:16px 0 0}
+#outils{padding:40px 0}
+.fold>summary{display:flex;align-items:center;justify-content:space-between;gap:24px;cursor:pointer;list-style:none}
+.fold>summary::-webkit-details-marker{display:none}
+.fold>summary .section-head{margin:0}
+.fold[open]>summary{margin-bottom:32px}
+.fold-btn{flex-shrink:0;display:inline-flex;align-items:center;gap:8px;border:1.5px solid var(--vision);color:var(--vision);border-radius:var(--r);padding:10px 16px;font-size:15px;font-weight:500}
+.fold>summary:hover .fold-btn{background:var(--tint)}
+.fold-btn svg{width:18px;height:18px;transition:transform .2s}
+.fold[open] .fold-btn svg{transform:rotate(180deg)}
+.fold .t-close,.fold[open] .t-open{display:none}
+.fold[open] .t-close{display:inline}
+@media(max-width:640px){.fold>summary{flex-direction:column;align-items:flex-start;gap:16px}}
 .seg{display:inline-flex;background:#fff;border:1px solid var(--line);border-radius:999px;padding:4px;gap:2px}
 .seg button{border:0;background:transparent;padding:8px 16px;border-radius:999px;font-size:14px;font-weight:500;cursor:pointer;color:var(--ardoise)}
 .seg button[aria-pressed="true"]{background:var(--vision);color:#fff}
@@ -300,7 +321,7 @@ footer{background:#fff;border-top:1px solid var(--line);padding:48px 0 32px;font
       <a href="#outils">Outils de veille</a>
       <a href="#offres">Nos offres</a>
     </nav>
-    <a class="btn btn-cta" href="#" data-mail="Recevoir la veille par e-mail">
+    <a class="btn btn-cta" href="#newsletter">
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 6h16v12H4z"/><path d="m4 7 8 6 8-6"/></svg>
       <span>Recevoir la veille</span>
     </a>
@@ -360,11 +381,17 @@ footer{background:#fff;border-top:1px solid var(--line);padding:48px 0 32px;font
   </main>
 
   <aside class="aside" aria-label="Informations complémentaires">
-    <div class="panel subscribe">
+    <div class="panel subscribe" id="newsletter">
       <span class="label">Chaque matin</span>
       <h3>La veille dans votre boîte mail</h3>
       <p>Un e-mail court, classé par domaine. Rien à installer, désinscription en un clic.</p>
-      <a class="btn btn-cta" href="#" data-mail="Recevoir la veille par e-mail">M'inscrire</a>
+      <form class="nl-form" id="nl-form" novalidate>
+        <label class="sr-only" for="nl-email">Votre adresse e-mail</label>
+        <input type="email" id="nl-email" name="EMAIL" placeholder="Votre adresse e-mail" autocomplete="email" required>
+        <label class="consent"><input type="checkbox" id="nl-ok" required><span>J'accepte de recevoir la veille par e-mail. <a href="https://airdigitalvision.org/confidentialite.html" target="_blank" rel="noopener">Confidentialité</a></span></label>
+        <p class="nl-msg" id="nl-msg" role="status" hidden></p>
+        <button class="btn btn-cta" type="submit" id="nl-send">M'inscrire</button>
+      </form>
     </div>
 
     <div class="panel">
@@ -395,12 +422,16 @@ footer{background:#fff;border-top:1px solid var(--line);padding:48px 0 32px;font
 
 <section class="section" id="outils" aria-labelledby="outils-title">
   <div class="wrap">
+    <details class="fold" id="outils-fold">
+    <summary>
     <div class="section-head">
       <span class="label">Boîte à outils</span>
       <h2 id="outils-title">Montez votre propre veille, gratuite ou clé en main</h2>
       <div class="rule"></div>
       <p>Open source pour garder la main sur vos données, payant pour démarrer vite. Choisissez votre besoin, on vous montre les outils qui y répondent.</p>
     </div>
+    <span class="fold-btn"><span class="t-open">Afficher</span><span class="t-close">Masquer</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></span>
+    </summary>
 
     <div class="tools-ctrl">
       <div class="seg" role="group" aria-label="Type de solution" id="seg">
@@ -434,6 +465,7 @@ footer{background:#fff;border-top:1px solid var(--line);padding:48px 0 32px;font
         <div class="price">Abonnements professionnels</div>
       </div>
     </div>
+    </details>
   </div>
 </section>
 
@@ -462,7 +494,7 @@ footer{background:#fff;border-top:1px solid var(--line);padding:48px 0 32px;font
         <ul>
           <li><a href="#veille">Veille du jour</a></li>
           <li><a href="#outils">Outils de veille</a></li>
-          <li><a href="#" data-mail="Recevoir la veille par e-mail">Recevoir par e-mail</a></li>
+          <li><a href="#newsletter">Recevoir par e-mail</a></li>
         </ul>
       </div>
       <div>
@@ -475,8 +507,8 @@ footer{background:#fff;border-top:1px solid var(--line);padding:48px 0 32px;font
       </div>
     </div>
     <div class="legal">
-      <span>© <span id="yr"></span> Air Digital Vision. Les encarts marqués « Sponsorisé » ou « Partenaire » sont de la publicité.</span>
-      <span>Réalisation <a href="https://dmc-technologies.fr" rel="noopener">DMC Technologies</a></span>
+      <span>© <span id="yr"></span> Air Digital Vision</span>
+      <span>Réalisation Air Digital Vision</span>
     </div>
   </div>
 </footer>
@@ -711,6 +743,34 @@ footer{background:#fff;border-top:1px solid var(--line);padding:48px 0 32px;font
   $("#seg").addEventListener("click", e => { const b = e.target.closest("[data-t]"); if (!b) return;
     tstate.type = b.dataset.t; $("#seg").querySelectorAll("button").forEach(x => x.setAttribute("aria-pressed", x === b)); renderTools(); });
   $("#needs").addEventListener("click", e => { const b = e.target.closest("[data-need]"); if (!b) return; tstate.need = b.dataset.need; renderNeeds(); renderTools(); });
+
+  /* ---------- section outils repliable ---------- */
+  const openTools = () => { $("#outils-fold").open = true; };
+  document.querySelectorAll('a[href="#outils"]').forEach(a => a.addEventListener("click", openTools));
+  if (location.hash === "#outils") openTools();
+
+  /* ---------- newsletter ----------
+     Inscription automatique : ajouter dans config.js
+     window.ADV_BREVO_FORM_URL = "https://…sibforms.com/serve/…";
+     Sans cette adresse, la demande est préparée dans la messagerie du visiteur. */
+  $("#nl-form").addEventListener("submit", e => {
+    e.preventDefault();
+    const email = $("#nl-email").value.trim(), url = window.ADV_BREVO_FORM_URL || "";
+    const say = (t, ok) => { const m = $("#nl-msg"); m.hidden = false; m.className = "nl-msg" + (ok ? " ok" : ""); m.textContent = t; };
+    if (!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email)) return say("Saisissez une adresse e-mail valide.");
+    if (!$("#nl-ok").checked) return say("Cochez la case pour accepter de recevoir la veille.");
+    if (!url) {
+      location.href = mailto("Inscription à la veille par e-mail") + "&body=" + encodeURIComponent("Bonjour,\n\nJe souhaite recevoir la veille Fiscalité, Comptabilité et Audit à cette adresse : " + email + "\n");
+      return say("Votre messagerie s'ouvre : envoyez le message préparé pour finaliser l'inscription. Rien ne s'ouvre ? Écrivez à " + CONTACT + ".", true);
+    }
+    const fd = new FormData();
+    fd.append("EMAIL", email); fd.append("OPT_IN", "1"); fd.append("email_address_check", ""); fd.append("locale", "fr");
+    $("#nl-send").disabled = true;
+    fetch(url, { method: "POST", body: fd, mode: "no-cors" })
+      .then(() => { $("#nl-form").reset(); say("Demande envoyée. Surveillez votre boîte mail pour confirmer l'inscription.", true); },
+            () => say("L'inscription n'a pas abouti. Réessayez dans un instant."))
+      .finally(() => { $("#nl-send").disabled = false; });
+  });
 
   /* ---------- offres ---------- */
   $("#offer-grid").innerHTML = OFFRES.map(o => `<article class="offer">
