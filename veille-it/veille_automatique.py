@@ -116,9 +116,9 @@ MOTS_CLES = {t: [re.compile(p) for p in ps] for t, ps in MOTS_CLES.items()}
 
 # Éditeurs et produits détectés dans les titres et résumés (filtre « Mon parc informatique »)
 PRODUITS = {
-    "Microsoft": r"microsoft|windows|\bexchange\b|sharepoint|\boffice ?365\b|\bm365\b|outlook|\bazure\b|\bteams\b|\bedge\b",
-    "Apple": r"\bapple\b|\bios\b|\bipados\b|\bmacos\b|safari|iphone",
-    "Google / Android": r"\bgoogle\b|android|chrome|chromium|workspace",
+    "Microsoft": r"microsoft|\bwindows (server|1[01]|kernel|defender|update)\b|\b(in|for|dans) (the )?windows\b.{0,80}(allows an (un)?authorized|permet)|\bexchange (server|online)\b|sharepoint|\boffice ?365\b|\bm365\b|\boutlook\b|\bazure\b",
+    "Apple": r"\bapple\b|(?<!cisco )\bios \d|\bipados\b|\bmacos\b|\bsafari\b|\biphone",
+    "Google / Android": r"\bgoogle\b|\bandroid\b|\bchrome\b|\bchromium\b",
     "Linux": r"\blinux\b|ubuntu|debian|red ?hat|\brhel\b|kernel",
     "Cisco": r"\bcisco\b",
     "Fortinet": r"fortinet|fortios|fortigate|forti\w+",
@@ -131,7 +131,7 @@ PRODUITS = {
     "Stormshield": r"stormshield",
     "WordPress": r"wordpress",
     "Apache": r"\bapache\b|tomcat|struts",
-    "Oracle": r"\boracle\b|weblogic|\bjava\b",
+    "Oracle": r"\boracle\b|weblogic",
     "SAP": r"\bsap\b",
     "Atlassian": r"atlassian|confluence|\bjira\b",
     "Mozilla Firefox": r"firefox|thunderbird|mozilla",
