@@ -76,7 +76,11 @@ def date_entree(entry):
     st = entry.get("published_parsed") or entry.get("updated_parsed")
     if st:
         return datetime(*st[:6])
-    # BOFiP : la date figure parfois dans l'identifiant (…-20261125)
+    # BOFiP : la date figure dans la description (« publié le 21/12/2026 »)
+    m = re.search(r"publié le (\d{2}/\d{2}/20\d{2})", entry.get("summary") or entry.get("description") or "")
+    if m:
+        return datetime.strptime(m.group(1), "%d/%m/%Y")
+    # … ou dans l'identifiant (…-20261125)
     m = re.search(r"-(20\d{6})\b", entry.get("link", ""))
     if m:
         return datetime.strptime(m.group(1), "%Y%m%d")
@@ -128,7 +132,8 @@ for src in SOURCES:
             d = date_entree(e)
             if d and d < limite:
                 continue
-            resume = nettoyer(e.get("summary") or e.get("description"))
+            resume = re.sub(r"\s*\(identifiant juridique [^)]*\)", "", e.get("summary") or e.get("description") or "")
+            resume = nettoyer(resume)
             if resume.lower().strip(" .…") == titre.lower().strip(" .…"):
                 resume = ""
             trouves.append({
