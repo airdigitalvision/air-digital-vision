@@ -851,15 +851,17 @@ footer .sig button{background:none;border:none;color:rgba(255,255,255,.6);font-f
     ev.preventDefault();
     var email=$('nl-email').value.trim();
     if(!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email)) return message('Saisissez une adresse email valide.');
+    if(!/^[a-z0-9._%+'-]+@[a-z0-9-]+(\.[a-z0-9-]+)+$/i.test(email)||/\.\.|^\.|\.@/.test(email)) return message('Relisez votre adresse : elle contient un caractère inhabituel.');
     if(!NL.themes.length) return message('Choisissez au moins un thème.');
+    if(P.parc.join(',').length>200) return message('Votre parc contient trop de produits pour la newsletter. Gardez les principaux (une quinzaine) dans les filtres.');
     if(!$('nl-consent').checked) return message('Cochez la case d\'accord pour vous inscrire.');
     if(!CFG.brevoFormUrl){ return message('Les inscriptions ouvrent bientôt. En attendant, écrivez-nous à '+(CFG.contact||'contact@airdigitalvision.org')+'.'); }
     var fd=new FormData();
     fd.append('EMAIL',email); fd.append('THEMES',NL.themes.join(',')); fd.append('NIVEAU',NL.niveau); fd.append('FREQUENCE',NL.frequence);
-    fd.append('PARC',P.parc.join(',')); fd.append('OPT_IN','1'); fd.append('email_address_check',''); fd.append('locale','fr');
+    fd.append('PARC',P.parc.join(',')); fd.append('OPT_IN','1'); fd.append('email_address_check',''); fd.append('locale','fr'); fd.append('html_type','simple');
     $('nl-envoyer').disabled=true;
     fetch(CFG.brevoFormUrl,{method:'POST',body:fd,mode:'no-cors'}).then(function(){
-      message('Merci ! Un email de confirmation vient de vous être envoyé. Cliquez sur le lien qu\'il contient pour activer votre inscription.',true);
+      message('Demande envoyée. Ouvrez l\'email reçu et cliquez sur le bouton pour confirmer. Rien reçu ? Regardez dans vos indésirables.',true);
       $('form-nl').reset(); P.newsletter=true;
     }).catch(function(){ message('L\'inscription n\'a pas abouti. Réessayez dans un instant.'); }).then(function(){ $('nl-envoyer').disabled=false; });
   }
