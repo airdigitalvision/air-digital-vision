@@ -1,146 +1,250 @@
 [
   {
+    "source": "BOFiP-Impôts (DGFiP)",
+    "categorie": "Fiscalité",
+    "titre": "CF - Majorations, amendes et intérêts de retard applicables aux impositions supplémentaires résultant des déclarations rectificatives déposées auprès du guichet de mise en conformité fiscale - Rescrit - Publication urgente",
+    "lien": "https://bofip.impots.gouv.fr/bofip/15263-PGP.html/ACTU-2026-00193",
+    "date": "22/12/2026",
+    "resume": "CF - Majorations, amendes et intérêts de retard applicables aux impositions supplémentaires résultant des déclarations rectificatives déposées auprès du guichet de mise en conformité fiscale - Rescrit - Publication urgente (identifiant juridique…"
+  },
+  {
+    "source": "BOFiP-Impôts (DGFiP)",
+    "categorie": "Fiscalité",
+    "titre": "TVA - Mise à jour de la liste des compagnies aériennes réputées remplir la condition de l’exonération de TVA prévue au 4° du II de l’article 262 du CGI",
+    "lien": "https://bofip.impots.gouv.fr/bofip/15233-PGP.html/ACTU-2026-00175",
+    "date": "22/12/2026",
+    "resume": "TVA - Mise à jour de la liste des compagnies aériennes réputées remplir la condition de l’exonération de TVA prévue au 4° du II de l’article 262 du CGI (identifiant juridique ACTU-2026-00175; publié le 16/12/2026)"
+  },
+  {
+    "source": "BOFiP-Impôts (DGFiP)",
+    "categorie": "Fiscalité",
+    "titre": "TVA - Précisions sur les diligences raisonnables des interfaces électroniques facilitatrices permettant de vérifier le lieu d’établissement d’un fournisseur sous-jacent - Rescrit",
+    "lien": "https://bofip.impots.gouv.fr/bofip/15242-PGP.html/ACTU-2026-00180",
+    "date": "22/12/2026",
+    "resume": "TVA - Précisions sur les diligences raisonnables des interfaces électroniques facilitatrices permettant de vérifier le lieu d’établissement d’un fournisseur sous-jacent - Rescrit (identifiant juridique ACTU-2026-00180; publié le 16/12/2026)"
+  },
+  {
+    "source": "BOFiP-Impôts (DGFiP)",
+    "categorie": "Fiscalité",
+    "titre": "TCA - Taxe sur les transactions financières - Mise à jour de la liste des sociétés dont la capitalisation boursière dépasse un milliard d’euros au 1er décembre 2026",
+    "lien": "https://bofip.impots.gouv.fr/bofip/15254-PGP.html/ACTU-2026-00186",
+    "date": "22/12/2026",
+    "resume": "TCA - Taxe sur les transactions financières - Mise à jour de la liste des sociétés dont la capitalisation boursière dépasse un milliard d’euros au 1er décembre 2026 (identifiant juridique ACTU-2026-00186; publié le 16/12/2026)"
+  },
+  {
+    "source": "BOFiP-Impôts (DGFiP)",
+    "categorie": "Fiscalité",
+    "titre": "IF - Cotisation foncière des entreprises - Cotisation minimum - Actualisation pour 2027 du barème de la base minimum",
+    "lien": "https://bofip.impots.gouv.fr/bofip/15206-PGP.html/ACTU-2026-00160",
+    "date": "22/12/2026",
+    "resume": "IF - Cotisation foncière des entreprises - Cotisation minimum - Actualisation pour 2027 du barème de la base minimum (identifiant juridique ACTU-2026-00160; publié le 16/12/2026)"
+  },
+  {
+    "source": "BOFiP-Impôts (DGFiP)",
+    "categorie": "Fiscalité",
+    "titre": "IF - Précisions sur l’imposition à la taxe foncière des bâtiments impropres à toute utilisation",
+    "lien": "https://bofip.impots.gouv.fr/bofip/15188-PGP.html/ACTU-2026-00152",
+    "date": "22/12/2026",
+    "resume": "IF - Précisions sur l’imposition à la taxe foncière des bâtiments impropres à toute utilisation (identifiant juridique ACTU-2026-00152; publié le 09/12/2026)"
+  },
+  {
+    "source": "BOFiP-Impôts (DGFiP)",
+    "categorie": "Fiscalité",
+    "titre": "BIC - Actualisation du taux maximum des intérêts admis en déduction d’un point de vue fiscal",
+    "lien": "https://bofip.impots.gouv.fr/bofip/15229-PGP.html/ACTU-2026-00171",
+    "date": "22/12/2026",
+    "resume": "BIC - Actualisation du taux maximum des intérêts admis en déduction d’un point de vue fiscal (identifiant juridique ACTU-2026-00171; publié le 25/11/2026)"
+  },
+  {
+    "source": "BOFiP-Impôts (DGFiP)",
+    "categorie": "Fiscalité",
+    "titre": "BIC - Mise en place d’un dispositif de collecte des salaires versés par des employeurs établis en France à des salariés frontaliers domiciliés fiscalement en Suisse (décret n° 2025-1370 du 26 décembre 2025 complétant le contenu de la déclaration prévue à l’article 87 du code général des impôts)",
+    "lien": "https://bofip.impots.gouv.fr/bofip/15187-PGP.html/ACTU-2026-00151",
+    "date": "22/12/2026",
+    "resume": "BIC - Mise en place d’un dispositif de collecte des salaires versés par des employeurs établis en France à des salariés frontaliers domiciliés fiscalement en Suisse (décret n° 2025-1370 du 26 décembre 2025 complétant le contenu de la déclaration prévue à…"
+  },
+  {
+    "source": "BOFiP-Impôts (DGFiP)",
+    "categorie": "Fiscalité",
+    "titre": "TVA - Règles de TVA applicables à l’activité d’enseignement en activité physique adaptée - Rescrit",
+    "lien": "https://bofip.impots.gouv.fr/bofip/14934-PGP.html/ACTU-2026-00010",
+    "date": "22/12/2026",
+    "resume": "TVA - Règles de TVA applicables à l’activité d’enseignement en activité physique adaptée - Rescrit (identifiant juridique ACTU-2026-00010; publié le 25/11/2026)"
+  },
+  {
+    "source": "BOFiP-Impôts (DGFiP)",
+    "categorie": "Fiscalité",
+    "titre": "IF - Cotisation foncière des entreprises - Détermination de la base d’imposition - Cotisation minimum - Règles générales",
+    "lien": "https://bofip.impots.gouv.fr/bofip/9617-PGP.html/identifiant=BOI-IF-CFE-20-20-40-10-20261216",
+    "date": "16/12/2026",
+    "resume": "IF - Cotisation foncière des entreprises - Détermination de la base d’imposition - Cotisation minimum - Règles générales (identifiant juridique BOI-IF-CFE-20-20-40-10; publié le 16/12/2026)"
+  },
+  {
+    "source": "BOFiP-Impôts (DGFiP)",
+    "categorie": "Fiscalité",
+    "titre": "ANNEXE - TCA - Taxe sur les transactions financières - Liste des sociétés françaises dont la capitalisation boursière dépasse un milliard d’euros",
+    "lien": "https://bofip.impots.gouv.fr/bofip/9789-PGP.html/identifiant=BOI-ANNX-000467-20261216",
+    "date": "16/12/2026",
+    "resume": "ANNEXE - TCA - Taxe sur les transactions financières - Liste des sociétés françaises dont la capitalisation boursière dépasse un milliard d’euros (identifiant juridique BOI-ANNX-000467; publié le 16/12/2026)"
+  },
+  {
+    "source": "BOFiP-Impôts (DGFiP)",
+    "categorie": "Fiscalité",
+    "titre": "ANNEXE - TVA - Liste des compagnies aériennes françaises réputées remplir les conditions du 4° du II de l’article 262 du CGI et pouvoir bénéficier de la dispense d’attestation auprès de leurs fournisseurs",
+    "lien": "https://bofip.impots.gouv.fr/bofip/466-PGP.html/identifiant=BOI-ANNX-000215-20261216",
+    "date": "16/12/2026",
+    "resume": "ANNEXE - TVA - Liste des compagnies aériennes françaises réputées remplir les conditions du 4° du II de l’article 262 du CGI et pouvoir bénéficier de la dispense d’attestation auprès de leurs fournisseurs (identifiant juridique BOI-ANNX-000215; publié le…"
+  },
+  {
+    "source": "Haute autorité de l'audit (H2A)",
+    "categorie": "Audit",
+    "titre": "Décision à l’égard de M. Limam Agaouiri",
+    "lien": "https://h2a-france.org/publications/decision-a-legard-de-m-limam-agaouiri/",
+    "date": "16/12/2026",
+    "resume": ""
+  },
+  {
+    "source": "BOFiP-Impôts (DGFiP)",
+    "categorie": "Fiscalité",
+    "titre": "IF - Taxe foncière sur les propriétés bâties - Champ d’application et territorialité - Propriétés imposables - Constructions proprement dites",
+    "lien": "https://bofip.impots.gouv.fr/bofip/117-PGP.html/identifiant=BOI-IF-TFB-10-10-10-20261209",
+    "date": "09/12/2026",
+    "resume": "IF - Taxe foncière sur les propriétés bâties - Champ d’application et territorialité - Propriétés imposables - Constructions proprement dites (identifiant juridique BOI-IF-TFB-10-10-10; publié le 09/12/2026)"
+  },
+  {
+    "source": "BOFiP-Impôts (DGFiP)",
+    "categorie": "Fiscalité",
+    "titre": "IF - Taxe foncière sur les propriétés non bâties - Champ d’application et territorialité - Propriétés imposables",
+    "lien": "https://bofip.impots.gouv.fr/bofip/3891-PGP.html/identifiant=BOI-IF-TFNB-10-30-20261209",
+    "date": "09/12/2026",
+    "resume": "IF - Taxe foncière sur les propriétés non bâties - Champ d’application et territorialité - Propriétés imposables (identifiant juridique BOI-IF-TFNB-10-30; publié le 09/12/2026)"
+  },
+  {
     "source": "Autorité des normes comptables (ANC)",
     "categorie": "Comptabilité",
-    "titre": "Avis n° 2026-03 portant sur un projet de décret relatif à la gouvernance du notariat",
+    "titre": "Avis n° 2026-03 du 4 mai 2026 portant sur un projet de décret relatif à la gouvernance du notariat",
     "lien": "https://www.anc.gouv.fr/avis-ndeg-2026-03-du-4-mai-2026-portant-sur-un-projet-de-decret-relatif-la-gouvernance-du-notariat",
     "date": "04/12/2026",
-    "resume": ""
+    "resume": "Avis n° 2026-03 du 4 mai 2026 portant sur un projet de décret relatif à la gouvernance du notariat Avis n° 2026-03 du 4 mai 2026 portant sur un projet de décret relatif à la gouvernance du notariat gregory.andre-… ven 04/12/2026 - 16:20"
   },
   {
     "source": "Autorité des normes comptables (ANC)",
     "categorie": "Comptabilité",
-    "titre": "L'ANC répond à la consultation de l'IASB sur la revue post-application d'IFRS 9 et IFRS 7",
+    "titre": "L’ANC répond à la consultation de l’IASB sur la revue post-application d’IFRS 9 et IFRS 7",
     "lien": "https://www.anc.gouv.fr/lanc-repond-la-consultation-de-liasb-sur-la-revue-post-application-difrs-9-et-ifrs-7",
-    "date": "28/11/2026",
-    "resume": ""
-  },
-  {
-    "source": "BOFiP-Impôts (DGFiP)",
-    "categorie": "Fiscalité",
-    "titre": "TVA — Règles applicables à l'activité d'enseignement en activité physique adaptée (rescrit)",
-    "lien": "https://bofip.impots.gouv.fr/bofip/14934-PGP.html/ACTU-2026-00010",
-    "date": "25/11/2026",
-    "resume": ""
-  },
-  {
-    "source": "BOFiP-Impôts (DGFiP)",
-    "categorie": "Fiscalité",
-    "titre": "BIC — Collecte des salaires versés à des salariés frontaliers domiciliés en Suisse",
-    "lien": "https://bofip.impots.gouv.fr/bofip/15187-PGP.html/ACTU-2026-00151",
-    "date": "25/11/2026",
-    "resume": ""
-  },
-  {
-    "source": "BOFiP-Impôts (DGFiP)",
-    "categorie": "Fiscalité",
-    "titre": "BIC — Déclaration annuelle des traitements et salaires : personnes tenues de souscrire la déclaration",
-    "lien": "https://bofip.impots.gouv.fr/bofip/15207-PGP.html/identifiant=BOI-BIC-DECLA-30-70-10-10-20261125",
-    "date": "25/11/2026",
-    "resume": ""
-  },
-  {
-    "source": "BOFiP-Impôts (DGFiP)",
-    "categorie": "Fiscalité",
-    "titre": "BIC — Déclaration annuelle des traitements et salaires : obligations déclaratives et sanctions",
-    "lien": "https://bofip.impots.gouv.fr/bofip/15209-PGP.html/identifiant=BOI-BIC-DECLA-30-70-10-30-20261125",
-    "date": "25/11/2026",
-    "resume": ""
-  },
-  {
-    "source": "BOFiP-Impôts (DGFiP)",
-    "categorie": "Fiscalité",
-    "titre": "BIC — Frais et charges : intérêts des avances consenties par les associés en sus de leur part de capital",
-    "lien": "https://bofip.impots.gouv.fr/bofip/5505-PGP.html/identifiant=BOI-BIC-CHG-50-50-30-20261125",
-    "date": "25/11/2026",
-    "resume": ""
+    "date": "04/12/2026",
+    "resume": "L’ANC répond à la consultation de l’IASB sur la revue post-application d’IFRS 9 et IFRS 7 L’ANC répond à la consultation de l’IASB sur la revue post-application d’IFRS 9 et IFRS 7 - comptabilité de couverture The ANC responds to the IASB’s consultation on the…"
   },
   {
     "source": "Autorité des normes comptables (ANC)",
     "categorie": "Comptabilité",
-    "titre": "L'ANC répond à la consultation de l'IFRS-IC",
+    "titre": "L’ANC répond à la consultation de l’IFRS-IC",
     "lien": "https://www.anc.gouv.fr/lanc-repond-la-consultation-de-lifrs-ic-0",
-    "date": "20/11/2026",
-    "resume": ""
+    "date": "26/11/2026",
+    "resume": "L’ANC répond à la consultation de l’IFRS-IC L’ANC répond à la consultation de l’IFRS-IC sur sa décision d’agenda provisoire : estimation de la valeur résiduelle (IAS 16) The ANC responds to the IFRS-IC's consultation on its Tentative Agenda Decision:…"
   },
   {
     "source": "Autorité des normes comptables (ANC)",
     "categorie": "Comptabilité",
-    "titre": "Règlement ANC n° 2026-05 du 19 novembre 2026",
+    "titre": "Règlement ANC N° 2026-05 du 19 novembre 2026",
     "lien": "https://www.anc.gouv.fr/reglement-anc-ndeg-2026-05-du-19-novembre-2026",
-    "date": "19/11/2026",
-    "resume": ""
+    "date": "26/11/2026",
+    "resume": "Règlement ANC N° 2026-05 du 19 novembre 2026 Le Collège de l’ANC a adopté le 19 novembre 2026 le règlement ANC N° 2026-05 modifiant le règlement ANC n° 2015-11 relatif aux comptes annuels des entreprises d’assurance modifié afin de préciser le traitement…"
   },
   {
     "source": "BOFiP-Impôts (DGFiP)",
     "categorie": "Fiscalité",
-    "titre": "BIC — Crédit d'impôt recherche : dépenses de personnel",
-    "lien": "https://bofip.impots.gouv.fr/bofip/6498-PGP.html/identifiant=BOI-BIC-RICI-10-10-20-20-20261118",
-    "date": "18/11/2026",
-    "resume": ""
-  },
-  {
-    "source": "BOFiP-Impôts (DGFiP)",
-    "categorie": "Fiscalité",
-    "titre": "BIC — Crédit d'impôt recherche : frais de trajet domicile-travail des personnels de recherche (rescrit)",
-    "lien": "https://bofip.impots.gouv.fr/bofip/14814-PGP.html/ACTU-2025-00154",
-    "date": "18/11/2026",
-    "resume": ""
+    "titre": "BIC - Régimes d’imposition et obligations déclaratives - Obligations déclaratives spécifiques ou communes - Déclaration annuelle des traitements et salaires - Contenu de la déclaration",
+    "lien": "https://bofip.impots.gouv.fr/bofip/15208-PGP.html/identifiant=BOI-BIC-DECLA-30-70-10-20-20261125",
+    "date": "25/11/2026",
+    "resume": "BIC - Régimes d’imposition et obligations déclaratives - Obligations déclaratives spécifiques ou communes - Déclaration annuelle des traitements et salaires - Contenu de la déclaration (identifiant juridique BOI-BIC-DECLA-30-70-10-20; publié le 25/11/2026)"
   },
   {
     "source": "Haute autorité de l'audit (H2A)",
+    "categorie": "Audit",
     "titre": "Décision à l’égard de M. Pierre Roux",
     "lien": "https://h2a-france.org/publications/decision-a-legard-de-m-pierre-roux/",
-    "categorie": "Audit",
     "date": "16/11/2026",
     "resume": ""
   },
   {
     "source": "Haute autorité de l'audit (H2A)",
+    "categorie": "Audit",
     "titre": "Décision à l’égard de M. Jérôme Willerval",
     "lien": "https://h2a-france.org/publications/decision-a-legard-de-m-jerome-willerval/",
-    "categorie": "Audit",
     "date": "16/11/2026",
     "resume": ""
   },
   {
-    "source": "BOFiP-Impôts (DGFiP)",
-    "categorie": "Fiscalité",
-    "titre": "IF — Actualisation des plafonds d'exonération de CFE pour 2027 dans les zones urbaines en difficulté",
-    "lien": "https://bofip.impots.gouv.fr/bofip/15227-PGP.html/ACTU-2026-00169",
-    "date": "11/11/2026",
-    "resume": ""
-  },
-  {
-    "source": "BOFiP-Impôts (DGFiP)",
-    "categorie": "Fiscalité",
-    "titre": "CF — Articulation des sanctions en cas de non-respect des obligations d'échanges automatiques de renseignements",
-    "lien": "https://bofip.impots.gouv.fr/bofip/15224-PGP.html/ACTU-2026-00167",
-    "date": "06/11/2026",
-    "resume": ""
-  },
-  {
     "source": "Autorité des normes comptables (ANC)",
     "categorie": "Comptabilité",
-    "titre": "L'ANC répond à la consultation de l'EFRAG sur l'article ESRS 40a",
-    "lien": "https://www.anc.gouv.fr/lanc-repond-la-consultation-de-lefrag-sur-larticle-esrs-40a",
-    "date": "06/11/2026",
-    "resume": ""
-  },
-  {
-    "source": "Autorité des normes comptables (ANC)",
-    "categorie": "Comptabilité",
-    "titre": "L'ANC répond à la consultation de l'IASB sur son exposé-sondage relatif à la comptabilité d'atténuation",
+    "titre": "L’ANC répond à la consultation de l’IASB sur son exposé-sondage : comptabilité d’atténuation du",
     "lien": "https://www.anc.gouv.fr/lanc-repond-la-consultation-de-liasb-sur-son-expose-sondage-comptabilite-dattenuation-du",
     "date": "06/11/2026",
+    "resume": "L’ANC répond à la consultation de l’IASB sur son exposé-sondage : comptabilité d’atténuation du L’ANC répond à la consultation de l’IASB sur son exposé-sondage : comptabilité d’atténuation du risque (IFRS 9 - IFRS 7) The ANC responds to the IASB's…"
+  },
+  {
+    "source": "Autorité des normes comptables (ANC)",
+    "categorie": "Comptabilité",
+    "titre": "L’ANC répond à la consultation de l’EFRAG sur l'article ESRS 40a",
+    "lien": "https://www.anc.gouv.fr/lanc-repond-la-consultation-de-lefrag-sur-larticle-esrs-40a",
+    "date": "02/11/2026",
+    "resume": "L’ANC répond à la consultation de l’EFRAG sur l'article ESRS 40a L’ANC répond à la consultation de l’EFRAG sur l'article ESRS 40a, qui vise à établir une norme de durabilité pour certaines entreprises non européennes. gregory.andre-… lun 02/11/2026 - 08:23"
+  },
+  {
+    "source": "Haute autorité de l'audit (H2A)",
+    "categorie": "Audit",
+    "titre": "Accord de composition administrative conclu avec Monsieur Frédéric Lelouch",
+    "lien": "https://h2a-france.org/publications/accord-de-composition-administrative-conclu-avec-monsieur-frederic-lelouch/",
+    "date": "29/10/2026",
     "resume": ""
   },
   {
     "source": "Haute autorité de l'audit (H2A)",
-    "titre": "Accord de composition administrative conclu avec Monsieur Frédéric Lelouch",
-    "lien": "https://h2a-france.org/publications/accord-de-composition-administrative-conclu-avec-monsieur-frederic-lelouch/",
     "categorie": "Audit",
+    "titre": "Accord de composition administrative conclu avec Monsieur Ghislain Hery",
+    "lien": "https://h2a-france.org/publications/accord-de-composition-administrative-conclu-avec-monsieur-ghislain-hery/",
     "date": "29/10/2026",
+    "resume": ""
+  },
+  {
+    "source": "Autorité des normes comptables (ANC)",
+    "categorie": "Comptabilité",
+    "titre": "L’ANC répond à la consultation de l’EFRAG sur la liste des points de données",
+    "lien": "https://www.anc.gouv.fr/lanc-repond-la-consultation-de-lefrag-sur-la-liste-des-points-de-donnees",
+    "date": "23/10/2026",
+    "resume": "L’ANC répond à la consultation de l’EFRAG sur la liste des points de données L’ANC répond à la consultation de l’EFRAG sur la liste des points de données des ESRS révisés, qui vise à apporter une vue d'ensemble complète de la structure et du contenu du…"
+  },
+  {
+    "source": "Autorité des normes comptables (ANC)",
+    "categorie": "Comptabilité",
+    "titre": "L’ANC répond au « Have your say » de la Commission Européenne",
+    "lien": "https://www.anc.gouv.fr/lanc-repond-au-have-your-say-de-la-commission-europeenne",
+    "date": "19/10/2026",
+    "resume": "L’ANC répond au « Have your say » de la Commission Européenne L’ANC répond au « Have your say » de la Commission Européenne sur les projets d’acte délégué relatifs aux ESRS révisées et à la norme volontaire (VS) dans le cadre de la directive Omnibus Content.…"
+  },
+  {
+    "source": "Haute autorité de l'audit (H2A)",
+    "categorie": "Audit",
+    "titre": "La H2A publie une mise à jour de la FAQ sur l’application des dispositions encadrant le contrôle légal des comptes",
+    "lien": "https://h2a-france.org/publications/la-h2a-publie-une-mise-a-jour-de-la-faq-sur-lapplication-des-dispositions-encadrant-le-controle-legal-des-comptes-3/",
+    "date": "13/10/2026",
+    "resume": ""
+  },
+  {
+    "source": "Haute autorité de l'audit (H2A)",
+    "categorie": "Audit",
+    "titre": "Décision à l’égard de M. Jacques Argounes",
+    "lien": "https://h2a-france.org/publications/decision-a-legard-de-m-jacques-argounes/",
+    "date": "12/10/2026",
+    "resume": ""
+  },
+  {
+    "source": "Haute autorité de l'audit (H2A)",
+    "categorie": "Audit",
+    "titre": "Décision à l’égard de M. Xavier Molina",
+    "lien": "https://h2a-france.org/publications/decision-a-legard-de-m-xavier-molina/",
+    "date": "12/10/2026",
     "resume": ""
   }
 ]
