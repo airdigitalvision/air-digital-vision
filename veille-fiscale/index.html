@@ -759,6 +759,7 @@ footer{background:#fff;border-top:1px solid var(--line);padding:48px 0 32px;font
     const email = $("#nl-email").value.trim(), url = window.ADV_BREVO_FORM_URL || "";
     const say = (t, ok) => { const m = $("#nl-msg"); m.hidden = false; m.className = "nl-msg" + (ok ? " ok" : ""); m.textContent = t; };
     if (!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email)) return say("Saisissez une adresse e-mail valide.");
+    if (!/^[a-z0-9._%+'-]+@[a-z0-9-]+(\.[a-z0-9-]+)+$/i.test(email) || /\.\.|^\.|\.@/.test(email)) return say("Relisez votre adresse : elle contient un caractère inhabituel.");
     if (!$("#nl-ok").checked) return say("Cochez la case pour accepter de recevoir la veille.");
     if (!url) {
       location.href = mailto("Inscription à la veille par e-mail") + "&body=" + encodeURIComponent("Bonjour,\n\nJe souhaite recevoir la veille Fiscalité, Comptabilité et Audit à cette adresse : " + email + "\n");
