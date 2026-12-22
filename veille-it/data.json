@@ -1,5 +1,5 @@
 {
- "genere_le": "2026-12-22T01:35:34.172963+00:00",
+ "genere_le": "2026-12-22T03:21:39.883974+00:00",
  "periode_jours": 21,
  "themes": [
   {
@@ -541,7 +541,6 @@
    ],
    "niveau": "info",
    "produits": [
-    "Microsoft",
     "Cloudflare"
    ]
   },
@@ -598,6 +597,22 @@
    "produits": []
   },
   {
+   "id": "1c9692f31592",
+   "titre": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
+   "lien": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
+   "resume": "With GPT-6.3 Astra, Hebbia helps deal teams spend less time piecing together numbers and more time weighing what they mean.",
+   "source": "OpenAI",
+   "pays": "US",
+   "langue": "en",
+   "date": "2026-12-21T00:00:00+00:00",
+   "theme": "ia",
+   "themes": [
+    "ia"
+   ],
+   "niveau": "info",
+   "produits": []
+  },
+  {
    "id": "996a2b0ffaad",
    "titre": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
    "lien": "https://openai.com/index/introducing-gpt-6-2-cyber",
@@ -614,24 +629,6 @@
    "niveau": "important",
    "produits": [
     "OpenAI"
-   ]
-  },
-  {
-   "id": "1c9692f31592",
-   "titre": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
-   "lien": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
-   "resume": "With GPT-6.3 Astra, Hebbia helps deal teams spend less time piecing together numbers and more time weighing what they mean.",
-   "source": "OpenAI",
-   "pays": "US",
-   "langue": "en",
-   "date": "2026-12-21T00:00:00+00:00",
-   "theme": "ia",
-   "themes": [
-    "ia"
-   ],
-   "niveau": "info",
-   "produits": [
-    "Microsoft"
    ]
   },
   {
@@ -672,9 +669,7 @@
    "cvss": 10.0,
    "gravite": "CRITICAL",
    "kev": false,
-   "produits": [
-    "Microsoft"
-   ]
+   "produits": []
   },
   {
    "id": "ff64522ecd02",
@@ -694,9 +689,7 @@
    "cvss": 10.0,
    "gravite": "CRITICAL",
    "kev": false,
-   "produits": [
-    "Microsoft"
-   ]
+   "produits": []
   },
   {
    "id": "6ad035ef60e5",
@@ -757,7 +750,6 @@
    "gravite": "CRITICAL",
    "kev": false,
    "produits": [
-    "Apple",
     "Google / Android"
    ]
   },
@@ -988,7 +980,6 @@
    ],
    "niveau": "info",
    "produits": [
-    "Microsoft",
     "Docker / Kubernetes"
    ]
   },
@@ -1843,24 +1834,6 @@
    ]
   },
   {
-   "id": "73dd2a7b8870",
-   "titre": "Market beyond your means",
-   "lien": "https://openai.com/index/market-beyond-your-means",
-   "resume": "Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin.",
-   "source": "OpenAI",
-   "pays": "US",
-   "langue": "en",
-   "date": "2026-12-18T00:00:00+00:00",
-   "theme": "ia",
-   "themes": [
-    "ia"
-   ],
-   "niveau": "info",
-   "produits": [
-    "OpenAI"
-   ]
-  },
-  {
    "id": "d89c0cd582d7",
    "titre": "From better models to faster inference with Etched",
    "lien": "https://openai.com/index/faster-inference-with-etched",
@@ -1900,6 +1873,24 @@
    "titre": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
    "lien": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
    "resume": "Abundance Wealth Counselors leverages AI to automate paperwork, build custom tools, and catch issues before they become problems.",
+   "source": "OpenAI",
+   "pays": "US",
+   "langue": "en",
+   "date": "2026-12-18T00:00:00+00:00",
+   "theme": "ia",
+   "themes": [
+    "ia"
+   ],
+   "niveau": "info",
+   "produits": [
+    "OpenAI"
+   ]
+  },
+  {
+   "id": "73dd2a7b8870",
+   "titre": "Market beyond your means",
+   "lien": "https://openai.com/index/market-beyond-your-means",
+   "resume": "Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin.",
    "source": "OpenAI",
    "pays": "US",
    "langue": "en",
@@ -2482,7 +2473,6 @@
    ],
    "niveau": "info",
    "produits": [
-    "Apple",
     "Google / Android"
    ]
   },
@@ -2773,8 +2763,7 @@
    "gravite": "CRITICAL",
    "kev": false,
    "produits": [
-    "Apache",
-    "Oracle"
+    "Apache"
    ]
   },
   {
@@ -5296,7 +5285,6 @@
    ],
    "niveau": "important",
    "produits": [
-    "Google / Android",
     "VMware"
    ]
   },
@@ -5401,7 +5389,6 @@
    ],
    "niveau": "important",
    "produits": [
-    "Apple",
     "Google / Android"
    ]
   },
@@ -5769,7 +5756,6 @@
    "produit": "ONLYOFFICE Workspace",
    "rancongiciel": false,
    "produits": [
-    "Google / Android",
     "Linux"
    ]
   },
@@ -6652,8 +6638,7 @@
    "gravite": "CRITICAL",
    "kev": false,
    "produits": [
-    "Apache",
-    "Oracle"
+    "Apache"
    ]
   },
   {
@@ -6717,8 +6702,7 @@
    "gravite": "CRITICAL",
    "kev": false,
    "produits": [
-    "Apache",
-    "Oracle"
+    "Apache"
    ]
   },
   {
@@ -6762,8 +6746,7 @@
    "gravite": "CRITICAL",
    "kev": false,
    "produits": [
-    "Apache",
-    "Oracle"
+    "Apache"
    ]
   },
   {
@@ -6906,9 +6889,7 @@
     "ia"
    ],
    "niveau": "info",
-   "produits": [
-    "Microsoft"
-   ]
+   "produits": []
   },
   {
    "id": "9c6dcac455d4",
@@ -8635,9 +8616,7 @@
     "vulnerabilites"
    ],
    "niveau": "info",
-   "produits": [
-    "Microsoft"
-   ]
+   "produits": []
   },
   {
    "id": "349bca1a08cc",
@@ -8915,9 +8894,7 @@
    "cvss": 9.9,
    "gravite": "CRITICAL",
    "kev": false,
-   "produits": [
-    "Microsoft"
-   ]
+   "produits": []
   },
   {
    "id": "3fcaad1ec359",
@@ -9136,7 +9113,6 @@
    ],
    "niveau": "info",
    "produits": [
-    "Microsoft",
     "Docker / Kubernetes"
    ]
   },
@@ -10439,9 +10415,7 @@
     "cloud"
    ],
    "niveau": "info",
-   "produits": [
-    "Microsoft"
-   ]
+   "produits": []
   },
   {
    "id": "34701004ea0c",
@@ -11450,7 +11424,6 @@
    ],
    "niveau": "info",
    "produits": [
-    "Microsoft",
     "OpenAI"
    ]
   },
@@ -11630,9 +11603,7 @@
    "cvss": 10.0,
    "gravite": "CRITICAL",
    "kev": false,
-   "produits": [
-    "Microsoft"
-   ]
+   "produits": []
   },
   {
    "id": "be4a6b22ba43",
@@ -11846,9 +11817,7 @@
    "cvss": 9.8,
    "gravite": "CRITICAL",
    "kev": false,
-   "produits": [
-    "Google / Android"
-   ]
+   "produits": []
   },
   {
    "id": "64310c9cbf2e",
@@ -12552,9 +12521,7 @@
     "ia"
    ],
    "niveau": "info",
-   "produits": [
-    "Microsoft"
-   ]
+   "produits": []
   },
   {
    "id": "61106af58b40",
@@ -13500,6 +13467,22 @@
    ]
   },
   {
+   "id": "f9f78bf75028",
+   "titre": "Momentic builds software tests that adapt as products change",
+   "lien": "https://openai.com/business/customer-stories/momentic",
+   "resume": "Using GPT-6.2 Sol and GPT-6 Luna, Momentic’s agents test workflows, bug-bash apps, diagnose failures, and more, freeing engineers to build.",
+   "source": "OpenAI",
+   "pays": "US",
+   "langue": "en",
+   "date": "2026-12-02T00:00:00+00:00",
+   "theme": "ia",
+   "themes": [
+    "ia"
+   ],
+   "niveau": "info",
+   "produits": []
+  },
+  {
    "id": "472e764eb88a",
    "titre": "Bringing dots to more people in ChatGPT",
    "lien": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
@@ -13516,22 +13499,6 @@
    "produits": [
     "OpenAI"
    ]
-  },
-  {
-   "id": "f9f78bf75028",
-   "titre": "Momentic builds software tests that adapt as products change",
-   "lien": "https://openai.com/business/customer-stories/momentic",
-   "resume": "Using GPT-6.2 Sol and GPT-6 Luna, Momentic’s agents test workflows, bug-bash apps, diagnose failures, and more, freeing engineers to build.",
-   "source": "OpenAI",
-   "pays": "US",
-   "langue": "en",
-   "date": "2026-12-02T00:00:00+00:00",
-   "theme": "ia",
-   "themes": [
-    "ia"
-   ],
-   "niveau": "info",
-   "produits": []
   },
   {
    "id": "d477ee79a8a9",
@@ -13635,8 +13602,7 @@
    "kev": false,
    "produit": "google android",
    "produits": [
-    "Google / Android",
-    "Oracle"
+    "Google / Android"
    ]
   },
   {
@@ -13659,8 +13625,7 @@
    "kev": false,
    "produit": "google android",
    "produits": [
-    "Google / Android",
-    "Oracle"
+    "Google / Android"
    ]
   },
   {
@@ -14018,7 +13983,6 @@
    ],
    "niveau": "info",
    "produits": [
-    "Microsoft",
     "Apple",
     "Linux",
     "Docker / Kubernetes"
@@ -14045,23 +14009,24 @@
    "produits": []
   },
   {
-   "id": "44d385793e3e",
-   "titre": "CVE-2026-140094",
-   "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-140094",
-   "resume": "A flaw was found in openshift-apiserver. Incomplete authorization checks in the TemplateInstance instantiation mechanism allow requests to specify arbitrary group memberships without proper validation. An authenticated attacker with standard template creation…",
+   "id": "7e526a24beec",
+   "titre": "CVE-2026-95792",
+   "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-95792",
+   "resume": "A potential security vulnerability identified with HPE IceWall MFA products could be exploited allow improper authentication.",
    "source": "NVD / NIST",
    "pays": "US",
    "langue": "en",
-   "date": "2026-12-01T02:18:04.507000+00:00",
+   "date": "2026-12-01T07:17:19+00:00",
    "theme": "vulnerabilites",
    "themes": [
     "vulnerabilites"
    ],
    "niveau": "critique",
-   "cve": "CVE-2026-140094",
-   "cvss": 9.9,
+   "cve": "CVE-2026-95792",
+   "cvss": 9.8,
    "gravite": "CRITICAL",
    "kev": false,
+   "produit": "hp icewall mfa",
    "produits": []
   }
  ]
