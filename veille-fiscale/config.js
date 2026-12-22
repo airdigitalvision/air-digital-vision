@@ -7,6 +7,8 @@
    ===================================================================== */
 
 window.ADV_CONTACT = "contact@airdigitalvision.org";
+/* Formulaire d'inscription Brevo (liste « Veille fiscale », double confirmation) */
+window.ADV_BREVO_FORM_URL = "https://d412e3ac.sibforms.com/serve/MUIFALVQ0l4buXrBaKZMvK1_I1SqsEj1ZV_Jj9P2re_82-cWaF1ujWr6jla_EBgfZLQ0J0Q3PFvB1XDPv3msokZpiMdtx6YLqCGdx3kM_XB0pv1UC6Vd4-Qb_0-zRngR3fPQItYHEgJH2rYifZC_LQdmEYh7j9cWBk0n5-sqS-6W_ZWDe9H3v_bsYbw_mVASQ32T2BmrnnEhNP6rLQ==";
 window.ADV_SITE = "https://airdigitalvision.org";
 window.ADV_UTM = "utm_source=veille-audit&utm_medium=site&utm_campaign=";
 
