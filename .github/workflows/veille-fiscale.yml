@@ -4,6 +4,11 @@ on:
   schedule:
     - cron: '0 7 * * *'
   workflow_dispatch:
+    inputs:
+      newsletter:
+        description: "Envoyer aussi la newsletter"
+        type: boolean
+        default: false
 
 permissions:
   contents: write
@@ -36,9 +41,6 @@ jobs:
           pip install -r requirements.txt
 
       - name: Exécuter le script de veille
-        env:
-          RESEND_API_KEY: ${{ secrets.RESEND_API_KEY }}
-          EMAIL_DESTINATAIRE: ${{ secrets.EMAIL_DESTINATAIRE }}
         run: python script.py
 
       - name: Publier data.json
@@ -56,4 +58,19 @@ jobs:
             git push
             # Un dépôt fait par une tâche ne relance pas toujours GitHub Pages : on le demande
             gh api -X POST "repos/${GITHUB_REPOSITORY}/pages/builds"
+          fi
+
+      - name: Envoyer la newsletter
+        # Le matin automatiquement, ou à la demande si la case est cochée
+        if: github.event_name == 'schedule' || inputs.newsletter
+        env:
+          BREVO_API_KEY: ${{ secrets.BREVO_API_KEY }}
+          BREVO_LISTE_ID: '3'
+        run: |
+          python newsletter.py
+          git add newsletter-etat.json
+          if ! git diff --staged --quiet; then
+            git commit -m "Newsletter fiscale : publications traitées"
+            git pull --rebase
+            git push
           fi
