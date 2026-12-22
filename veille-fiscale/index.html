@@ -765,7 +765,7 @@ footer{background:#fff;border-top:1px solid var(--line);padding:48px 0 32px;font
       return say("Votre messagerie s'ouvre : envoyez le message préparé pour finaliser l'inscription. Rien ne s'ouvre ? Écrivez à " + CONTACT + ".", true);
     }
     const fd = new FormData();
-    fd.append("EMAIL", email); fd.append("OPT_IN", "1"); fd.append("email_address_check", ""); fd.append("locale", "fr");
+    fd.append("EMAIL", email); fd.append("OPT_IN", "1"); fd.append("email_address_check", ""); fd.append("locale", "fr"); fd.append("html_type", "simple");
     $("#nl-send").disabled = true;
     fetch(url, { method: "POST", body: fd, mode: "no-cors" })
       .then(() => { $("#nl-form").reset(); say("Demande envoyée. Surveillez votre boîte mail pour confirmer l'inscription.", true); },
