@@ -29,10 +29,10 @@ jobs:
     timeout-minutes: 30
     env:
       BREVO_API_KEY: ${{ secrets.BREVO_API_KEY }}
-      BREVO_LISTE_ID: ${{ vars.BREVO_LISTE_ID }}
-      EXPEDITEUR_EMAIL: ${{ vars.EXPEDITEUR_EMAIL }}
-      SITE_URL: ${{ vars.SITE_URL }}
-      BREVO_DESINSCRIPTION_URL: ${{ vars.BREVO_DESINSCRIPTION_URL }}
+      BREVO_LISTE_ID: '4'
+      EXPEDITEUR_EMAIL: contact@airdigitalvision.org
+      SITE_URL: https://airdigitalvision.org/veille-it
+      BREVO_DESINSCRIPTION_URL: https://d412e3ac.sibforms.com/serve/MUIFACtpGDb3_tr4hW6xmqx4kq4vYKhSvZEoc_Qa-nuZHfvpwmoZKoPGydgyRXgi_b5QmDffQ8PhOkC7qPCliVcaV-uF3yss6186f2o4bEm9KH3piSf3vsYdkMu9srgr5yL83msjtcvFybFtMZXM3neUGSVNBQCoIR92ziwZ9KzX3Ph_D0zqYQFUWU1VjWzoQ9rbwQprX89hUlVZxg==
     steps:
       - name: Récupérer le code
         uses: actions/checkout@v4
@@ -67,4 +67,11 @@ jobs:
       - name: Envoyer la newsletter
         # Le matin automatiquement, ou à la demande si la case est cochée
         if: env.BREVO_API_KEY != '' && (github.event_name == 'schedule' || inputs.newsletter)
-        run: python newsletter.py
+        run: |
+          python newsletter.py
+          git add newsletter-etat.json
+          if ! git diff --staged --quiet; then
+            git commit -m "Newsletter Veille IT : publications traitées"
+            git pull --rebase
+            git push
+          fi
