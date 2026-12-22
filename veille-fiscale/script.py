@@ -8,9 +8,8 @@ Règles :
 - si une source ne répond pas, on garde ses derniers articles connus
   (au lieu d'afficher un lien générique) ;
 - dédoublonnage par lien, tri du plus récent au plus ancien ;
-- l'e-mail ne contient que les NOUVELLES publications depuis la veille.
+- l'e-mail aux abonnés est envoyé ensuite par newsletter.py.
 """
-import os
 import json
 import re
 import time
@@ -19,12 +18,6 @@ from datetime import datetime, timedelta
 from urllib.parse import urlparse
 
 import feedparser
-import resend
-
-RESEND_API_KEY = os.environ.get("RESEND_API_KEY")
-EMAIL_DESTINATAIRE = os.environ.get("EMAIL_DESTINATAIRE")
-if RESEND_API_KEY:
-    resend.api_key = RESEND_API_KEY
 
 FICHIER = "data.json"
 FENETRE_JOURS = 90          # on garde les publications des 90 derniers jours
@@ -70,6 +63,23 @@ def nettoyer(texte, limite=260):
     t = re.sub(r"&nbsp;|&#160;", " ", t)
     t = " ".join(t.split())
     return t[:limite].rsplit(" ", 1)[0] + "…" if len(t) > limite else t
+
+
+def nettoyer_resume(texte, titre):
+    """Résumé lisible : sans mentions techniques, sans traduction anglaise, sans répétition du titre."""
+    t = nettoyer(texte, 5000)
+    t = re.sub(r"\s*\(identifiant juridique [^)]*\)", "", t)
+    # ANC : « gregory.andre-… ven 04/12/2026 - 16:20 » (auteur et date internes du site)
+    t = re.sub(r"\s*\S+-…?\S*\s+(lun|mar|mer|jeu|ven|sam|dim)\.? \d{2}/\d{2}/\d{4} - \d{2}:\d{2}", "", t)
+    t = re.split(r"\s(?=The ANC )", t)[0].strip()
+    base = titre.strip(" .…")
+    if t.lower().startswith(base.lower()) and t[len(base):].strip(" .…"):
+        reste = t[len(base):].strip()
+        if reste[:1].isupper():      # le titre est répété avant le vrai résumé
+            t = reste
+    if len(t) < len(base) + 15 and t.lower().startswith(base.lower()) or base.lower().startswith(t.lower().strip(" .…")):
+        return ""
+    return nettoyer(t)
 
 
 def date_entree(entry):
@@ -132,10 +142,7 @@ for src in SOURCES:
             d = date_entree(e)
             if d and d < limite:
                 continue
-            resume = re.sub(r"\s*\(identifiant juridique [^)]*\)", "", e.get("summary") or e.get("description") or "")
-            resume = nettoyer(resume)
-            if resume.lower().strip(" .…") == titre.lower().strip(" .…"):
-                resume = ""
+            resume = nettoyer_resume(e.get("summary") or e.get("description"), titre)
             trouves.append({
                 "source": src["source"],
                 "categorie": src["categorie"],
@@ -183,30 +190,4 @@ print(f"Total : {len(uniques)} publication(s), dont {len(nouveaux)} nouvelle(s)"
 with open(FICHIER, "w", encoding="utf-8") as f:
     json.dump(uniques, f, ensure_ascii=False, indent=2)
 
-# E-mail : uniquement les nouveautés
-if nouveaux and RESEND_API_KEY and EMAIL_DESTINATAIRE:
-    jour = datetime.now().strftime("%d/%m/%Y")
-    html = "<div style='font-family: Inter, Arial, sans-serif; color: #000D3A; background: #FBFBFB; padding: 16px;'>"
-    html += "<p style='font-size: 11px; letter-spacing: 2px; color: #0259F5; margin: 0;'>AIR DIGITAL VISION · VEILLE</p>"
-    html += f"<h2 style='margin: 4px 0;'>{len(nouveaux)} nouvelle(s) publication(s) — {jour}</h2>"
-    html += "<div style='height: 2px; width: 56px; background: linear-gradient(45deg,#25BBFD,#0259F5,#6D2FF7); margin: 8px 0 16px;'></div>"
-    for a in nouveaux:
-        html += f"""
-        <div style='margin-bottom: 12px; padding: 12px; background: #FFFFFF; border-left: 3px solid #0259F5; border-radius: 8px;'>
-            <small style='color: #575962;'>{a['date']} — <strong>[{a['categorie']}]</strong> {a['source']}</small>
-            <h3 style='margin: 4px 0; font-size: 16px;'><a href='{a['lien']}' style='color: #000D3A;'>{a['titre']}</a></h3>
-            {f"<p style='font-size: 13px; color: #575962; margin: 0;'>{a['resume']}</p>" if a['resume'] else ''}
-        </div>"""
-    html += "<p style='font-size: 11px; letter-spacing: 2px; color: #575962; text-align: center; margin-top: 24px;'>APPRENDRE. MAÎTRISER. ÉVOLUER.</p></div>"
-    try:
-        resend.Emails.send({
-            "from": "Air Digital Vision <onboarding@resend.dev>",
-            "to": [EMAIL_DESTINATAIRE],
-            "subject": f"Veille réglementaire : {len(nouveaux)} nouveauté(s) du {jour}",
-            "html": html,
-        })
-        print("E-mail envoyé.")
-    except Exception as e:
-        print(f"Erreur envoi mail : {e}")
-elif not nouveaux:
-    print("Aucune nouveauté : pas d'e-mail aujourd'hui.")
+# L'envoi aux abonnés est fait ensuite par newsletter.py (Brevo)
