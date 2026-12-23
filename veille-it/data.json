@@ -1,5 +1,5 @@
 {
- "genere_le": "2026-12-22T05:19:42.763447+00:00",
+ "genere_le": "2026-12-23T05:18:30.159443+00:00",
  "periode_jours": 21,
  "themes": [
   {
@@ -79,7 +79,7 @@
    "url": "https://www.cert.ssi.gouv.fr/alerte/feed/",
    "theme": "securite",
    "ok": true,
-   "nombre": 7
+   "nombre": 6
   },
   {
    "nom": "CERT-FR — Avis de sécurité",
@@ -163,7 +163,7 @@
    "url": "https://digital-strategy.ec.europa.eu/en/rss.xml",
    "theme": "lois",
    "ok": true,
-   "nombre": 6
+   "nombre": 5
   },
   {
    "nom": "Vie publique — Lois",
@@ -184,7 +184,7 @@
    "url": "https://openai.com/news/rss.xml",
    "theme": "ia",
    "ok": true,
-   "nombre": 54
+   "nombre": 52
   },
   {
    "nom": "Google AI",
@@ -198,14 +198,14 @@
    "url": "https://huggingface.co/blog/feed.xml",
    "theme": "ia",
    "ok": true,
-   "nombre": 26
+   "nombre": 25
   },
   {
    "nom": "Cloudflare",
    "url": "https://blog.cloudflare.com/rss/",
    "theme": "cloud",
    "ok": true,
-   "nombre": 18
+   "nombre": 20
   },
   {
    "nom": "Kubernetes",
@@ -254,7 +254,7 @@
    "url": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json",
    "theme": "vulnerabilites",
    "ok": true,
-   "nombre": 51
+   "nombre": 53
   },
   {
    "nom": "NVD / NIST",
@@ -265,6 +265,821 @@
   }
  ],
  "elements": [
+  {
+   "id": "2cbddec177e6",
+   "titre": "CVE-2026-158192",
+   "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-158192",
+   "resume": "Source review identified potential unauthenticated cross-namespace access through Agent Sandbox's router. In the reviewed allow-all configuration, a caller able to reach the router can name another tenant's sandbox and proxy requests into it, including…",
+   "source": "NVD / NIST",
+   "pays": "US",
+   "langue": "en",
+   "date": "2026-12-22T21:18:10.877000+00:00",
+   "theme": "vulnerabilites",
+   "themes": [
+    "vulnerabilites"
+   ],
+   "niveau": "critique",
+   "cve": "CVE-2026-158192",
+   "cvss": 9.9,
+   "gravite": "CRITICAL",
+   "kev": false,
+   "produits": []
+  },
+  {
+   "id": "27342813ab2d",
+   "titre": "CVE-2026-102738",
+   "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-102738",
+   "resume": "NPMplus is a fork of Nginx Proxy Manager with expanded features. In versions 2025-12-29-b1 up to but not including 2026-07-23-r1, inconsistent trailing slashes in the nginx alias for the local avatar cache allow an unauthenticated remote attacker to read…",
+   "source": "NVD / NIST",
+   "pays": "US",
+   "langue": "en",
+   "date": "2026-12-22T21:18:02.463000+00:00",
+   "theme": "vulnerabilites",
+   "themes": [
+    "vulnerabilites"
+   ],
+   "niveau": "critique",
+   "cve": "CVE-2026-102738",
+   "cvss": 10.0,
+   "gravite": "CRITICAL",
+   "kev": false,
+   "produits": []
+  },
+  {
+   "id": "0fa2b8f12d2b",
+   "titre": "Introducing Autonomous WAF: The attack is in the pattern",
+   "lien": "https://blog.cloudflare.com/autonomous-waf/",
+   "resume": "AI agents probe applications with requests that look harmless one at a time. Autonomous WAF watches how a zone's traffic behaves over minutes, spots attack campaigns and anomalies, and recommends a rule to stop them. It’s available in closed beta and will be an optional feature of Cloudflare WAF.",
+   "source": "Cloudflare",
+   "pays": "US",
+   "langue": "en",
+   "date": "2026-12-22T20:50:57+00:00",
+   "theme": "cloud",
+   "themes": [
+    "cloud",
+    "ia"
+   ],
+   "niveau": "info",
+   "produits": [
+    "Cloudflare"
+   ]
+  },
+  {
+   "id": "0c13879ddabf",
+   "titre": "CVE-2026-158189",
+   "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-158189",
+   "resume": "Source review identified potential privilege escalation during Multicluster Global Hub initialization. A tenant-created MulticlusterGlobalHub or MulticlusterGlobalHubAgent can be selected as the singleton instance and cause ServiceAccounts in the tenant's…",
+   "source": "NVD / NIST",
+   "pays": "US",
+   "langue": "en",
+   "date": "2026-12-22T20:19:33.263000+00:00",
+   "theme": "vulnerabilites",
+   "themes": [
+    "vulnerabilites"
+   ],
+   "niveau": "critique",
+   "cve": "CVE-2026-158189",
+   "cvss": 9.9,
+   "gravite": "CRITICAL",
+   "kev": false,
+   "produits": []
+  },
+  {
+   "id": "8dc124c073dd",
+   "titre": "CVE-2026-119016",
+   "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-119016",
+   "resume": "Adobe Experience Manager Forms is affected by a Deserialization of Untrusted Data vulnerability that could result in arbitrary code execution in the context of the current user. A low-privileged attacker could exploit this vulnerability to execute arbitrary…",
+   "source": "NVD / NIST",
+   "pays": "US",
+   "langue": "en",
+   "date": "2026-12-22T19:18:08.130000+00:00",
+   "theme": "vulnerabilites",
+   "themes": [
+    "vulnerabilites"
+   ],
+   "niveau": "critique",
+   "cve": "CVE-2026-119016",
+   "cvss": 9.9,
+   "gravite": "CRITICAL",
+   "kev": false,
+   "produits": []
+  },
+  {
+   "id": "95851a0de548",
+   "titre": "CVE-2026-119015",
+   "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-119015",
+   "resume": "Adobe Experience Manager Forms is affected by an Improper Control of Generation of Code ('Code Injection') vulnerability that could result in arbitrary code execution in the context of the current user. A low-privileged attacker could exploit this…",
+   "source": "NVD / NIST",
+   "pays": "US",
+   "langue": "en",
+   "date": "2026-12-22T19:18:07.930000+00:00",
+   "theme": "vulnerabilites",
+   "themes": [
+    "vulnerabilites"
+   ],
+   "niveau": "critique",
+   "cve": "CVE-2026-119015",
+   "cvss": 9.9,
+   "gravite": "CRITICAL",
+   "kev": false,
+   "produits": []
+  },
+  {
+   "id": "aeb6ccc70b9b",
+   "titre": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+   "lien": "https://openai.com/index/chatgpt-financial-services-updates",
+   "resume": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data.",
+   "source": "OpenAI",
+   "pays": "US",
+   "langue": "en",
+   "date": "2026-12-22T19:00:00+00:00",
+   "theme": "ia",
+   "themes": [
+    "ia"
+   ],
+   "niveau": "info",
+   "produits": [
+    "OpenAI"
+   ]
+  },
+  {
+   "id": "f3c00860c53b",
+   "titre": "Kubernetes v1.38: Seccomp profiles from OCI registries (alpha)",
+   "lien": "https://kubernetes.io/blog/2026/12/22/kubernetes-v1-38-seccomp-profiles-from-oci-registries-alpha/",
+   "resume": "A seccomp profile restricts which system calls a container can make. Kubernetes v1.38 lets a Pod pull its seccomp profile from an OCI registry, the same way it pulls its container images. With the alpha SecurityProfileOCI feature gate enabled, you set the type of the seccompProfile to OCI and point oci.ref at a…",
+   "source": "Kubernetes",
+   "pays": "INT",
+   "langue": "en",
+   "date": "2026-12-22T18:30:00+00:00",
+   "theme": "cloud",
+   "themes": [
+    "cloud"
+   ],
+   "niveau": "info",
+   "produits": [
+    "Docker / Kubernetes"
+   ]
+  },
+  {
+   "id": "a147d9c3adc4",
+   "titre": "How we built UDP flood protection for Cloudflare Realtime",
+   "lien": "https://blog.cloudflare.com/dos-protection-stun-turn/",
+   "resume": "Cloudflare Realtime powers global, high-performance real-time products. After a traffic burst caused an incident in 2025, we built our own anti-DoS protection using eBPF socket filters at the edge.",
+   "source": "Cloudflare",
+   "pays": "US",
+   "langue": "en",
+   "date": "2026-12-22T18:28:16+00:00",
+   "theme": "cloud",
+   "themes": [
+    "cloud"
+   ],
+   "niveau": "info",
+   "produits": [
+    "Cloudflare"
+   ]
+  },
+  {
+   "id": "93006be8272d",
+   "titre": "CVE-2026-135104",
+   "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-135104",
+   "resume": "Improper neutralization of special elements used in a Cypher query vulnerability in Apache Syncope with Neo4j persistence. When a search value ends with a backslash, the character escapes the closing double quote in the generated Cypher query, resulting in an…",
+   "source": "NVD / NIST",
+   "pays": "US",
+   "langue": "en",
+   "date": "2026-12-22T18:19:29.683000+00:00",
+   "theme": "vulnerabilites",
+   "themes": [
+    "vulnerabilites"
+   ],
+   "niveau": "critique",
+   "cve": "CVE-2026-135104",
+   "cvss": 9.8,
+   "gravite": "CRITICAL",
+   "kev": false,
+   "produits": [
+    "Apache"
+   ]
+  },
+  {
+   "id": "4853f52774e1",
+   "titre": "CVE-2026-127107",
+   "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-127107",
+   "resume": "Improper isolation or compartmentalization, Improper neutralization of special elements used in an expression language statement ('expression language injection') vulnerability in Apache Syncope. An administrator with adequate entitlements can import…",
+   "source": "NVD / NIST",
+   "pays": "US",
+   "langue": "en",
+   "date": "2026-12-22T18:19:26.377000+00:00",
+   "theme": "vulnerabilites",
+   "themes": [
+    "vulnerabilites"
+   ],
+   "niveau": "critique",
+   "cve": "CVE-2026-127107",
+   "cvss": 9.8,
+   "gravite": "CRITICAL",
+   "kev": false,
+   "produits": [
+    "Apache"
+   ]
+  },
+  {
+   "id": "1393ff325b28",
+   "titre": "CVE-2026-121278",
+   "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-121278",
+   "resume": "Adobe Experience Manager is affected by an Improper Limitation of a Pathname to a Restricted Directory ('Path Traversal') vulnerability that could result in arbitrary code execution in the context of the current user. A low-privileged attacker could exploit…",
+   "source": "NVD / NIST",
+   "pays": "US",
+   "langue": "en",
+   "date": "2026-12-22T18:19:26.053000+00:00",
+   "theme": "vulnerabilites",
+   "themes": [
+    "vulnerabilites"
+   ],
+   "niveau": "critique",
+   "cve": "CVE-2026-121278",
+   "cvss": 9.9,
+   "gravite": "CRITICAL",
+   "kev": false,
+   "produits": []
+  },
+  {
+   "id": "59613ae768e8",
+   "titre": "CVE-2026-102659",
+   "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-102659",
+   "resume": "Pheditor is a single-file editor and file manager written in PHP. In versions 2.0.1 and earlier, Pheditor's forced password-change flow checks whether the stored administrator password is still the default but does not verify the current password supplied by…",
+   "source": "NVD / NIST",
+   "pays": "US",
+   "langue": "en",
+   "date": "2026-12-22T18:19:21.147000+00:00",
+   "theme": "vulnerabilites",
+   "themes": [
+    "vulnerabilites"
+   ],
+   "niveau": "critique",
+   "cve": "CVE-2026-102659",
+   "cvss": 10.0,
+   "gravite": "CRITICAL",
+   "kev": false,
+   "produits": []
+  },
+  {
+   "id": "02832e912cd9",
+   "titre": "Lessons from the front lines: Defending against AI-powered cyber attacks",
+   "lien": "https://blog.cloudflare.com/defending-against-ai-powered-cyber-attacks/",
+   "resume": "Incident response calls have jumped 3,000% since December 1 as attackers deploy agentic frameworks against non-production sites, APIs, and stolen tokens. Here is how those attacks unfold and how to block them.",
+   "source": "Cloudflare",
+   "pays": "US",
+   "langue": "en",
+   "date": "2026-12-22T17:10:18+00:00",
+   "theme": "cloud",
+   "themes": [
+    "cloud",
+    "ia"
+   ],
+   "niveau": "info",
+   "produits": []
+  },
+  {
+   "id": "3fccf3579019",
+   "titre": "My 2026 in Agents",
+   "lien": "https://www.docker.com/blog/my-2026-in-agents/",
+   "resume": "In March, I told a colleague: \"We won't give AI write access to our GitHub repos. Full stop.\" Now, in December, my team of agents pushes signed commits to my repos every day, and my part is mostly decisions. I changed my mind. In March, the only way I knew to keep an agent in...",
+   "source": "Docker",
+   "pays": "US",
+   "langue": "en",
+   "date": "2026-12-22T17:00:00+00:00",
+   "theme": "dev",
+   "themes": [
+    "dev"
+   ],
+   "niveau": "info",
+   "produits": [
+    "GitLab / GitHub"
+   ]
+  },
+  {
+   "id": "0b47a24784ec",
+   "titre": "CVE-2026-156546",
+   "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-156546",
+   "resume": "A flaw was found in the OpenStack meta-operator. The operator reconciles its namespaced OpenStack custom resource from any namespace on the cluster and identifies the single authoritative instance by resource name alone, without considering the namespace it…",
+   "source": "NVD / NIST",
+   "pays": "US",
+   "langue": "en",
+   "date": "2026-12-22T16:23:35.100000+00:00",
+   "theme": "vulnerabilites",
+   "themes": [
+    "vulnerabilites"
+   ],
+   "niveau": "critique",
+   "cve": "CVE-2026-156546",
+   "cvss": 9.9,
+   "gravite": "CRITICAL",
+   "kev": false,
+   "produits": []
+  },
+  {
+   "id": "1e960c35a766",
+   "titre": "What if your data analytics agent can learn in between requests?",
+   "lien": "https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream/",
+   "resume": "This is a first step toward a self-improving analytics agent. The post What if your data analytics agent can learn in between requests? appeared first on The GitHub Blog .",
+   "source": "GitHub",
+   "pays": "US",
+   "langue": "en",
+   "date": "2026-12-22T16:00:00+00:00",
+   "theme": "dev",
+   "themes": [
+    "dev"
+   ],
+   "niveau": "info",
+   "produits": [
+    "GitLab / GitHub"
+   ]
+  },
+  {
+   "id": "88779337390c",
+   "titre": "CVE-2026-67467",
+   "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-67467",
+   "resume": "NVIDIA Dynamo for Linux contains a vulnerability where an unauthenticated network attacker could cause deserialization of untrusted data. A successful exploit of this vulnerability might lead to code execution, data tampering, denial of service, and…",
+   "source": "NVD / NIST",
+   "pays": "US",
+   "langue": "en",
+   "date": "2026-12-22T14:21:18.843000+00:00",
+   "theme": "vulnerabilites",
+   "themes": [
+    "vulnerabilites"
+   ],
+   "niveau": "critique",
+   "cve": "CVE-2026-67467",
+   "cvss": 9.8,
+   "gravite": "CRITICAL",
+   "kev": false,
+   "produits": [
+    "Linux"
+   ]
+  },
+  {
+   "id": "f3836dd31467",
+   "titre": "CVE-2026-125427",
+   "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-125427",
+   "resume": "Stack-based Buffer Overflow vulnerability in Apache Mynewt JSON decoder (encoding/json). The decoder checked the length of decoded string values only for regular characters and not for escape sequences. A specially crafted JSON document containing a string…",
+   "source": "NVD / NIST",
+   "pays": "US",
+   "langue": "en",
+   "date": "2026-12-22T12:19:20.137000+00:00",
+   "theme": "vulnerabilites",
+   "themes": [
+    "vulnerabilites"
+   ],
+   "niveau": "critique",
+   "cve": "CVE-2026-125427",
+   "cvss": 9.8,
+   "gravite": "CRITICAL",
+   "kev": false,
+   "produits": [
+    "Apache"
+   ]
+  },
+  {
+   "id": "fb54cec3d426",
+   "titre": "CVE-2026-125422",
+   "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-125422",
+   "resume": "Use After Free vulnerability in Apache NimBLE host Enhanced ATT (EATT). The host freed the EATT bearer context while events referencing it were still queued, and when selecting an EATT bearer for sending ATT PDUs it did not check that the bearer was already…",
+   "source": "NVD / NIST",
+   "pays": "US",
+   "langue": "en",
+   "date": "2026-12-22T12:19:19.760000+00:00",
+   "theme": "vulnerabilites",
+   "themes": [
+    "vulnerabilites"
+   ],
+   "niveau": "critique",
+   "cve": "CVE-2026-125422",
+   "cvss": 9.8,
+   "gravite": "CRITICAL",
+   "kev": false,
+   "produits": [
+    "Apache"
+   ]
+  },
+  {
+   "id": "92c103b4c0aa",
+   "titre": "CVE-2026-125417",
+   "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-125417",
+   "resume": "Improper Authentication vulnerability in Apache NimBLE host security manager. When initiating LE legacy pairing with passkey or OOB authentication, the host accepted a pairing confirm value from the peer before sending its own. During key distribution the…",
+   "source": "NVD / NIST",
+   "pays": "US",
+   "langue": "en",
+   "date": "2026-12-22T12:19:19.387000+00:00",
+   "theme": "vulnerabilites",
+   "themes": [
+    "vulnerabilites"
+   ],
+   "niveau": "critique",
+   "cve": "CVE-2026-125417",
+   "cvss": 9.8,
+   "gravite": "CRITICAL",
+   "kev": false,
+   "produits": [
+    "Apache"
+   ]
+  },
+  {
+   "id": "5fde113436cf",
+   "titre": "CVE-2026-11599",
+   "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-11599",
+   "resume": "A flaw was found in the Red Hat OpenShift AI (RHOAI) odh-model-controller. This controller processes a URL annotation from InferenceService resources without proper validation. A user with standard edit permissions can exploit this by setting the annotation…",
+   "source": "NVD / NIST",
+   "pays": "US",
+   "langue": "en",
+   "date": "2026-12-22T12:19:18.833000+00:00",
+   "theme": "vulnerabilites",
+   "themes": [
+    "vulnerabilites"
+   ],
+   "niveau": "critique",
+   "cve": "CVE-2026-11599",
+   "cvss": 9.9,
+   "gravite": "CRITICAL",
+   "kev": false,
+   "produits": [
+    "Linux"
+   ]
+  },
+  {
+   "id": "24a807a2d4b1",
+   "titre": "CVE-2026-107235",
+   "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-107235",
+   "resume": "Stack-based Buffer Overflow vulnerability in Apache Mynewt configuration subsystem. The configuration name parser did not limit the number of name components written to a fixed size stack array and did not reject names without components. A specially crafted…",
+   "source": "NVD / NIST",
+   "pays": "US",
+   "langue": "en",
+   "date": "2026-12-22T12:19:18.473000+00:00",
+   "theme": "vulnerabilites",
+   "themes": [
+    "vulnerabilites"
+   ],
+   "niveau": "critique",
+   "cve": "CVE-2026-107235",
+   "cvss": 9.8,
+   "gravite": "CRITICAL",
+   "kev": false,
+   "produits": [
+    "Apache"
+   ]
+  },
+  {
+   "id": "c2f56431899d",
+   "titre": "CVE-2026-107233",
+   "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-107233",
+   "resume": "Improper Input Validation vulnerability in Apache Mynewt mcumgr device management subsystem. The CBOR attribute decoder (cborattr) used by mcumgr did not limit the nesting depth of skipped values, did not check that string arrays fit in the destination…",
+   "source": "NVD / NIST",
+   "pays": "US",
+   "langue": "en",
+   "date": "2026-12-22T12:19:18.163000+00:00",
+   "theme": "vulnerabilites",
+   "themes": [
+    "vulnerabilites"
+   ],
+   "niveau": "critique",
+   "cve": "CVE-2026-107233",
+   "cvss": 9.8,
+   "gravite": "CRITICAL",
+   "kev": false,
+   "produits": [
+    "Apache"
+   ]
+  },
+  {
+   "id": "cf9436cdbd7c",
+   "titre": "CISA Adds Two Known Exploited Vulnerabilities to Catalog",
+   "lien": "https://www.cisa.gov/news-events/alerts/2026/12/22/cisa-adds-two-known-exploited-vulnerabilities-catalog",
+   "resume": "CISA has added two new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-138442 ServiceNow AI Platform Unsafe Reflection Vulnerability CVE-2026-145459 Apple iOS and iPadOS SQL Injection Vulnerability These types of vulnerabilities are a frequent…",
+   "source": "CISA — Alertes et avis",
+   "pays": "US",
+   "langue": "en",
+   "date": "2026-12-22T12:00:00+00:00",
+   "theme": "securite",
+   "themes": [
+    "securite",
+    "vulnerabilites"
+   ],
+   "niveau": "important",
+   "produits": [
+    "Apple"
+   ]
+  },
+  {
+   "id": "c0efd3bb69fc",
+   "titre": "An update on OpenAI’s approach to safety cases",
+   "lien": "https://openai.com/index/openai-safety-cases-update",
+   "resume": "OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring.",
+   "source": "OpenAI",
+   "pays": "US",
+   "langue": "en",
+   "date": "2026-12-22T12:00:00+00:00",
+   "theme": "ia",
+   "themes": [
+    "ia"
+   ],
+   "niveau": "info",
+   "produits": [
+    "OpenAI"
+   ]
+  },
+  {
+   "id": "42b800e6d522",
+   "titre": "CVE-2026-134857",
+   "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-134857",
+   "resume": "A flaw was found in trustyai-service-operator. Overly permissive role-based access control (RBAC) permissions and missing pod specification validation allow an authenticated user to achieve privilege escalation up to full cluster administrator access. By…",
+   "source": "NVD / NIST",
+   "pays": "US",
+   "langue": "en",
+   "date": "2026-12-22T11:18:30.413000+00:00",
+   "theme": "vulnerabilites",
+   "themes": [
+    "vulnerabilites"
+   ],
+   "niveau": "critique",
+   "cve": "CVE-2026-134857",
+   "cvss": 9.9,
+   "gravite": "CRITICAL",
+   "kev": false,
+   "produits": []
+  },
+  {
+   "id": "cd8b86eb72a4",
+   "titre": "CVE-2026-140457",
+   "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-140457",
+   "resume": "Missing Authentication for Critical Functionality Vulnerability in Hitachi Replication Manager. This issue affects Hitachi Replication Manager: before 9.0.3-00.",
+   "source": "NVD / NIST",
+   "pays": "US",
+   "langue": "en",
+   "date": "2026-12-22T06:19:38.277000+00:00",
+   "theme": "vulnerabilites",
+   "themes": [
+    "vulnerabilites"
+   ],
+   "niveau": "critique",
+   "cve": "CVE-2026-140457",
+   "cvss": 9.8,
+   "gravite": "CRITICAL",
+   "kev": false,
+   "produits": []
+  },
+  {
+   "id": "b3112be254e1",
+   "titre": "CVE-2026-140456",
+   "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-140456",
+   "resume": "Heap-based Buffer Overflow Vulnerability in Hitachi Replication Manager. This issue affects Hitachi Replication Manager: before 9.0.3-00.",
+   "source": "NVD / NIST",
+   "pays": "US",
+   "langue": "en",
+   "date": "2026-12-22T06:19:38.103000+00:00",
+   "theme": "vulnerabilites",
+   "themes": [
+    "vulnerabilites"
+   ],
+   "niveau": "critique",
+   "cve": "CVE-2026-140456",
+   "cvss": 9.8,
+   "gravite": "CRITICAL",
+   "kev": false,
+   "produits": []
+  },
+  {
+   "id": "a4a2ff895434",
+   "titre": "CVE-2026-140455",
+   "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-140455",
+   "resume": "Stack-based Buffer Overflow Vulnerability in Hitachi Replication Manager. This issue affects Hitachi Replication Manager: before 9.0.3-00.",
+   "source": "NVD / NIST",
+   "pays": "US",
+   "langue": "en",
+   "date": "2026-12-22T06:19:37.930000+00:00",
+   "theme": "vulnerabilites",
+   "themes": [
+    "vulnerabilites"
+   ],
+   "niveau": "critique",
+   "cve": "CVE-2026-140455",
+   "cvss": 9.8,
+   "gravite": "CRITICAL",
+   "kev": false,
+   "produits": []
+  },
+  {
+   "id": "787f87ac5a24",
+   "titre": "CVE-2026-140454",
+   "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-140454",
+   "resume": "Improper Neutralization of Special Elements used in an OS Command Vulnerability in Hitachi Replication Manager. This issue affects Hitachi Replication Manager: before 9.0.3-00.",
+   "source": "NVD / NIST",
+   "pays": "US",
+   "langue": "en",
+   "date": "2026-12-22T06:19:37.753000+00:00",
+   "theme": "vulnerabilites",
+   "themes": [
+    "vulnerabilites"
+   ],
+   "niveau": "critique",
+   "cve": "CVE-2026-140454",
+   "cvss": 9.8,
+   "gravite": "CRITICAL",
+   "kev": false,
+   "produits": []
+  },
+  {
+   "id": "e08ce4e4f767",
+   "titre": "CVE-2026-140453",
+   "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-140453",
+   "resume": "External Control of File Name Vulnerability in Hitachi Replication Manager. This issue affects Hitachi Replication Manager: before 9.0.3-00.",
+   "source": "NVD / NIST",
+   "pays": "US",
+   "langue": "en",
+   "date": "2026-12-22T06:19:37.550000+00:00",
+   "theme": "vulnerabilites",
+   "themes": [
+    "vulnerabilites"
+   ],
+   "niveau": "critique",
+   "cve": "CVE-2026-140453",
+   "cvss": 9.8,
+   "gravite": "CRITICAL",
+   "kev": false,
+   "produits": []
+  },
+  {
+   "id": "bcec3b735f52",
+   "titre": "CVE-2026-140450",
+   "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-140450",
+   "resume": "Improper Limitation of a Pathname to a Restricted Directory Vulnerability in Hitachi Replication Manager. This issue affects Hitachi Replication Manager: before 9.0.3-00.",
+   "source": "NVD / NIST",
+   "pays": "US",
+   "langue": "en",
+   "date": "2026-12-22T06:19:37.047000+00:00",
+   "theme": "vulnerabilites",
+   "themes": [
+    "vulnerabilites"
+   ],
+   "niveau": "critique",
+   "cve": "CVE-2026-140450",
+   "cvss": 9.8,
+   "gravite": "CRITICAL",
+   "kev": false,
+   "produits": []
+  },
+  {
+   "id": "3c0e42dc1242",
+   "titre": "CVE-2026-147724",
+   "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-147724",
+   "resume": "The Bricksforge plugin for WordPress is vulnerable to Unauthenticated Arbitrary File Upload leading to Remote Code Execution in all versions up to, and including, 4.1.0. Bricksforge's 3D Model element registers an 'add_attachment' hook that, for any newly…",
+   "source": "NVD / NIST",
+   "pays": "US",
+   "langue": "en",
+   "date": "2026-12-22T05:20:04.503000+00:00",
+   "theme": "vulnerabilites",
+   "themes": [
+    "vulnerabilites"
+   ],
+   "niveau": "critique",
+   "cve": "CVE-2026-147724",
+   "cvss": 9.8,
+   "gravite": "CRITICAL",
+   "kev": false,
+   "produits": [
+    "WordPress"
+   ]
+  },
+  {
+   "id": "4cc719b5e6af",
+   "titre": "Vulnérabilité dans PingIdentity PingAM (22 décembre 2026)",
+   "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1747/",
+   "resume": "Une vulnérabilité a été découverte dans PingIdentity PingAM. Elle permet à un attaquant de provoquer un contournement de la politique de sécurité.",
+   "source": "CERT-FR — Avis de sécurité",
+   "pays": "FR",
+   "langue": "fr",
+   "date": "2026-12-22T00:00:00+00:00",
+   "theme": "securite",
+   "themes": [
+    "securite",
+    "vulnerabilites"
+   ],
+   "niveau": "important",
+   "produits": []
+  },
+  {
+   "id": "5dc8da257090",
+   "titre": "Multiples vulnérabilités dans les produits Apple (22 décembre 2026)",
+   "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1748/",
+   "resume": "De multiples vulnérabilités ont été découvertes dans les produits Apple. Elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance et une atteinte à la confidentialité des données.",
+   "source": "CERT-FR — Avis de sécurité",
+   "pays": "FR",
+   "langue": "fr",
+   "date": "2026-12-22T00:00:00+00:00",
+   "theme": "securite",
+   "themes": [
+    "securite",
+    "vulnerabilites"
+   ],
+   "niveau": "important",
+   "produits": [
+    "Apple"
+   ]
+  },
+  {
+   "id": "53df8a037f8e",
+   "titre": "Vulnérabilité dans les produits Vitejs (22 décembre 2026)",
+   "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1749/",
+   "resume": "Une vulnérabilité a été découverte dans les produits Vitejs. Elle permet à un attaquant de provoquer une exécution de code arbitraire à distance.",
+   "source": "CERT-FR — Avis de sécurité",
+   "pays": "FR",
+   "langue": "fr",
+   "date": "2026-12-22T00:00:00+00:00",
+   "theme": "securite",
+   "themes": [
+    "securite",
+    "vulnerabilites"
+   ],
+   "niveau": "important",
+   "produits": []
+  },
+  {
+   "id": "1ea800cec1cb",
+   "titre": "Vulnérabilité dans les produits Carel (22 décembre 2026)",
+   "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1750/",
+   "resume": "Une vulnérabilité a été découverte dans les produits Carel. Elle permet à un attaquant de provoquer un contournement de la politique de sécurité.",
+   "source": "CERT-FR — Avis de sécurité",
+   "pays": "FR",
+   "langue": "fr",
+   "date": "2026-12-22T00:00:00+00:00",
+   "theme": "securite",
+   "themes": [
+    "securite",
+    "vulnerabilites"
+   ],
+   "niveau": "important",
+   "produits": []
+  },
+  {
+   "id": "28d968d7b7b0",
+   "titre": "Opening an OpenAI Office in Canada",
+   "lien": "https://openai.com/index/opening-an-openai-office-in-canada",
+   "resume": "OpenAI is opening an office in Toronto and hiring locally. See how Canadian companies use AI to manage inventory and review financial documents.",
+   "source": "OpenAI",
+   "pays": "US",
+   "langue": "en",
+   "date": "2026-12-22T00:00:00+00:00",
+   "theme": "ia",
+   "themes": [
+    "ia"
+   ],
+   "niveau": "info",
+   "produits": [
+    "OpenAI"
+   ]
+  },
+  {
+   "id": "03da5e1a82be",
+   "titre": "CVE-2026-138442 — ServiceNow AI Platform Unsafe Reflection Vulnerability",
+   "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-138442",
+   "resume": "ServiceNow AI Platform contains a use of externally-controlled input to select classes or code (“unsafe reflection”) vulnerability that allows an unauthenticated remote attacker to bypass script sandbox restrictions and execute arbitrary code on an affected instance. Action requise : Apply mitigations in accordance…",
+   "source": "CISA — Vulnérabilités exploitées (KEV)",
+   "pays": "US",
+   "langue": "en",
+   "date": "2026-12-22T00:00:00+00:00",
+   "theme": "vulnerabilites",
+   "themes": [
+    "vulnerabilites",
+    "securite"
+   ],
+   "niveau": "critique",
+   "cve": "CVE-2026-138442",
+   "kev": true,
+   "produit": "ServiceNow ServiceNow AI Platform",
+   "rancongiciel": false,
+   "produits": []
+  },
+  {
+   "id": "02695a13cdad",
+   "titre": "CVE-2026-145459 — Apple iOS and iPadOS SQL Injection Vulnerability",
+   "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-145459",
+   "resume": "Apple iOS and iPadOS contain a SQL injection vulnerability in MobileBackup in which processing a maliciously crafted SQLite database during backup may lead to arbitrary code execution. Action requise : Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing…",
+   "source": "CISA — Vulnérabilités exploitées (KEV)",
+   "pays": "US",
+   "langue": "en",
+   "date": "2026-12-22T00:00:00+00:00",
+   "theme": "vulnerabilites",
+   "themes": [
+    "vulnerabilites",
+    "securite"
+   ],
+   "niveau": "critique",
+   "cve": "CVE-2026-145459",
+   "kev": true,
+   "produit": "Apple iOS and iPadOS",
+   "rancongiciel": false,
+   "produits": [
+    "Apple"
+   ]
+  },
   {
    "id": "99b0f49b9b87",
    "titre": "CVE-2026-152738",
@@ -964,6 +1779,26 @@
    "produits": [
     "Docker / Kubernetes"
    ]
+  },
+  {
+   "id": "27e93c53b1f4",
+   "titre": "CVE-2026-153640",
+   "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-153640",
+   "resume": "tecnick tcpdf <6.9.3 is vulnerable to Deserialization of Untrusted Data.",
+   "source": "NVD / NIST",
+   "pays": "US",
+   "langue": "en",
+   "date": "2026-12-18T18:19:14.720000+00:00",
+   "theme": "vulnerabilites",
+   "themes": [
+    "vulnerabilites"
+   ],
+   "niveau": "critique",
+   "cve": "CVE-2026-153640",
+   "cvss": 9.8,
+   "gravite": "CRITICAL",
+   "kev": false,
+   "produits": []
   },
   {
    "id": "86807facf4d5",
@@ -1853,10 +2688,10 @@
    ]
   },
   {
-   "id": "d0c14dbf5a76",
-   "titre": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
-   "lien": "https://openai.com/business/customer-stories/qodo",
-   "resume": "GPT-5.6 speeds up reviews and cuts token use compared with GPT-5.5, while GPT-6 raises the share of bug findings users act on by 20%.",
+   "id": "73dd2a7b8870",
+   "titre": "Market beyond your means",
+   "lien": "https://openai.com/index/market-beyond-your-means",
+   "resume": "Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin.",
    "source": "OpenAI",
    "pays": "US",
    "langue": "en",
@@ -1866,7 +2701,9 @@
     "ia"
    ],
    "niveau": "info",
-   "produits": []
+   "produits": [
+    "OpenAI"
+   ]
   },
   {
    "id": "82e2ef08ecd1",
@@ -1887,10 +2724,10 @@
    ]
   },
   {
-   "id": "73dd2a7b8870",
-   "titre": "Market beyond your means",
-   "lien": "https://openai.com/index/market-beyond-your-means",
-   "resume": "Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin.",
+   "id": "d0c14dbf5a76",
+   "titre": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
+   "lien": "https://openai.com/business/customer-stories/qodo",
+   "resume": "GPT-5.6 speeds up reviews and cuts token use compared with GPT-5.5, while GPT-6 raises the share of bug findings users act on by 20%.",
    "source": "OpenAI",
    "pays": "US",
    "langue": "en",
@@ -1900,9 +2737,7 @@
     "ia"
    ],
    "niveau": "info",
-   "produits": [
-    "OpenAI"
-   ]
+   "produits": []
   },
   {
    "id": "2bce7c1a0227",
@@ -1924,7 +2759,7 @@
    "id": "cd6ee4f63cb4",
    "titre": "CVE-2026-152070 — Acronis Backup Improper Authorization Vulnerability",
    "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-152070",
-   "resume": "Acronis Backup plugin for cPanel & WHM contains an improper authorization vulnerability in the system log collectioon that allows for local privilege escalation. Action requise : Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on…",
+   "resume": "Acronis Backup plugin for cPanel & WHM contains an improper authorization vulnerability in the system log collection that allows for local privilege escalation. Action requise : Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on…",
    "source": "CISA — Vulnérabilités exploitées (KEV)",
    "pays": "US",
    "langue": "en",
@@ -2270,7 +3105,7 @@
    "id": "a2d012e44f65",
    "titre": "CVE-2026-155066",
    "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-155066",
-   "resume": "Source review identified potential unauthorized hardware and managed-cluster actions in ORAN O2 IMS. Tenant-created AllocatedNode references can select a BareMetalHost in another namespace, with deletion potentially powering off and wiping the host. A…",
+   "resume": "A flaw was found in the O-Cloud Manager operator's hardware manager. A user with namespace-scoped edit or admin access, which OLMv0 role aggregation extends to the operator's custom resources, can create an AllocatedNode resource in their own namespace that…",
    "source": "NVD / NIST",
    "pays": "US",
    "langue": "en",
@@ -3002,23 +3837,6 @@
    "produits": []
   },
   {
-   "id": "0f2ed5b9666d",
-   "titre": "Netis Systems MW5360",
-   "lien": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-06",
-   "resume": "View CSAF Summary Successful exploitation of this vulnerability could allow an attacker to take full control of the device, execute arbitrary commands, or disrupt network connectivity for connected systems. The following versions of Netis Systems MW5360 are affected: MW5360 Router <=V1.0.1.7563 (CVE-2026-144285) CVSS…",
-   "source": "CISA — Alertes et avis",
-   "pays": "US",
-   "langue": "en",
-   "date": "2026-12-17T12:00:00+00:00",
-   "theme": "securite",
-   "themes": [
-    "securite",
-    "vulnerabilites"
-   ],
-   "niveau": "important",
-   "produits": []
-  },
-  {
    "id": "0b45e1f95ce7",
    "titre": "LPD-MAX LPD-503",
    "lien": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-04",
@@ -3040,6 +3858,23 @@
    "titre": "Oxford Instruments Imaris Viewer",
    "lien": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-351-02",
    "resume": "View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to disclosure information and execute arbitrary code. The following versions of Oxford Instruments Imaris Viewer are affected: Imaris Viewer <=11.01 (CVE-2026-155310, CVE-2026-155311) CVSS Vendor Equipment v3 7.8 Oxford…",
+   "source": "CISA — Alertes et avis",
+   "pays": "US",
+   "langue": "en",
+   "date": "2026-12-17T12:00:00+00:00",
+   "theme": "securite",
+   "themes": [
+    "securite",
+    "vulnerabilites"
+   ],
+   "niveau": "important",
+   "produits": []
+  },
+  {
+   "id": "0f2ed5b9666d",
+   "titre": "Netis Systems MW5360",
+   "lien": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-06",
+   "resume": "View CSAF Summary Successful exploitation of this vulnerability could allow an attacker to take full control of the device, execute arbitrary commands, or disrupt network connectivity for connected systems. The following versions of Netis Systems MW5360 are affected: MW5360 Router <=V1.0.1.7563 (CVE-2026-144285) CVSS…",
    "source": "CISA — Alertes et avis",
    "pays": "US",
    "langue": "en",
@@ -3621,10 +4456,10 @@
    ]
   },
   {
-   "id": "61fecd729555",
-   "titre": "EDPB adopts opinion on processing of personal data about criminal offences and approves French DPA “GDPR processor” certification criteria as European data protection seal",
-   "lien": "https://www.edpb.europa.eu/news/edpb-adopts-opinion-on-processing-of-personal-data-about-criminal-offences-and-approves-french_en",
-   "resume": "Brussels, 16 December – During its latest plenary, the EDPB has adopted an Opinion on Art.10 GDPR following an Art. 64(2) GDPR request to the Board by the Swedish Data Protection Authority (DPA). Art. 64(2) GDPR provides that any DPA can ask the Board to issue an opinion on matters of general application or producing…",
+   "id": "a362d3cfd40d",
+   "titre": "Le CEPD adopte un avis sur le traitement des données à caractère personnel relatives aux infractions pénales et approuve les critères de certification « GDPR processor » de l’autorité française de protection des données en tant que label européen de protection des données",
+   "lien": "https://www.edpb.europa.eu/news/edpb-adopts-opinion-on-processing-of-personal-data-about-criminal-offences-and-approves-french_fr",
+   "resume": "Bruxelles, le 16 décembre – Lors de sa dernière session plénière, le CEPD a adopté un avis sur l’art. 10 du RGPD à la suite d’une demande adressée au comité par l’autorité suédoise de protection des données (APD) au titre de l’art. 64, paragraphe 2, du RGPD. L’art. 64, paragraphe 2, du RGPD prévoit que toute APD peut…",
    "source": "CEPD (Comité européen de la protection des données)",
    "pays": "UE",
    "langue": "fr",
@@ -4138,7 +4973,7 @@
    "id": "bb4f55c437f4",
    "titre": "CVE-2025-29927 — Vercel Next.js Improper Authorization Vulnerability",
    "lien": "https://nvd.nist.gov/vuln/detail/CVE-2025-29927",
-   "resume": "\"Vercel Next.js contains an improper authorization vulnerability that could allow an attacker to bypass authorization checks when an application relies on Next.js middleware to enforce them. This could allow unauthorized access to protected application resources. Action requise : Apply mitigations per vendor…",
+   "resume": "\"Vercel Next.js contains an improper authorization vulnerability that could allow an attacker to bypass authorization checks when an application relies on Next.js middleware to enforce them. This could allow unauthorized access to protected application resources. Action requise : Apply mitigations in accordance with…",
    "source": "CISA — Vulnérabilités exploitées (KEV)",
    "pays": "US",
    "langue": "en",
@@ -4855,22 +5690,6 @@
    ]
   },
   {
-   "id": "3234257a61f6",
-   "titre": "The judgement bubble",
-   "lien": "https://openai.com/index/the-judgement-bubble",
-   "resume": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.",
-   "source": "OpenAI",
-   "pays": "US",
-   "langue": "en",
-   "date": "2026-12-15T18:00:00+00:00",
-   "theme": "ia",
-   "themes": [
-    "ia"
-   ],
-   "niveau": "info",
-   "produits": []
-  },
-  {
    "id": "4474ad40f155",
    "titre": "Dynamic Weird Machine Programming",
    "lien": "https://openai.com/index/dynamic-weird-machine-programming",
@@ -4888,6 +5707,22 @@
    "produits": [
     "OpenAI"
    ]
+  },
+  {
+   "id": "3234257a61f6",
+   "titre": "The judgement bubble",
+   "lien": "https://openai.com/index/the-judgement-bubble",
+   "resume": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.",
+   "source": "OpenAI",
+   "pays": "US",
+   "langue": "en",
+   "date": "2026-12-15T18:00:00+00:00",
+   "theme": "ia",
+   "themes": [
+    "ia"
+   ],
+   "niveau": "info",
+   "produits": []
   },
   {
    "id": "cfa097ca476c",
@@ -5219,10 +6054,10 @@
    ]
   },
   {
-   "id": "993bf72a4871",
-   "titre": "Siemens Polarion",
-   "lien": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-08",
-   "resume": "View CSAF Summary Polarion before V2512 is affected by multiple vulnerabilities that could allow attackers to extract data, cause denial of service or execute arbitrary code. Siemens has released a new version for Polarion V2506 and recommends to update to the latest version. The following versions of Siemens Polarion…",
+   "id": "6889123e11b6",
+   "titre": "Schneider Electric PowerLogic Engineering Suite",
+   "lien": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-05",
+   "resume": "View CSAF Summary Schneider Electric is aware of a vulnerability in its PowerLogic Engineering Suite (PLES) product The PowerLogic Engineering Suite (PLES) product is a configuration software for digital protection, metering and control devices, providing a unified environment for configuration, integration, testing…",
    "source": "CISA — Alertes et avis",
    "pays": "US",
    "langue": "en",
@@ -5270,6 +6105,23 @@
    "produits": []
   },
   {
+   "id": "6094a408a0c1",
+   "titre": "Siemens Private Mendix Platform",
+   "lien": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-09",
+   "resume": "View CSAF Summary On November 17, 2026, the OpenJDK project released security updates addressing a critical vulnerability in the hardware-accelerated Base64 decoder in the OpenJDK HotSpot JVM, commonly referred to as \"Java4Shell\" (tracked as CVE-2026-114938). The vulnerability is a heap-based out-of-bounds write that…",
+   "source": "CISA — Alertes et avis",
+   "pays": "US",
+   "langue": "en",
+   "date": "2026-12-15T12:00:00+00:00",
+   "theme": "securite",
+   "themes": [
+    "securite",
+    "vulnerabilites"
+   ],
+   "niveau": "important",
+   "produits": []
+  },
+  {
    "id": "e34630868a0a",
    "titre": "CISA Adds Two Known Exploited Vulnerabilities to Catalog",
    "lien": "https://www.cisa.gov/news-events/alerts/2026/12/15/cisa-adds-two-known-exploited-vulnerabilities-catalog",
@@ -5287,23 +6139,6 @@
    "produits": [
     "VMware"
    ]
-  },
-  {
-   "id": "6094a408a0c1",
-   "titre": "Siemens Private Mendix Platform",
-   "lien": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-09",
-   "resume": "View CSAF Summary On November 17, 2026, the OpenJDK project released security updates addressing a critical vulnerability in the hardware-accelerated Base64 decoder in the OpenJDK HotSpot JVM, commonly referred to as \"Java4Shell\" (tracked as CVE-2026-114938). The vulnerability is a heap-based out-of-bounds write that…",
-   "source": "CISA — Alertes et avis",
-   "pays": "US",
-   "langue": "en",
-   "date": "2026-12-15T12:00:00+00:00",
-   "theme": "securite",
-   "themes": [
-    "securite",
-    "vulnerabilites"
-   ],
-   "niveau": "important",
-   "produits": []
   },
   {
    "id": "8dcf99356458",
@@ -5340,40 +6175,6 @@
    "produits": []
   },
   {
-   "id": "66f9073e55af",
-   "titre": "Siemens WIBU CodeMeter Runtime",
-   "lien": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-17",
-   "resume": "View CSAF Summary WIBU Systems published information about multiple vulnerabilities and associated fix releases of CodeMeter Runtime, a product provided by WIBU Systems and used in several Siemens industrial products. Siemens has released new versions for several of the affected products and recommends updating to the…",
-   "source": "CISA — Alertes et avis",
-   "pays": "US",
-   "langue": "en",
-   "date": "2026-12-15T12:00:00+00:00",
-   "theme": "securite",
-   "themes": [
-    "securite",
-    "vulnerabilites"
-   ],
-   "niveau": "important",
-   "produits": []
-  },
-  {
-   "id": "6889123e11b6",
-   "titre": "Schneider Electric PowerLogic Engineering Suite",
-   "lien": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-05",
-   "resume": "View CSAF Summary Schneider Electric is aware of a vulnerability in its PowerLogic Engineering Suite (PLES) product The PowerLogic Engineering Suite (PLES) product is a configuration software for digital protection, metering and control devices, providing a unified environment for configuration, integration, testing…",
-   "source": "CISA — Alertes et avis",
-   "pays": "US",
-   "langue": "en",
-   "date": "2026-12-15T12:00:00+00:00",
-   "theme": "securite",
-   "themes": [
-    "securite",
-    "vulnerabilites"
-   ],
-   "niveau": "important",
-   "produits": []
-  },
-  {
    "id": "9e9c476c9df1",
    "titre": "Siemens Building X Access for Android/iOS",
    "lien": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-06",
@@ -5391,6 +6192,40 @@
    "produits": [
     "Google / Android"
    ]
+  },
+  {
+   "id": "66f9073e55af",
+   "titre": "Siemens WIBU CodeMeter Runtime",
+   "lien": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-17",
+   "resume": "View CSAF Summary WIBU Systems published information about multiple vulnerabilities and associated fix releases of CodeMeter Runtime, a product provided by WIBU Systems and used in several Siemens industrial products. Siemens has released new versions for several of the affected products and recommends updating to the…",
+   "source": "CISA — Alertes et avis",
+   "pays": "US",
+   "langue": "en",
+   "date": "2026-12-15T12:00:00+00:00",
+   "theme": "securite",
+   "themes": [
+    "securite",
+    "vulnerabilites"
+   ],
+   "niveau": "important",
+   "produits": []
+  },
+  {
+   "id": "c36d7b0e99ef",
+   "titre": "Siemens Tecnomatix Plant Simulation",
+   "lien": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-16",
+   "resume": "View CSAF Summary Siemens Tecnomatix Plant Simulation contains two file parsing vulnerabilities that could be triggered when the application reads files in the SPP format. If a user is tricked into opening a malicious file, this could cause the application to crash or lead to arbitrary code execution. Siemens has…",
+   "source": "CISA — Alertes et avis",
+   "pays": "US",
+   "langue": "en",
+   "date": "2026-12-15T12:00:00+00:00",
+   "theme": "securite",
+   "themes": [
+    "securite",
+    "vulnerabilites"
+   ],
+   "niveau": "important",
+   "produits": []
   },
   {
    "id": "04a7cf3ac94c",
@@ -5447,23 +6282,6 @@
    ]
   },
   {
-   "id": "fcfc1b4ea8da",
-   "titre": "Siemens SCALANCE LPE9403 and LPE9423",
-   "lien": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-10",
-   "resume": "View CSAF Summary SCALANCE LPE9403 and LPE9423 with Firmware ≤ V5.0 contain memory corruption vulnerabilities. This could allow an unauthenticated attacker with adjacent network access to cause a denial-of-service condition. Siemens recommends mitigations for products where fixes are not or not yet available. The…",
-   "source": "CISA — Alertes et avis",
-   "pays": "US",
-   "langue": "en",
-   "date": "2026-12-15T12:00:00+00:00",
-   "theme": "securite",
-   "themes": [
-    "securite",
-    "vulnerabilites"
-   ],
-   "niveau": "important",
-   "produits": []
-  },
-  {
    "id": "9805d51c4e0e",
    "titre": "Siemens debsbom",
    "lien": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-18",
@@ -5481,10 +6299,10 @@
    "produits": []
   },
   {
-   "id": "c36d7b0e99ef",
-   "titre": "Siemens Tecnomatix Plant Simulation",
-   "lien": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-16",
-   "resume": "View CSAF Summary Siemens Tecnomatix Plant Simulation contains two file parsing vulnerabilities that could be triggered when the application reads files in the SPP format. If a user is tricked into opening a malicious file, this could cause the application to crash or lead to arbitrary code execution. Siemens has…",
+   "id": "993bf72a4871",
+   "titre": "Siemens Polarion",
+   "lien": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-08",
+   "resume": "View CSAF Summary Polarion before V2512 is affected by multiple vulnerabilities that could allow attackers to extract data, cause denial of service or execute arbitrary code. Siemens has released a new version for Polarion V2506 and recommends to update to the latest version. The following versions of Siemens Polarion…",
    "source": "CISA — Alertes et avis",
    "pays": "US",
    "langue": "en",
@@ -6199,8 +7017,32 @@
    "cvss": 9.8,
    "gravite": "CRITICAL",
    "kev": false,
+   "produit": "apple macos",
    "produits": [
     "Apple"
+   ]
+  },
+  {
+   "id": "c3642f0d8149",
+   "titre": "CVE-2026-132325",
+   "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-132325",
+   "resume": "An out-of-bounds write issue was addressed with improved bounds checking. This issue is fixed in macOS Golden Gate 27.3, macOS Sequoia 15.8.4, macOS Tahoe 26.7.4. An app may be able to cause unexpected system termination or write kernel memory.",
+   "source": "NVD / NIST",
+   "pays": "US",
+   "langue": "en",
+   "date": "2026-12-14T22:18:21.483000+00:00",
+   "theme": "vulnerabilites",
+   "themes": [
+    "vulnerabilites"
+   ],
+   "niveau": "critique",
+   "cve": "CVE-2026-132325",
+   "cvss": 9.8,
+   "gravite": "CRITICAL",
+   "kev": false,
+   "produits": [
+    "Apple",
+    "Linux"
    ]
   },
   {
@@ -6876,22 +7718,6 @@
    "produits": []
   },
   {
-   "id": "b14c2b6f4293",
-   "titre": "How teams across MIXI build software with Codex",
-   "lien": "https://openai.com/business/customer-stories/mixi-codex",
-   "resume": "MIXI uses Codex to test mobile games and build tools across teams. One employee who had never coded connected a robot to a sensor for a trial in about a week.",
-   "source": "OpenAI",
-   "pays": "US",
-   "langue": "en",
-   "date": "2026-12-14T00:00:00+00:00",
-   "theme": "ia",
-   "themes": [
-    "ia"
-   ],
-   "niveau": "info",
-   "produits": []
-  },
-  {
    "id": "9c6dcac455d4",
    "titre": "At CodeRabbit, a designer turns ideas into software with Codex",
    "lien": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
@@ -6912,6 +7738,22 @@
    "titre": "Ollive AI keeps agents in check with the Decisions API and Codex",
    "lien": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
    "resume": "Ollive AI is building an insurance layer for AI liability using the Decisions API to flag potential violations and Codex to test fixes.",
+   "source": "OpenAI",
+   "pays": "US",
+   "langue": "en",
+   "date": "2026-12-14T00:00:00+00:00",
+   "theme": "ia",
+   "themes": [
+    "ia"
+   ],
+   "niveau": "info",
+   "produits": []
+  },
+  {
+   "id": "b14c2b6f4293",
+   "titre": "How teams across MIXI build software with Codex",
+   "lien": "https://openai.com/business/customer-stories/mixi-codex",
+   "resume": "MIXI uses Codex to test mobile games and build tools across teams. One employee who had never coded connected a robot to a sensor for a trial in about a week.",
    "source": "OpenAI",
    "pays": "US",
    "langue": "en",
@@ -9005,24 +9847,6 @@
    ]
   },
   {
-   "id": "9ca8b522ff15",
-   "titre": "12 years of the GitHub Security Bug Bounty program",
-   "lien": "https://blog.github.com/security/2026-12-10-12-years-of-the-github-security-bug-bounty-program/",
-   "resume": "2026 was a year of change for our bug bounty program. From our highest bounty ever to a restructured program built around the researchers we work with most, here's a look back at what we accomplished together. The post 12 years of the GitHub Security Bug Bounty program appeared first on The GitHub Blog .",
-   "source": "GitHub",
-   "pays": "US",
-   "langue": "en",
-   "date": "2026-12-09T17:01:50+00:00",
-   "theme": "dev",
-   "themes": [
-    "dev"
-   ],
-   "niveau": "info",
-   "produits": [
-    "GitLab / GitHub"
-   ]
-  },
-  {
    "id": "3c6f4e392762",
    "titre": "We’re co-designing an AI research assistant for policymakers.",
    "lien": "https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research/",
@@ -9367,80 +10191,6 @@
    "produits": [
     "Microsoft"
    ]
-  },
-  {
-   "id": "0c0457b131dc",
-   "titre": "Vulnérabilité dans Microsoft Office (09 décembre 2026)",
-   "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1709/",
-   "resume": "Une vulnérabilité a été découverte dans Microsoft Office. Elle permet à un attaquant de provoquer une exécution de code arbitraire à distance et un déni de service à distance.",
-   "source": "CERT-FR — Avis de sécurité",
-   "pays": "FR",
-   "langue": "fr",
-   "date": "2026-12-09T00:00:00+00:00",
-   "theme": "securite",
-   "themes": [
-    "securite",
-    "vulnerabilites"
-   ],
-   "niveau": "important",
-   "produits": [
-    "Microsoft"
-   ]
-  },
-  {
-   "id": "0e490394aacf",
-   "titre": "Multiples vulnérabilités dans Microsoft Windows (09 décembre 2026)",
-   "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1710/",
-   "resume": "De multiples vulnérabilités ont été découvertes dans Microsoft Windows. Elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une élévation de privilèges et une atteinte à la confidentialité des données.",
-   "source": "CERT-FR — Avis de sécurité",
-   "pays": "FR",
-   "langue": "fr",
-   "date": "2026-12-09T00:00:00+00:00",
-   "theme": "securite",
-   "themes": [
-    "securite",
-    "vulnerabilites"
-   ],
-   "niveau": "important",
-   "produits": [
-    "Microsoft"
-   ]
-  },
-  {
-   "id": "d24c33238878",
-   "titre": "Multiples vulnérabilités dans les produits Microsoft (09 décembre 2026)",
-   "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1711/",
-   "resume": "De multiples vulnérabilités ont été découvertes dans les produits Microsoft. Elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, un déni de service à distance et un contournement de la politique de sécurité.",
-   "source": "CERT-FR — Avis de sécurité",
-   "pays": "FR",
-   "langue": "fr",
-   "date": "2026-12-09T00:00:00+00:00",
-   "theme": "securite",
-   "themes": [
-    "securite",
-    "vulnerabilites"
-   ],
-   "niveau": "important",
-   "produits": [
-    "Microsoft"
-   ]
-  },
-  {
-   "id": "26f890d474c4",
-   "titre": "Multiples vulnérabilités dans les produits F5 (09 décembre 2026)",
-   "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1712/",
-   "resume": "De multiples vulnérabilités ont été découvertes dans les produits F5. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, un déni de service à distance et une atteinte à la confidentialité des données. F5 indique que les vulnérabilités...",
-   "source": "CERT-FR — Avis de sécurité",
-   "pays": "FR",
-   "langue": "fr",
-   "date": "2026-12-09T00:00:00+00:00",
-   "theme": "securite",
-   "themes": [
-    "securite",
-    "vulnerabilites"
-   ],
-   "niveau": "important",
-   "produits": []
   },
   {
    "id": "26005cd2c688",
@@ -9791,6 +10541,7 @@
    "cvss": 9.9,
    "gravite": "CRITICAL",
    "kev": false,
+   "produit": "microsoft identity manager",
    "produits": [
     "Microsoft"
    ]
@@ -10266,6 +11017,7 @@
    "cvss": 9.8,
    "gravite": "CRITICAL",
    "kev": false,
+   "produit": "microsoft windows 10 1809",
    "produits": [
     "Microsoft",
     "OpenSSL / OpenSSH"
@@ -13154,26 +13906,6 @@
    "produits": []
   },
   {
-   "id": "6086f9c65e45",
-   "titre": "CVE-2026-141271",
-   "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-141271",
-   "resume": "When updating a configuration that has no backing file yet, the Karaf config service used the felix.fileinstall.filename property supplied by the caller to choose the file to write. The fix for CVE-2026-91012 restricted that file to the ${karaf.etc}…",
-   "source": "NVD / NIST",
-   "pays": "US",
-   "langue": "en",
-   "date": "2026-12-02T18:18:57.480000+00:00",
-   "theme": "vulnerabilites",
-   "themes": [
-    "vulnerabilites"
-   ],
-   "niveau": "critique",
-   "cve": "CVE-2026-141271",
-   "cvss": 9.8,
-   "gravite": "CRITICAL",
-   "kev": false,
-   "produits": []
-  },
-  {
    "id": "c9a777bee86b",
    "titre": "CVE-2026-138718",
    "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-138718",
@@ -13234,106 +13966,6 @@
    "produits": []
   },
   {
-   "id": "409bea64e41b",
-   "titre": "CVE-2026-104695",
-   "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-104695",
-   "resume": "Improper neutralization of special elements used in an SQL command ('SQL injection') vulnerability in 3K Yazılım ve Bilişim Sistemleri Smart Mite Web Konsol allows SQL Injection. This issue affects Smart Mite Web Konsol: before v1.1.0.",
-   "source": "NVD / NIST",
-   "pays": "US",
-   "langue": "en",
-   "date": "2026-12-02T14:17:09.957000+00:00",
-   "theme": "vulnerabilites",
-   "themes": [
-    "vulnerabilites"
-   ],
-   "niveau": "critique",
-   "cve": "CVE-2026-104695",
-   "cvss": 9.8,
-   "gravite": "CRITICAL",
-   "kev": false,
-   "produits": []
-  },
-  {
-   "id": "91e1f7c8b0cb",
-   "titre": "Varlock is joining Cloudflare",
-   "lien": "https://blog.cloudflare.com/varlock-joins-cloudflare/",
-   "resume": "Varlock is joining Cloudflare to bring structured schema validation and security guardrails to environment variables. Together, we are building open standards to protect secrets across local development, production, and AI workflows.",
-   "source": "Cloudflare",
-   "pays": "US",
-   "langue": "en",
-   "date": "2026-12-02T14:00:00+00:00",
-   "theme": "cloud",
-   "themes": [
-    "cloud"
-   ],
-   "niveau": "info",
-   "produits": [
-    "Cloudflare"
-   ]
-  },
-  {
-   "id": "4d2d1408ff6b",
-   "titre": "CVE-2026-136043",
-   "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-136043",
-   "resume": "Incorrect Privilege Assignment vulnerability in ShopApper Mobile App for WooCommerce mobile-app-for-woocommerce allows Privilege Escalation.This issue affects Mobile App for WooCommerce: from n/a through 0.5.1.",
-   "source": "NVD / NIST",
-   "pays": "US",
-   "langue": "en",
-   "date": "2026-12-02T13:17:13.330000+00:00",
-   "theme": "vulnerabilites",
-   "themes": [
-    "vulnerabilites"
-   ],
-   "niveau": "critique",
-   "cve": "CVE-2026-136043",
-   "cvss": 9.8,
-   "gravite": "CRITICAL",
-   "kev": false,
-   "produits": []
-  },
-  {
-   "id": "0cfc27fc3508",
-   "titre": "CVE-2026-126756",
-   "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-126756",
-   "resume": "The Listdom: AI-powered Business Directory with Classifieds Ads Listings plugin for WordPress is vulnerable to Deserialization of Untrusted Data in all versions up to, and including, 6.4.0 via the `args[atts][lsd_display][ ][style]` parameter of the…",
-   "source": "NVD / NIST",
-   "pays": "US",
-   "langue": "en",
-   "date": "2026-12-02T12:17:18.453000+00:00",
-   "theme": "vulnerabilites",
-   "themes": [
-    "vulnerabilites"
-   ],
-   "niveau": "critique",
-   "cve": "CVE-2026-126756",
-   "cvss": 9.8,
-   "gravite": "CRITICAL",
-   "kev": false,
-   "produits": [
-    "WordPress"
-   ]
-  },
-  {
-   "id": "1c3faddfba45",
-   "titre": "CVE-2026-142005",
-   "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-142005",
-   "resume": "Wren:AM up to and including 15.3.0 deserializes the jato.clientSession request parameter of the legacy JATO user interface without restricting the classes that may be deserialized. The parameter is processed whenever a legacy JATO page renders a form,…",
-   "source": "NVD / NIST",
-   "pays": "US",
-   "langue": "en",
-   "date": "2026-12-02T11:17:37.843000+00:00",
-   "theme": "vulnerabilites",
-   "themes": [
-    "vulnerabilites"
-   ],
-   "niveau": "critique",
-   "cve": "CVE-2026-142005",
-   "cvss": 9.8,
-   "gravite": "CRITICAL",
-   "kev": false,
-   "produits": []
-  },
-  {
    "id": "053524ef6bc6",
    "titre": "EU ban on AI ‘nudification' apps starts to apply",
    "lien": "https://digital-strategy.ec.europa.eu/en/news/eu-ban-ai-nudification-apps-starts-apply",
@@ -13372,662 +14004,6 @@
     "Cloudflare",
     "OpenAI"
    ]
-  },
-  {
-   "id": "4dcd8120bc13",
-   "titre": "CVE-2026-131965",
-   "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-131965",
-   "resume": "The ActivityPub WordPress plugin before 9.4.4 does not properly validate the remote media it caches when displaying comments, allowing unauthenticated users to get PHP files stored in the uploads directory, which could lead to RCE on servers executing PHP…",
-   "source": "NVD / NIST",
-   "pays": "US",
-   "langue": "en",
-   "date": "2026-12-02T06:17:25.700000+00:00",
-   "theme": "vulnerabilites",
-   "themes": [
-    "vulnerabilites"
-   ],
-   "niveau": "critique",
-   "cve": "CVE-2026-131965",
-   "cvss": 9.8,
-   "gravite": "CRITICAL",
-   "kev": false,
-   "produits": [
-    "WordPress"
-   ]
-  },
-  {
-   "id": "a7ba952ed867",
-   "titre": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
-   "lien": "https://openai.com/index/expanding-our-salesforce-partnership",
-   "resume": "OpenAI and Salesforce expand their partnership to bring sales, marketing, and revenue operations workflows to ChatGPT and dots through the updated plugin.",
-   "source": "OpenAI",
-   "pays": "US",
-   "langue": "en",
-   "date": "2026-12-02T01:05:00+00:00",
-   "theme": "ia",
-   "themes": [
-    "ia"
-   ],
-   "niveau": "info",
-   "produits": [
-    "OpenAI"
-   ]
-  },
-  {
-   "id": "d8f58644d832",
-   "titre": "Consultation on the draft guidelines on prohibited practices for AI systems generating non-consensual intimate material and child sexual abuse material",
-   "lien": "https://digital-strategy.ec.europa.eu/en/consultations/consultation-draft-guidelines-prohibited-practices-ai-systems-generating-non-consensual-intimate",
-   "resume": "Consultation on the draft guidelines on prohibited practices for AI systems generating non-consensual intimate material and child sexual abuse material Anonymous (not verified) Wed, 12/02/2026 - 02:00 Opening: 02 December 2026 Closing: 08 January 2027 The Commission is collecting feedback on a draft addendum to the…",
-   "source": "Commission européenne — Stratégie numérique",
-   "pays": "UE",
-   "langue": "en",
-   "date": "2026-12-02T01:00:00+00:00",
-   "theme": "lois",
-   "themes": [
-    "lois",
-    "ia"
-   ],
-   "niveau": "info",
-   "produits": []
-  },
-  {
-   "id": "bfd50a168a40",
-   "titre": "Multiples vulnérabilités dans Mitel MiCollab et MiVoice Business Solution Virtual Instance (02 décembre 2026)",
-   "lien": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-018/",
-   "resume": "**[Mise à jour du 21 décembre 2026]** Le 17 décembre 2026, Mitel a mis à jour son bulletin de sécurité MISA-2026-0015 dans lequel il mentionne les versions de correctif à appliquer aux logiciels vulnérables ainsi que les identifiants et le descriptif des vulnérabilités corrigées. L'éditeur...",
-   "source": "CERT-FR — Alertes",
-   "pays": "FR",
-   "langue": "fr",
-   "date": "2026-12-02T00:00:00+00:00",
-   "theme": "securite",
-   "themes": [
-    "securite",
-    "vulnerabilites"
-   ],
-   "niveau": "critique",
-   "produits": []
-  },
-  {
-   "id": "257bab04e1f6",
-   "titre": "How GoDaddy brings OpenAI Daybreak into everyday security work",
-   "lien": "https://openai.com/business/customer-stories/godaddy",
-   "resume": "GoDaddy uses OpenAI Daybreak to accelerate code review and vulnerability triage, strengthen red teaming, and integrate security testing into product development.",
-   "source": "OpenAI",
-   "pays": "US",
-   "langue": "en",
-   "date": "2026-12-02T00:00:00+00:00",
-   "theme": "ia",
-   "themes": [
-    "ia",
-    "vulnerabilites"
-   ],
-   "niveau": "info",
-   "produits": [
-    "OpenAI"
-   ]
-  },
-  {
-   "id": "f9f78bf75028",
-   "titre": "Momentic builds software tests that adapt as products change",
-   "lien": "https://openai.com/business/customer-stories/momentic",
-   "resume": "Using GPT-6.2 Sol and GPT-6 Luna, Momentic’s agents test workflows, bug-bash apps, diagnose failures, and more, freeing engineers to build.",
-   "source": "OpenAI",
-   "pays": "US",
-   "langue": "en",
-   "date": "2026-12-02T00:00:00+00:00",
-   "theme": "ia",
-   "themes": [
-    "ia"
-   ],
-   "niveau": "info",
-   "produits": []
-  },
-  {
-   "id": "472e764eb88a",
-   "titre": "Bringing dots to more people in ChatGPT",
-   "lien": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
-   "resume": "Dots are now available with ChatGPT Plus worldwide. Get a proactive assistant that handles everyday tasks, works across your apps, and helps at home and at work.",
-   "source": "OpenAI",
-   "pays": "US",
-   "langue": "en",
-   "date": "2026-12-02T00:00:00+00:00",
-   "theme": "ia",
-   "themes": [
-    "ia"
-   ],
-   "niveau": "info",
-   "produits": [
-    "OpenAI"
-   ]
-  },
-  {
-   "id": "d477ee79a8a9",
-   "titre": "Voice Code Bench joins the Open ASR Leaderboard",
-   "lien": "https://huggingface.co/blog/voice-code-bench",
-   "resume": "",
-   "source": "Hugging Face",
-   "pays": "FR",
-   "langue": "en",
-   "date": "2026-12-02T00:00:00+00:00",
-   "theme": "ia",
-   "themes": [
-    "ia"
-   ],
-   "niveau": "info",
-   "produits": []
-  },
-  {
-   "id": "ad8f27a0feee",
-   "titre": "CVE-2026-139938",
-   "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-139938",
-   "resume": "In HHVM prior to 69cfc9f046a3ac4720e9790686c5cc6adc04a3d9, SplDoublyLinkedList implemented Serializable and provided a custom unserialize method which would recursively unserialize and then iterate over provided data. That pattern potentially allowed an…",
-   "source": "NVD / NIST",
-   "pays": "US",
-   "langue": "en",
-   "date": "2026-12-01T22:17:58.550000+00:00",
-   "theme": "vulnerabilites",
-   "themes": [
-    "vulnerabilites"
-   ],
-   "niveau": "critique",
-   "cve": "CVE-2026-139938",
-   "cvss": 9.8,
-   "gravite": "CRITICAL",
-   "kev": false,
-   "produits": []
-  },
-  {
-   "id": "ef04ff759505",
-   "titre": "CVE-2026-85259",
-   "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-85259",
-   "resume": "A Code Injection vulnerability in automated triage workflows in Google Gemini CLI and run-gemini-cli GitHub Action versions prior to 2026-05-12 on GitHub Actions allows an unauthenticated remote attacker to execute arbitrary commands or read sensitive files…",
-   "source": "NVD / NIST",
-   "pays": "US",
-   "langue": "en",
-   "date": "2026-12-01T21:17:22.700000+00:00",
-   "theme": "vulnerabilites",
-   "themes": [
-    "vulnerabilites"
-   ],
-   "niveau": "critique",
-   "cve": "CVE-2026-85259",
-   "cvss": 10.0,
-   "gravite": "CRITICAL",
-   "kev": false,
-   "produits": [
-    "Google / Android",
-    "GitLab / GitHub"
-   ]
-  },
-  {
-   "id": "4812492c64fc",
-   "titre": "CVE-2026-59024",
-   "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-59024",
-   "resume": "In impeg2d_dec_i_mb_params of impeg2d_i_pic.c, there is a possible out-of-bounds write due to a logic error in the code. This could lead to remote code execution with no additional execution privileges needed. User interaction is not needed for exploitation.",
-   "source": "NVD / NIST",
-   "pays": "US",
-   "langue": "en",
-   "date": "2026-12-01T21:17:19.707000+00:00",
-   "theme": "vulnerabilites",
-   "themes": [
-    "vulnerabilites"
-   ],
-   "niveau": "critique",
-   "cve": "CVE-2026-59024",
-   "cvss": 9.8,
-   "gravite": "CRITICAL",
-   "kev": false,
-   "produit": "google android",
-   "produits": [
-    "Google / Android"
-   ]
-  },
-  {
-   "id": "5914da11c9e1",
-   "titre": "CVE-2026-58983",
-   "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-58983",
-   "resume": "In isEapOnlySafeMethod of EapSessionConfig.java, there is a possible permission bypass due to a logic error in the code. This could lead to remote escalation of privilege with no additional execution privileges needed. User interaction is not needed for…",
-   "source": "NVD / NIST",
-   "pays": "US",
-   "langue": "en",
-   "date": "2026-12-01T20:19:10.777000+00:00",
-   "theme": "vulnerabilites",
-   "themes": [
-    "vulnerabilites"
-   ],
-   "niveau": "critique",
-   "cve": "CVE-2026-58983",
-   "cvss": 9.8,
-   "gravite": "CRITICAL",
-   "kev": false,
-   "produit": "google android",
-   "produits": [
-    "Google / Android"
-   ]
-  },
-  {
-   "id": "4c8c3c1cebb6",
-   "titre": "CVE-2026-58982",
-   "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-58982",
-   "resume": "In isEapOnlySafeMethod of EapSessionConfig.java, there is a possible permission bypass due to a logic error in the code. This could lead to remote escalation of privilege with no additional execution privileges needed. User interaction is not needed for…",
-   "source": "NVD / NIST",
-   "pays": "US",
-   "langue": "en",
-   "date": "2026-12-01T20:19:10.670000+00:00",
-   "theme": "vulnerabilites",
-   "themes": [
-    "vulnerabilites"
-   ],
-   "niveau": "critique",
-   "cve": "CVE-2026-58982",
-   "cvss": 9.8,
-   "gravite": "CRITICAL",
-   "kev": false,
-   "produit": "google android",
-   "produits": [
-    "Google / Android"
-   ]
-  },
-  {
-   "id": "7fb98c4c2fc8",
-   "titre": "CVE-2026-58897",
-   "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-58897",
-   "resume": "In multiple locations, there is a possible permission bypass due to a logic error in the code. This could lead to remote escalation of privilege with no additional execution privileges needed. User interaction is not needed for exploitation.",
-   "source": "NVD / NIST",
-   "pays": "US",
-   "langue": "en",
-   "date": "2026-12-01T20:19:09.357000+00:00",
-   "theme": "vulnerabilites",
-   "themes": [
-    "vulnerabilites"
-   ],
-   "niveau": "critique",
-   "cve": "CVE-2026-58897",
-   "cvss": 9.8,
-   "gravite": "CRITICAL",
-   "kev": false,
-   "produit": "google android",
-   "produits": [
-    "Google / Android"
-   ]
-  },
-  {
-   "id": "51caca6d633e",
-   "titre": "CVE-2026-58896",
-   "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-58896",
-   "resume": "In multiprecision_fast_mod_P256 of p_256_multprecision.cc, there is a possible permission bypass due to a logic error in the code. This could lead to remote escalation of privilege with no additional execution privileges needed. User interaction is not needed…",
-   "source": "NVD / NIST",
-   "pays": "US",
-   "langue": "en",
-   "date": "2026-12-01T20:19:09.250000+00:00",
-   "theme": "vulnerabilites",
-   "themes": [
-    "vulnerabilites"
-   ],
-   "niveau": "critique",
-   "cve": "CVE-2026-58896",
-   "cvss": 9.8,
-   "gravite": "CRITICAL",
-   "kev": false,
-   "produit": "google android",
-   "produits": [
-    "Google / Android"
-   ]
-  },
-  {
-   "id": "256acc0b974e",
-   "titre": "CVE-2026-58888",
-   "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-58888",
-   "resume": "In wpa_bss_update of bss.c, there is a possible use-after-free due to a logic error in the code. This could lead to remote escalation of privilege with no additional execution privileges needed. User interaction is not needed for exploitation.",
-   "source": "NVD / NIST",
-   "pays": "US",
-   "langue": "en",
-   "date": "2026-12-01T20:19:08.820000+00:00",
-   "theme": "vulnerabilites",
-   "themes": [
-    "vulnerabilites"
-   ],
-   "niveau": "critique",
-   "cve": "CVE-2026-58888",
-   "cvss": 9.8,
-   "gravite": "CRITICAL",
-   "kev": false,
-   "produit": "google android",
-   "produits": [
-    "Google / Android"
-   ]
-  },
-  {
-   "id": "83a6746c2ee7",
-   "titre": "CVE-2026-58831",
-   "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-58831",
-   "resume": "In multiple locations, there is a possible use-after-free due to a logic error in the code. This could lead to remote escalation of privilege with no additional execution privileges needed. User interaction is not needed for exploitation.",
-   "source": "NVD / NIST",
-   "pays": "US",
-   "langue": "en",
-   "date": "2026-12-01T20:19:06.917000+00:00",
-   "theme": "vulnerabilites",
-   "themes": [
-    "vulnerabilites"
-   ],
-   "niveau": "critique",
-   "cve": "CVE-2026-58831",
-   "cvss": 9.8,
-   "gravite": "CRITICAL",
-   "kev": false,
-   "produit": "google android",
-   "produits": [
-    "Google / Android"
-   ]
-  },
-  {
-   "id": "f84ce7edeb76",
-   "titre": "CVE-2026-49929",
-   "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-49929",
-   "resume": "In hostapd_process_ml_assoc_req of ieee802_11_eht.c, there is a possible out-of-bounds write due to an incorrect bounds check. This could lead to remote escalation of privilege with no additional execution privileges needed. User interaction is not needed for…",
-   "source": "NVD / NIST",
-   "pays": "US",
-   "langue": "en",
-   "date": "2026-12-01T20:19:04.370000+00:00",
-   "theme": "vulnerabilites",
-   "themes": [
-    "vulnerabilites"
-   ],
-   "niveau": "critique",
-   "cve": "CVE-2026-49929",
-   "cvss": 9.8,
-   "gravite": "CRITICAL",
-   "kev": false,
-   "produit": "google android",
-   "produits": [
-    "Google / Android"
-   ]
-  },
-  {
-   "id": "b080b8a3fbfb",
-   "titre": "CVE-2026-137300",
-   "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-137300",
-   "resume": "An authentication bypass vulnerability exists in the session handling mechanism of HPE Networking Central On-Premises (COP). Successful exploitation could allow an unauthenticated remote attacker to gain unauthorized access to the affected system.",
-   "source": "NVD / NIST",
-   "pays": "US",
-   "langue": "en",
-   "date": "2026-12-01T20:18:52.060000+00:00",
-   "theme": "vulnerabilites",
-   "themes": [
-    "vulnerabilites"
-   ],
-   "niveau": "critique",
-   "cve": "CVE-2026-137300",
-   "cvss": 9.8,
-   "gravite": "CRITICAL",
-   "kev": false,
-   "produit": "hpe central",
-   "produits": []
-  },
-  {
-   "id": "0b89fdbf041c",
-   "titre": "CVE-2026-137297",
-   "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-137297",
-   "resume": "Command injection vulnerabilities in the API endpoint of HPE Networking Central On-Premises (COP) could allow a remote low-privilege authenticated attacker to perform actions on the underlying system. Successful exploitation could allow the attacker to…",
-   "source": "NVD / NIST",
-   "pays": "US",
-   "langue": "en",
-   "date": "2026-12-01T20:18:51.717000+00:00",
-   "theme": "vulnerabilites",
-   "themes": [
-    "vulnerabilites"
-   ],
-   "niveau": "critique",
-   "cve": "CVE-2026-137297",
-   "cvss": 10.0,
-   "gravite": "CRITICAL",
-   "kev": false,
-   "produit": "hpe central",
-   "produits": []
-  },
-  {
-   "id": "a95a65101a86",
-   "titre": "CVE-2026-137296",
-   "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-137296",
-   "resume": "An authentication bypass vulnerability exists in the API of HPE Networking Central On-Premises (COP). Successful exploitation could allow an unauthenticated remote attacker to gain unauthorized access to the affected system.",
-   "source": "NVD / NIST",
-   "pays": "US",
-   "langue": "en",
-   "date": "2026-12-01T20:18:51.590000+00:00",
-   "theme": "vulnerabilites",
-   "themes": [
-    "vulnerabilites"
-   ],
-   "niveau": "critique",
-   "cve": "CVE-2026-137296",
-   "cvss": 10.0,
-   "gravite": "CRITICAL",
-   "kev": false,
-   "produit": "hpe central",
-   "produits": []
-  },
-  {
-   "id": "813c9418dbd3",
-   "titre": "CVE-2026-137289",
-   "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-137289",
-   "resume": "Insecure deserialization vulnerabilities in an API endpoint of HPE Networking Central On-Premises (COP) allow an unauthenticated attacker to circumvent existing authentication controls. Successful exploitation of these vulnerabilities could allow an attacker…",
-   "source": "NVD / NIST",
-   "pays": "US",
-   "langue": "en",
-   "date": "2026-12-01T20:18:50.620000+00:00",
-   "theme": "vulnerabilites",
-   "themes": [
-    "vulnerabilites"
-   ],
-   "niveau": "critique",
-   "cve": "CVE-2026-137289",
-   "cvss": 9.8,
-   "gravite": "CRITICAL",
-   "kev": false,
-   "produit": "hpe central",
-   "produits": []
-  },
-  {
-   "id": "350f6c0701e1",
-   "titre": "CVE-2026-137288",
-   "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-137288",
-   "resume": "Command injection vulnerabilities exist in the affected components of HPE Networking Central On-Premises (COP). Successful exploitation could allow a low-privilege authenticated attacker with network access to gain unauthorized access to an internal service,…",
-   "source": "NVD / NIST",
-   "pays": "US",
-   "langue": "en",
-   "date": "2026-12-01T20:18:50.490000+00:00",
-   "theme": "vulnerabilites",
-   "themes": [
-    "vulnerabilites"
-   ],
-   "niveau": "critique",
-   "cve": "CVE-2026-137288",
-   "cvss": 9.9,
-   "gravite": "CRITICAL",
-   "kev": false,
-   "produit": "hpe central",
-   "produits": []
-  },
-  {
-   "id": "38e36594fc08",
-   "titre": "CVE-2026-137287",
-   "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-137287",
-   "resume": "A privilege escalation vulnerability exists in the API layer of HPE Networking Central On-Premises (COP). Successful exploitation could allow a low-privileged authenticated remote attacker to gain administrative access to the affected system.",
-   "source": "NVD / NIST",
-   "pays": "US",
-   "langue": "en",
-   "date": "2026-12-01T20:18:50.377000+00:00",
-   "theme": "vulnerabilites",
-   "themes": [
-    "vulnerabilites"
-   ],
-   "niveau": "critique",
-   "cve": "CVE-2026-137287",
-   "cvss": 9.9,
-   "gravite": "CRITICAL",
-   "kev": false,
-   "produit": "hpe central",
-   "produits": []
-  },
-  {
-   "id": "6bcf442070a4",
-   "titre": "CVE-2026-137286",
-   "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-137286",
-   "resume": "A vulnerability exists due to the use of hard-coded credentials in HPE Networking Central On-Premises (COP). Successful exploitation could allow an unauthenticated remote attacker to obtain and/or modify sensitive information from the affected system.",
-   "source": "NVD / NIST",
-   "pays": "US",
-   "langue": "en",
-   "date": "2026-12-01T20:18:50.263000+00:00",
-   "theme": "vulnerabilites",
-   "themes": [
-    "vulnerabilites"
-   ],
-   "niveau": "critique",
-   "cve": "CVE-2026-137286",
-   "cvss": 10.0,
-   "gravite": "CRITICAL",
-   "kev": false,
-   "produit": "hpe central",
-   "produits": []
-  },
-  {
-   "id": "c255a5512518",
-   "titre": "CVE-2026-137285",
-   "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-137285",
-   "resume": "Hard-coded credentials in HPE Networking Central On-Premises (COP) could allow an unauthenticated attacker with network access to log in to the appliance over SSH. Successful exploitation could allow an attacker to gain full administrative control of the…",
-   "source": "NVD / NIST",
-   "pays": "US",
-   "langue": "en",
-   "date": "2026-12-01T20:18:50.147000+00:00",
-   "theme": "vulnerabilites",
-   "themes": [
-    "vulnerabilites"
-   ],
-   "niveau": "critique",
-   "cve": "CVE-2026-137285",
-   "cvss": 10.0,
-   "gravite": "CRITICAL",
-   "kev": false,
-   "produit": "hpe central",
-   "produits": []
-  },
-  {
-   "id": "59564f37a7c5",
-   "titre": "Beyond CPU Utilization: Using PSI to Diagnose Kubernetes Resource Contention",
-   "lien": "https://kubernetes.io/blog/2026/12/01/using-psi-to-diagnose-kubernetes-resource-contention/",
-   "resume": "I work on latency-sensitive AI inference services, where understanding why requests slow down matters. CPU utilization is one of the first things I check when investigating performance issues. But it doesn't tell me whether workloads are waiting for CPU time. That distinction made me interested in Linux Pressure Stall…",
-   "source": "Kubernetes",
-   "pays": "INT",
-   "langue": "en",
-   "date": "2026-12-01T18:00:00+00:00",
-   "theme": "cloud",
-   "themes": [
-    "cloud"
-   ],
-   "niveau": "info",
-   "produits": [
-    "Linux",
-    "Docker / Kubernetes"
-   ]
-  },
-  {
-   "id": "08f9cab129a6",
-   "titre": "CVE-2026-120665",
-   "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-120665",
-   "resume": "Issue summary: A TLS client using Encrypted Client Hello (ECH) can be made to accept a certificate for a domain chosen by an attacker as valid for the server name the application requested. Impact summary: An attacker who can forge DNS responses to a client…",
-   "source": "NVD / NIST",
-   "pays": "US",
-   "langue": "en",
-   "date": "2026-12-01T17:17:20.197000+00:00",
-   "theme": "vulnerabilites",
-   "themes": [
-    "vulnerabilites"
-   ],
-   "niveau": "critique",
-   "cve": "CVE-2026-120665",
-   "cvss": 9.8,
-   "gravite": "CRITICAL",
-   "kev": false,
-   "produits": []
-  },
-  {
-   "id": "574d73863e27",
-   "titre": "OpenAI and AWS expand partnership at re:Invent",
-   "lien": "https://openai.com/index/openai-aws-reinvent-2026",
-   "resume": "OpenAI and AWS are expanding their partnership to help enterprises strengthen cyber defenses and bring AI into production.",
-   "source": "OpenAI",
-   "pays": "US",
-   "langue": "en",
-   "date": "2026-12-01T16:30:00+00:00",
-   "theme": "ia",
-   "themes": [
-    "ia"
-   ],
-   "niveau": "info",
-   "produits": [
-    "OpenAI"
-   ]
-  },
-  {
-   "id": "68f5336b7404",
-   "titre": "Announcing Docker VMM GA",
-   "lien": "https://www.docker.com/blog/announcing-docker-vmm-ga/",
-   "resume": "Docker VMM is now generally available in Docker Desktop 4.101 for macOS, Windows (x86), and Linux, with faster file access and memory returned after jobs.",
-   "source": "Docker",
-   "pays": "US",
-   "langue": "en",
-   "date": "2026-12-01T14:07:23+00:00",
-   "theme": "dev",
-   "themes": [
-    "dev"
-   ],
-   "niveau": "info",
-   "produits": [
-    "Apple",
-    "Linux",
-    "Docker / Kubernetes"
-   ]
-  },
-  {
-   "id": "8c48b013557f",
-   "titre": "CVE-2026-129107",
-   "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-129107",
-   "resume": "An unauthenticated remote attacker can obtain hard-coded credentials from exported device data and leverage them to gain administrative access to the affected device.",
-   "source": "NVD / NIST",
-   "pays": "US",
-   "langue": "en",
-   "date": "2026-12-01T09:17:39.220000+00:00",
-   "theme": "vulnerabilites",
-   "themes": [
-    "vulnerabilites"
-   ],
-   "niveau": "critique",
-   "cve": "CVE-2026-129107",
-   "cvss": 9.8,
-   "gravite": "CRITICAL",
-   "kev": false,
-   "produits": []
-  },
-  {
-   "id": "7e526a24beec",
-   "titre": "CVE-2026-95792",
-   "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-95792",
-   "resume": "A potential security vulnerability identified with HPE IceWall MFA products could be exploited allow improper authentication.",
-   "source": "NVD / NIST",
-   "pays": "US",
-   "langue": "en",
-   "date": "2026-12-01T07:17:19+00:00",
-   "theme": "vulnerabilites",
-   "themes": [
-    "vulnerabilites"
-   ],
-   "niveau": "critique",
-   "cve": "CVE-2026-95792",
-   "cvss": 9.8,
-   "gravite": "CRITICAL",
-   "kev": false,
-   "produit": "hp icewall mfa",
-   "produits": []
   }
  ]
 }
