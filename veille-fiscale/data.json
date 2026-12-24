@@ -2,6 +2,38 @@
   {
     "source": "BOFiP-Impôts (DGFiP)",
     "categorie": "Fiscalité",
+    "titre": "TVA - Modalités de paiement de la TVA à l’importation d’un bien temporairement admis en franchise de taxe (carnets ATA) qui demeure définitivement sur le territoire français - Rescrit",
+    "lien": "https://bofip.impots.gouv.fr/bofip/15238-PGP.html/ACTU-2026-00179",
+    "date": "23/12/2026",
+    "resume": ""
+  },
+  {
+    "source": "BOFiP-Impôts (DGFiP)",
+    "categorie": "Fiscalité",
+    "titre": "TCA - Indexation sur l’inflation pour 2027 des tarifs de la contribution sur les boissons non alcooliques contenant des sucres ajoutés et des tarifs de la contribution sur les boissons non alcooliques contenant des édulcorants de synthèse",
+    "lien": "https://bofip.impots.gouv.fr/bofip/15236-PGP.html/ACTU-2026-00177",
+    "date": "23/12/2026",
+    "resume": ""
+  },
+  {
+    "source": "BOFiP-Impôts (DGFiP)",
+    "categorie": "Fiscalité",
+    "titre": "TCA - Conditions d’application de l’exemption de taxe sur les déchets incinérés aux combustibles solides de récupération - Rescrit",
+    "lien": "https://bofip.impots.gouv.fr/bofip/15250-PGP.html/ACTU-2026-00183",
+    "date": "23/12/2026",
+    "resume": ""
+  },
+  {
+    "source": "BOFiP-Impôts (DGFiP)",
+    "categorie": "Fiscalité",
+    "titre": "BAREME - TCA - Barème des contributions sur les boissons non alcooliques",
+    "lien": "https://bofip.impots.gouv.fr/bofip/11575-PGP.html/identifiant=BOI-BAREME-000038-20261223",
+    "date": "23/12/2026",
+    "resume": ""
+  },
+  {
+    "source": "BOFiP-Impôts (DGFiP)",
+    "categorie": "Fiscalité",
     "titre": "CF - Majorations, amendes et intérêts de retard applicables aux impositions supplémentaires résultant des déclarations rectificatives déposées auprès du guichet de mise en conformité fiscale - Rescrit - Publication urgente",
     "lien": "https://bofip.impots.gouv.fr/bofip/15263-PGP.html/ACTU-2026-00193",
     "date": "21/12/2026",
@@ -50,16 +82,16 @@
   {
     "source": "BOFiP-Impôts (DGFiP)",
     "categorie": "Fiscalité",
-    "titre": "ANNEXE - TCA - Taxe sur les transactions financières - Liste des sociétés françaises dont la capitalisation boursière dépasse un milliard d’euros",
-    "lien": "https://bofip.impots.gouv.fr/bofip/9789-PGP.html/identifiant=BOI-ANNX-000467-20261216",
+    "titre": "ANNEXE - TVA - Liste des compagnies aériennes françaises réputées remplir les conditions du 4° du II de l’article 262 du CGI et pouvoir bénéficier de la dispense d’attestation auprès de leurs fournisseurs",
+    "lien": "https://bofip.impots.gouv.fr/bofip/466-PGP.html/identifiant=BOI-ANNX-000215-20261216",
     "date": "16/12/2026",
     "resume": ""
   },
   {
     "source": "BOFiP-Impôts (DGFiP)",
     "categorie": "Fiscalité",
-    "titre": "ANNEXE - TVA - Liste des compagnies aériennes françaises réputées remplir les conditions du 4° du II de l’article 262 du CGI et pouvoir bénéficier de la dispense d’attestation auprès de leurs fournisseurs",
-    "lien": "https://bofip.impots.gouv.fr/bofip/466-PGP.html/identifiant=BOI-ANNX-000215-20261216",
+    "titre": "ANNEXE - TCA - Taxe sur les transactions financières - Liste des sociétés françaises dont la capitalisation boursière dépasse un milliard d’euros",
+    "lien": "https://bofip.impots.gouv.fr/bofip/9789-PGP.html/identifiant=BOI-ANNX-000467-20261216",
     "date": "16/12/2026",
     "resume": ""
   },
@@ -82,16 +114,16 @@
   {
     "source": "BOFiP-Impôts (DGFiP)",
     "categorie": "Fiscalité",
-    "titre": "IF - Taxe foncière sur les propriétés bâties - Champ d’application et territorialité - Propriétés imposables - Constructions proprement dites",
-    "lien": "https://bofip.impots.gouv.fr/bofip/117-PGP.html/identifiant=BOI-IF-TFB-10-10-10-20261209",
+    "titre": "IF - Taxe foncière sur les propriétés non bâties - Champ d’application et territorialité - Propriétés imposables",
+    "lien": "https://bofip.impots.gouv.fr/bofip/3891-PGP.html/identifiant=BOI-IF-TFNB-10-30-20261209",
     "date": "09/12/2026",
     "resume": ""
   },
   {
     "source": "BOFiP-Impôts (DGFiP)",
     "categorie": "Fiscalité",
-    "titre": "IF - Taxe foncière sur les propriétés non bâties - Champ d’application et territorialité - Propriétés imposables",
-    "lien": "https://bofip.impots.gouv.fr/bofip/3891-PGP.html/identifiant=BOI-IF-TFNB-10-30-20261209",
+    "titre": "IF - Taxe foncière sur les propriétés bâties - Champ d’application et territorialité - Propriétés imposables - Constructions proprement dites",
+    "lien": "https://bofip.impots.gouv.fr/bofip/117-PGP.html/identifiant=BOI-IF-TFB-10-10-10-20261209",
     "date": "09/12/2026",
     "resume": ""
   },
@@ -126,38 +158,6 @@
     "lien": "https://www.anc.gouv.fr/reglement-anc-ndeg-2026-05-du-19-novembre-2026",
     "date": "26/11/2026",
     "resume": "Le Collège de l’ANC a adopté le 19 novembre 2026 le règlement ANC N° 2026-05 modifiant le règlement ANC n° 2015-11 relatif aux comptes annuels des entreprises d’assurance modifié afin de préciser le traitement comptable des contributions dues en vertu de la…"
-  },
-  {
-    "source": "BOFiP-Impôts (DGFiP)",
-    "categorie": "Fiscalité",
-    "titre": "BIC - Actualisation du taux maximum des intérêts admis en déduction d’un point de vue fiscal",
-    "lien": "https://bofip.impots.gouv.fr/bofip/15229-PGP.html/ACTU-2026-00171",
-    "date": "25/11/2026",
-    "resume": ""
-  },
-  {
-    "source": "BOFiP-Impôts (DGFiP)",
-    "categorie": "Fiscalité",
-    "titre": "BIC - Mise en place d’un dispositif de collecte des salaires versés par des employeurs établis en France à des salariés frontaliers domiciliés fiscalement en Suisse (décret n° 2025-1370 du 26 décembre 2025 complétant le contenu de la déclaration prévue à l’article 87 du code général des impôts)",
-    "lien": "https://bofip.impots.gouv.fr/bofip/15187-PGP.html/ACTU-2026-00151",
-    "date": "25/11/2026",
-    "resume": ""
-  },
-  {
-    "source": "BOFiP-Impôts (DGFiP)",
-    "categorie": "Fiscalité",
-    "titre": "TVA - Règles de TVA applicables à l’activité d’enseignement en activité physique adaptée - Rescrit",
-    "lien": "https://bofip.impots.gouv.fr/bofip/14934-PGP.html/ACTU-2026-00010",
-    "date": "25/11/2026",
-    "resume": ""
-  },
-  {
-    "source": "BOFiP-Impôts (DGFiP)",
-    "categorie": "Fiscalité",
-    "titre": "BIC - Régimes d’imposition et obligations déclaratives - Obligations déclaratives spécifiques ou communes - Déclaration annuelle des traitements et salaires - Contenu de la déclaration",
-    "lien": "https://bofip.impots.gouv.fr/bofip/15208-PGP.html/identifiant=BOI-BIC-DECLA-30-70-10-20-20261125",
-    "date": "25/11/2026",
-    "resume": ""
   },
   {
     "source": "Haute autorité de l'audit (H2A)",
