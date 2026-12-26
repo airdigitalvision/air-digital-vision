@@ -1,5 +1,5 @@
 {
- "genere_le": "2026-12-25T05:23:57.446239+00:00",
+ "genere_le": "2026-12-26T05:11:14.197610+00:00",
  "periode_jours": 21,
  "themes": [
   {
@@ -107,7 +107,7 @@
    "url": "https://cyber.gouv.fr/actualites/rss/",
    "theme": "securite",
    "ok": true,
-   "nombre": 9
+   "nombre": 8
   },
   {
    "nom": "ANSSI (EN)",
@@ -128,7 +128,7 @@
    "url": "https://www.cybermalveillance.gouv.fr/feed/atom-flux-bonnes-pratiques",
    "theme": "securite",
    "ok": true,
-   "nombre": 2
+   "nombre": 1
   },
   {
    "nom": "ENISA",
@@ -163,7 +163,7 @@
    "url": "https://digital-strategy.ec.europa.eu/en/rss.xml",
    "theme": "lois",
    "ok": true,
-   "nombre": 4
+   "nombre": 3
   },
   {
    "nom": "Vie publique — Lois",
@@ -184,7 +184,7 @@
    "url": "https://openai.com/news/rss.xml",
    "theme": "ia",
    "ok": true,
-   "nombre": 47
+   "nombre": 46
   },
   {
    "nom": "Google AI",
@@ -240,7 +240,7 @@
    "url": "https://www.docker.com/feed/",
    "theme": "dev",
    "ok": true,
-   "nombre": 10
+   "nombre": 9
   },
   {
    "nom": "DMC Technologies",
@@ -265,6 +265,86 @@
   }
  ],
  "elements": [
+  {
+   "id": "543608dbfb51",
+   "titre": "CVE-2026-146900",
+   "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-146900",
+   "resume": "In Solace Event Broker before 10.26.11.15216, an integer overflow and resultant heap-based buffer overflow in the web transport (HTTP/WebSocket) message reassembly in the message engine allows remote unauthenticated attackers to cause a denial of service…",
+   "source": "NVD / NIST",
+   "pays": "US",
+   "langue": "en",
+   "date": "2026-12-26T03:18:00.767000+00:00",
+   "theme": "vulnerabilites",
+   "themes": [
+    "vulnerabilites"
+   ],
+   "niveau": "critique",
+   "cve": "CVE-2026-146900",
+   "cvss": 9.9,
+   "gravite": "CRITICAL",
+   "kev": false,
+   "produits": []
+  },
+  {
+   "id": "af8ea3942562",
+   "titre": "CVE-2026-103052",
+   "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-103052",
+   "resume": "In RSA Authentication Manager before 8.9 P4, there is an unauthenticated remote code execution chain in the CT-KIP web service, a related issue to CVE-2026-90436. (CT-KIP is RSA's protocol for provisioning SecurID token material to end-user clients, and thus…",
+   "source": "NVD / NIST",
+   "pays": "US",
+   "langue": "en",
+   "date": "2026-12-26T01:18:00.263000+00:00",
+   "theme": "vulnerabilites",
+   "themes": [
+    "vulnerabilites"
+   ],
+   "niveau": "critique",
+   "cve": "CVE-2026-103052",
+   "cvss": 9.8,
+   "gravite": "CRITICAL",
+   "kev": false,
+   "produits": []
+  },
+  {
+   "id": "6e98002acb8d",
+   "titre": "CVE-2026-150062",
+   "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-150062",
+   "resume": "Aviwest (Haivision) Streamhub before 4.0.0 allows authentication bypass . A hardcoded value can be used to forge a JWT, allowing for administrative access to Websocket resources on the Streamhub, exposing configuration data and the ability to affect the…",
+   "source": "NVD / NIST",
+   "pays": "US",
+   "langue": "en",
+   "date": "2026-12-26T00:18:27.600000+00:00",
+   "theme": "vulnerabilites",
+   "themes": [
+    "vulnerabilites"
+   ],
+   "niveau": "critique",
+   "cve": "CVE-2026-150062",
+   "cvss": 9.8,
+   "gravite": "CRITICAL",
+   "kev": false,
+   "produits": []
+  },
+  {
+   "id": "e226ac3330b0",
+   "titre": "CVE-2026-108172",
+   "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-108172",
+   "resume": "Docusnap Server 15 before 15.0.528.26302 used an insecure JSON deserialization setting for processing snapshots supplied by discovery clients, and derives the passwords of the discovery clients using a static salt. Consequently, unauthenticated attackers with…",
+   "source": "NVD / NIST",
+   "pays": "US",
+   "langue": "en",
+   "date": "2026-12-25T23:18:12.170000+00:00",
+   "theme": "vulnerabilites",
+   "themes": [
+    "vulnerabilites"
+   ],
+   "niveau": "critique",
+   "cve": "CVE-2026-108172",
+   "cvss": 9.6,
+   "gravite": "CRITICAL",
+   "kev": false,
+   "produits": []
+  },
   {
    "id": "66cf45b1ce0d",
    "titre": "CVE-2026-159443",
@@ -5526,6 +5606,75 @@
    "cvss": 9.6,
    "gravite": "CRITICAL",
    "kev": false,
+   "produits": [
+    "Google / Android"
+   ]
+  },
+  {
+   "id": "9b246bf2f3d9",
+   "titre": "CVE-2026-153299",
+   "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-153299",
+   "resume": "Use after free in Tint in Google Chrome on on Android prior to 159.0.8154.107 allowed a remote attacker to execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: Critical)",
+   "source": "NVD / NIST",
+   "pays": "US",
+   "langue": "en",
+   "date": "2026-12-16T00:23:57.153000+00:00",
+   "theme": "vulnerabilites",
+   "themes": [
+    "vulnerabilites"
+   ],
+   "niveau": "critique",
+   "cve": "CVE-2026-153299",
+   "cvss": 9.6,
+   "gravite": "CRITICAL",
+   "kev": false,
+   "produit": "google chrome",
+   "produits": [
+    "Google / Android"
+   ]
+  },
+  {
+   "id": "2cd059c67059",
+   "titre": "CVE-2026-153297",
+   "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-153297",
+   "resume": "Buffer overflow in Tint in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to potentially execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+   "source": "NVD / NIST",
+   "pays": "US",
+   "langue": "en",
+   "date": "2026-12-16T00:23:56.887000+00:00",
+   "theme": "vulnerabilites",
+   "themes": [
+    "vulnerabilites"
+   ],
+   "niveau": "critique",
+   "cve": "CVE-2026-153297",
+   "cvss": 9.6,
+   "gravite": "CRITICAL",
+   "kev": false,
+   "produit": "google chrome",
+   "produits": [
+    "Google / Android"
+   ]
+  },
+  {
+   "id": "c144a557d8e6",
+   "titre": "CVE-2026-153291",
+   "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-153291",
+   "resume": "Use after free in PictureInPicture in Google Chrome prior to 159.0.8154.107 allowed a remote attacker leveraging social engineering to execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+   "source": "NVD / NIST",
+   "pays": "US",
+   "langue": "en",
+   "date": "2026-12-16T00:23:56.150000+00:00",
+   "theme": "vulnerabilites",
+   "themes": [
+    "vulnerabilites"
+   ],
+   "niveau": "critique",
+   "cve": "CVE-2026-153291",
+   "cvss": 9.6,
+   "gravite": "CRITICAL",
+   "kev": false,
+   "produit": "google chrome",
    "produits": [
     "Google / Android"
    ]
@@ -12933,26 +13082,6 @@
    ]
   },
   {
-   "id": "a2255718bb17",
-   "titre": "CVE-2026-145737",
-   "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-145737",
-   "resume": "In Solace Event Brokers before 10.26.11.15216, a stack-based buffer overflow in the SMF XA transaction control request parser in the message engine allows remote attackers to execute arbitrary code within the message engine or cause a denial of service…",
-   "source": "NVD / NIST",
-   "pays": "US",
-   "langue": "en",
-   "date": "2026-12-08T04:17:44.727000+00:00",
-   "theme": "vulnerabilites",
-   "themes": [
-    "vulnerabilites"
-   ],
-   "niveau": "critique",
-   "cve": "CVE-2026-145737",
-   "cvss": 9.9,
-   "gravite": "CRITICAL",
-   "kev": false,
-   "produits": []
-  },
-  {
    "id": "e08eb8f95127",
    "titre": "CVE-2026-120171",
    "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-120171",
@@ -13724,213 +13853,6 @@
    "produits": [
     "OpenAI"
    ]
-  },
-  {
-   "id": "d9a251d8b0db",
-   "titre": "CVE-2026-139939",
-   "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-139939",
-   "resume": "In HHVM prior to 1735d29efa5896352c357bdbf3ba54f471d5a0ef, the unserializer can retain references to values owned by temporary native data after that data has been freed. That can lead to a heap use-after-free vulnerability when calling the unserialize method…",
-   "source": "NVD / NIST",
-   "pays": "US",
-   "langue": "en",
-   "date": "2026-12-05T03:19:46.380000+00:00",
-   "theme": "vulnerabilites",
-   "themes": [
-    "vulnerabilites"
-   ],
-   "niveau": "critique",
-   "cve": "CVE-2026-139939",
-   "cvss": 9.8,
-   "gravite": "CRITICAL",
-   "kev": false,
-   "produits": []
-  },
-  {
-   "id": "a4d761dd936d",
-   "titre": "CVE-2026-77526",
-   "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-77526",
-   "resume": "FacturaScripts is an open source accounting and invoicing software. From version 2025 to before version 2026.3, FacturaScripts\\Core\\UploadedFile::move($destiny, $destinyName) concatenates $destiny and $destinyName without normalizing the resulting path. Every…",
-   "source": "NVD / NIST",
-   "pays": "US",
-   "langue": "en",
-   "date": "2026-12-04T18:17:39.027000+00:00",
-   "theme": "vulnerabilites",
-   "themes": [
-    "vulnerabilites"
-   ],
-   "niveau": "critique",
-   "cve": "CVE-2026-77526",
-   "cvss": 9.9,
-   "gravite": "CRITICAL",
-   "kev": false,
-   "produits": []
-  },
-  {
-   "id": "82ef4f3cd095",
-   "titre": "Docker and the move to post-quantum cryptography",
-   "lien": "https://www.docker.com/blog/docker-and-the-move-to-post-quantum-cryptography/",
-   "resume": "On December 2, the NSA advised organizations to speed up their move to post-quantum cryptography. A joint statement from ONCD, NSA and CISA said recent advances do not present an immediate and widespread threat. We agree with the direction, and we are speeding up our own work.",
-   "source": "Docker",
-   "pays": "US",
-   "langue": "en",
-   "date": "2026-12-04T18:07:50+00:00",
-   "theme": "dev",
-   "themes": [
-    "dev"
-   ],
-   "niveau": "info",
-   "produits": [
-    "Docker / Kubernetes"
-   ]
-  },
-  {
-   "id": "3525e7af4cce",
-   "titre": "CVE-2026-45262",
-   "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-45262",
-   "resume": "FacturaScripts is an open source accounting and invoicing software. Prior to version 2026.2, Core/Where.php::sqlColumn() exempts any field name that contains both ( and ) from identifier escaping. The two API filter builders (APIModel::getWhereValues and…",
-   "source": "NVD / NIST",
-   "pays": "US",
-   "langue": "en",
-   "date": "2026-12-04T17:19:57.307000+00:00",
-   "theme": "vulnerabilites",
-   "themes": [
-    "vulnerabilites"
-   ],
-   "niveau": "critique",
-   "cve": "CVE-2026-45262",
-   "cvss": 9.9,
-   "gravite": "CRITICAL",
-   "kev": false,
-   "produits": []
-  },
-  {
-   "id": "e6eabe6c6602",
-   "titre": "La sécurité des objets connectés (IoT)",
-   "lien": "https://www.cybermalveillance.gouv.fr/tous-nos-contenus/bonnes-pratiques/securite-objets-connectes-iot",
-   "resume": "Un objet connecté (Internet of Things ou IoT en anglais) peut, comme tout équipement informatique communicant, présenter des vulnérabilités qui peuvent entraîner certains risques comme le piratage ou le vol des informations personnelles qu’ils contiennent. Voici 10 bonnes pratiques à…",
-   "source": "Cybermalveillance.gouv.fr — Bonnes pratiques",
-   "pays": "FR",
-   "langue": "fr",
-   "date": "2026-12-04T16:56:23+00:00",
-   "theme": "securite",
-   "themes": [
-    "securite",
-    "vulnerabilites"
-   ],
-   "niveau": "info",
-   "produits": []
-  },
-  {
-   "id": "9d2088865661",
-   "titre": "Expanding AI access for California’s public servants",
-   "lien": "https://openai.com/index/expanding-ai-access-california-government",
-   "resume": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote.",
-   "source": "OpenAI",
-   "pays": "US",
-   "langue": "en",
-   "date": "2026-12-04T16:00:00+00:00",
-   "theme": "ia",
-   "themes": [
-    "ia"
-   ],
-   "niveau": "info",
-   "produits": [
-    "OpenAI"
-   ]
-  },
-  {
-   "id": "016485b52e4e",
-   "titre": "CVE-2026-144737",
-   "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-144737",
-   "resume": "Multiple malformed-packet handling and input validation vulnerabilities exist in a number of Nokia Linux control-plane protocols and functions (BGP, DHCP Relay, FTP, GTPv2, LSP Ping/Trace, TWAMP, STAMP, PCEP, PFCP, PIM, PTP, TFTP, Ethernet CFM, ZTP, CLI…",
-   "source": "NVD / NIST",
-   "pays": "US",
-   "langue": "en",
-   "date": "2026-12-04T12:18:35.453000+00:00",
-   "theme": "vulnerabilites",
-   "themes": [
-    "vulnerabilites"
-   ],
-   "niveau": "critique",
-   "cve": "CVE-2026-144737",
-   "cvss": 9.8,
-   "gravite": "CRITICAL",
-   "kev": false,
-   "produits": [
-    "Linux"
-   ]
-  },
-  {
-   "id": "9f5e111e892c",
-   "titre": "CVE-2026-130609",
-   "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-130609",
-   "resume": "Deserialization of untrusted data vulnerability in DİA Yazılım Sanayi ve Ticaret A.Ş. DİA ERP allows Object Injection. This issue affects DİA ERP: before e300928f495bdcd09298d641f008d713584a024a.",
-   "source": "NVD / NIST",
-   "pays": "US",
-   "langue": "en",
-   "date": "2026-12-04T12:18:32.770000+00:00",
-   "theme": "vulnerabilites",
-   "themes": [
-    "vulnerabilites"
-   ],
-   "niveau": "critique",
-   "cve": "CVE-2026-130609",
-   "cvss": 10.0,
-   "gravite": "CRITICAL",
-   "kev": false,
-   "produits": []
-  },
-  {
-   "id": "681f694a82d5",
-   "titre": "CVE-2026-121827",
-   "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-121827",
-   "resume": "ZohoCorp ManageEngine Applications Manager versions 182800 and below were affected by an remote command execution vulnerability in the management socket.",
-   "source": "NVD / NIST",
-   "pays": "US",
-   "langue": "en",
-   "date": "2026-12-04T12:18:32.290000+00:00",
-   "theme": "vulnerabilites",
-   "themes": [
-    "vulnerabilites"
-   ],
-   "niveau": "critique",
-   "cve": "CVE-2026-121827",
-   "cvss": 9.8,
-   "gravite": "CRITICAL",
-   "kev": false,
-   "produits": []
-  },
-  {
-   "id": "dd28bd952fdc",
-   "titre": "Avis de l’ANSSI sur les publications récentes concernant les avancées permises par l’IA et leur impact sur la cryptographie",
-   "lien": "https://cyber.gouv.fr/actualites/avis-de-lanssi-sur-avancees-permises-par-lia-et-leur-impact-sur-la-cryptographie/",
-   "resume": "Ces derniers jours, plusieurs publications ([5, 9, 10]) font état d’avancées sur la résolution de problèmes mathématiques qui [...]",
-   "source": "ANSSI",
-   "pays": "FR",
-   "langue": "fr",
-   "date": "2026-12-04T10:01:00+00:00",
-   "theme": "securite",
-   "themes": [
-    "securite"
-   ],
-   "niveau": "info",
-   "produits": []
-  },
-  {
-   "id": "a49156969e62",
-   "titre": "Call for evidence on the Digital Services Act evaluation",
-   "lien": "https://digital-strategy.ec.europa.eu/en/consultations/call-evidence-digital-services-act-evaluation",
-   "resume": "Call for evidence on the Digital Services Act evaluation Anonymous (not verified) Fri, 12/04/2026 - 09:13 Opening: 04 December 2026 Closing: 22 January 2027 The Commission is seeking input for the evaluation of the Digital Services Act (DSA). This will help assess the extent to which the DSA has met its objectives and…",
-   "source": "Commission européenne — Stratégie numérique",
-   "pays": "UE",
-   "langue": "en",
-   "date": "2026-12-04T08:13:00+00:00",
-   "theme": "lois",
-   "themes": [
-    "lois"
-   ],
-   "niveau": "info",
-   "produits": []
   }
  ]
 }
