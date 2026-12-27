@@ -1,5 +1,5 @@
 {
- "genere_le": "2026-12-26T05:11:14.197610+00:00",
+ "genere_le": "2026-12-27T05:15:17.468842+00:00",
  "periode_jours": 21,
  "themes": [
   {
@@ -184,7 +184,7 @@
    "url": "https://openai.com/news/rss.xml",
    "theme": "ia",
    "ok": true,
-   "nombre": 46
+   "nombre": 45
   },
   {
    "nom": "Google AI",
@@ -265,6 +265,26 @@
   }
  ],
  "elements": [
+  {
+   "id": "7247b90fe972",
+   "titre": "CVE-2026-160191",
+   "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-160191",
+   "resume": "Use of hard-coded cryptographic key vulnerability in PruvaSoft Apinizer API GW allows Authentication Bypass. This issue affects Apinizer API GW: before 2027.01.02.",
+   "source": "NVD / NIST",
+   "pays": "US",
+   "langue": "en",
+   "date": "2026-12-26T12:18:31.300000+00:00",
+   "theme": "vulnerabilites",
+   "themes": [
+    "vulnerabilites"
+   ],
+   "niveau": "critique",
+   "cve": "CVE-2026-160191",
+   "cvss": 9.8,
+   "gravite": "CRITICAL",
+   "kev": false,
+   "produits": []
+  },
   {
    "id": "543608dbfb51",
    "titre": "CVE-2026-146900",
@@ -5671,6 +5691,213 @@
    ],
    "niveau": "critique",
    "cve": "CVE-2026-153291",
+   "cvss": 9.6,
+   "gravite": "CRITICAL",
+   "kev": false,
+   "produit": "google chrome",
+   "produits": [
+    "Google / Android"
+   ]
+  },
+  {
+   "id": "1916934842e7",
+   "titre": "CVE-2026-153287",
+   "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-153287",
+   "resume": "Use after free in ServiceWorker in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+   "source": "NVD / NIST",
+   "pays": "US",
+   "langue": "en",
+   "date": "2026-12-16T00:23:55.663000+00:00",
+   "theme": "vulnerabilites",
+   "themes": [
+    "vulnerabilites"
+   ],
+   "niveau": "critique",
+   "cve": "CVE-2026-153287",
+   "cvss": 9.6,
+   "gravite": "CRITICAL",
+   "kev": false,
+   "produit": "google chrome",
+   "produits": [
+    "Google / Android"
+   ]
+  },
+  {
+   "id": "dd7099a8b019",
+   "titre": "CVE-2026-153285",
+   "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-153285",
+   "resume": "Use after free in Navigation in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: Critical)",
+   "source": "NVD / NIST",
+   "pays": "US",
+   "langue": "en",
+   "date": "2026-12-16T00:23:55.403000+00:00",
+   "theme": "vulnerabilites",
+   "themes": [
+    "vulnerabilites"
+   ],
+   "niveau": "critique",
+   "cve": "CVE-2026-153285",
+   "cvss": 9.6,
+   "gravite": "CRITICAL",
+   "kev": false,
+   "produit": "google chrome",
+   "produits": [
+    "Google / Android"
+   ]
+  },
+  {
+   "id": "f962fb2daa90",
+   "titre": "CVE-2026-153284",
+   "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-153284",
+   "resume": "Use after free in SiteIsolation in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: Critical)",
+   "source": "NVD / NIST",
+   "pays": "US",
+   "langue": "en",
+   "date": "2026-12-16T00:23:55.263000+00:00",
+   "theme": "vulnerabilites",
+   "themes": [
+    "vulnerabilites"
+   ],
+   "niveau": "critique",
+   "cve": "CVE-2026-153284",
+   "cvss": 9.6,
+   "gravite": "CRITICAL",
+   "kev": false,
+   "produit": "google chrome",
+   "produits": [
+    "Google / Android"
+   ]
+  },
+  {
+   "id": "46619f2a6116",
+   "titre": "CVE-2026-153283",
+   "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-153283",
+   "resume": "Use after free in Autofill in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+   "source": "NVD / NIST",
+   "pays": "US",
+   "langue": "en",
+   "date": "2026-12-16T00:23:55.123000+00:00",
+   "theme": "vulnerabilites",
+   "themes": [
+    "vulnerabilites"
+   ],
+   "niveau": "critique",
+   "cve": "CVE-2026-153283",
+   "cvss": 9.6,
+   "gravite": "CRITICAL",
+   "kev": false,
+   "produit": "google chrome",
+   "produits": [
+    "Google / Android"
+   ]
+  },
+  {
+   "id": "5b8499f38dcf",
+   "titre": "CVE-2026-153281",
+   "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-153281",
+   "resume": "Use after free in Navigation in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: Critical)",
+   "source": "NVD / NIST",
+   "pays": "US",
+   "langue": "en",
+   "date": "2026-12-16T00:23:54.860000+00:00",
+   "theme": "vulnerabilites",
+   "themes": [
+    "vulnerabilites"
+   ],
+   "niveau": "critique",
+   "cve": "CVE-2026-153281",
+   "cvss": 9.6,
+   "gravite": "CRITICAL",
+   "kev": false,
+   "produit": "google chrome",
+   "produits": [
+    "Google / Android"
+   ]
+  },
+  {
+   "id": "61fa1571e959",
+   "titre": "CVE-2026-153280",
+   "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-153280",
+   "resume": "Use after free in BFCache in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: Critical)",
+   "source": "NVD / NIST",
+   "pays": "US",
+   "langue": "en",
+   "date": "2026-12-16T00:23:54.750000+00:00",
+   "theme": "vulnerabilites",
+   "themes": [
+    "vulnerabilites"
+   ],
+   "niveau": "critique",
+   "cve": "CVE-2026-153280",
+   "cvss": 9.6,
+   "gravite": "CRITICAL",
+   "kev": false,
+   "produit": "google chrome",
+   "produits": [
+    "Google / Android"
+   ]
+  },
+  {
+   "id": "28e80fb93173",
+   "titre": "CVE-2026-153279",
+   "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-153279",
+   "resume": "Use after free in Input in Google Chrome prior to 159.0.8154.107 allowed a remote attacker leveraging social engineering to execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+   "source": "NVD / NIST",
+   "pays": "US",
+   "langue": "en",
+   "date": "2026-12-16T00:23:54.630000+00:00",
+   "theme": "vulnerabilites",
+   "themes": [
+    "vulnerabilites"
+   ],
+   "niveau": "critique",
+   "cve": "CVE-2026-153279",
+   "cvss": 9.6,
+   "gravite": "CRITICAL",
+   "kev": false,
+   "produit": "google chrome",
+   "produits": [
+    "Google / Android"
+   ]
+  },
+  {
+   "id": "76a21cd08ebd",
+   "titre": "CVE-2026-153274",
+   "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-153274",
+   "resume": "Use after free in Input in Google Chrome prior to 159.0.8154.107 allowed a remote attacker leveraging social engineering to execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+   "source": "NVD / NIST",
+   "pays": "US",
+   "langue": "en",
+   "date": "2026-12-16T00:23:54.027000+00:00",
+   "theme": "vulnerabilites",
+   "themes": [
+    "vulnerabilites"
+   ],
+   "niveau": "critique",
+   "cve": "CVE-2026-153274",
+   "cvss": 9.6,
+   "gravite": "CRITICAL",
+   "kev": false,
+   "produit": "google chrome",
+   "produits": [
+    "Google / Android"
+   ]
+  },
+  {
+   "id": "0c03bd612ec3",
+   "titre": "CVE-2026-153271",
+   "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-153271",
+   "resume": "Use after free in Sessions in Google Chrome prior to 159.0.8154.107 allowed a remote attacker leveraging social engineering to execute arbitrary code outside the sandbox via a crafted Chrome extension. (Chromium security severity: Medium)",
+   "source": "NVD / NIST",
+   "pays": "US",
+   "langue": "en",
+   "date": "2026-12-16T00:23:53.667000+00:00",
+   "theme": "vulnerabilites",
+   "themes": [
+    "vulnerabilites"
+   ],
+   "niveau": "critique",
+   "cve": "CVE-2026-153271",
    "cvss": 9.6,
    "gravite": "CRITICAL",
    "kev": false,
@@ -11449,6 +11676,29 @@
    ]
   },
   {
+   "id": "002649db1e84",
+   "titre": "CVE-2026-142658",
+   "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-142658",
+   "resume": "Improper input validation in Microsoft PowerShell allows an unauthorized attacker to execute code over a network.",
+   "source": "NVD / NIST",
+   "pays": "US",
+   "langue": "en",
+   "date": "2026-12-08T18:23:19.520000+00:00",
+   "theme": "vulnerabilites",
+   "themes": [
+    "vulnerabilites"
+   ],
+   "niveau": "critique",
+   "cve": "CVE-2026-142658",
+   "cvss": 9.8,
+   "gravite": "CRITICAL",
+   "kev": false,
+   "produit": "microsoft powershell",
+   "produits": [
+    "Microsoft"
+   ]
+  },
+  {
    "id": "7cd9f10fe9bd",
    "titre": "CVE-2026-141666",
    "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-141666",
@@ -13610,248 +13860,6 @@
    "rancongiciel": false,
    "produits": [
     "Microsoft"
-   ]
-  },
-  {
-   "id": "39f81acfeb24",
-   "titre": "CVE-2026-145672",
-   "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-145672",
-   "resume": "BerriAI LiteLLM before 1.103.10, 1.104.x before 1.104.8, 1.105.x before 1.105.6, and 1.106.x before 1.106.5 contains an unauthenticated file read vulnerability on Enterprise-licensed proxies, where callback parameters such as gcs_path_service_account in…",
-   "source": "NVD / NIST",
-   "pays": "US",
-   "langue": "en",
-   "date": "2026-12-06T01:18:30.943000+00:00",
-   "theme": "vulnerabilites",
-   "themes": [
-    "vulnerabilites"
-   ],
-   "niveau": "critique",
-   "cve": "CVE-2026-145672",
-   "cvss": 10.0,
-   "gravite": "CRITICAL",
-   "kev": false,
-   "produits": []
-  },
-  {
-   "id": "50e76770f758",
-   "titre": "CVE-2026-145650",
-   "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-145650",
-   "resume": "pnpm from 12.0.0 before 12.10.0 contains a path traversal vulnerability that allows malicious dependencies to write files outside the store via a crafted manifest version string. When enable-global-virtual-store is enabled, fresh or resolving installs build…",
-   "source": "NVD / NIST",
-   "pays": "US",
-   "langue": "en",
-   "date": "2026-12-06T01:18:27.100000+00:00",
-   "theme": "vulnerabilites",
-   "themes": [
-    "vulnerabilites"
-   ],
-   "niveau": "critique",
-   "cve": "CVE-2026-145650",
-   "cvss": 10.0,
-   "gravite": "CRITICAL",
-   "kev": false,
-   "produits": []
-  },
-  {
-   "id": "fdc005e8eea5",
-   "titre": "CVE-2026-141056",
-   "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-141056",
-   "resume": "Deserialization of Untrusted Data vulnerability in ExpressTech Quiz And Survey Master quiz-master-next allows Object Injection.This issue affects Quiz And Survey Master: from n/a before 11.3.3.",
-   "source": "NVD / NIST",
-   "pays": "US",
-   "langue": "en",
-   "date": "2026-12-05T16:18:24.240000+00:00",
-   "theme": "vulnerabilites",
-   "themes": [
-    "vulnerabilites"
-   ],
-   "niveau": "critique",
-   "cve": "CVE-2026-141056",
-   "cvss": 9.8,
-   "gravite": "CRITICAL",
-   "kev": false,
-   "produits": []
-  },
-  {
-   "id": "7fe25898f7a5",
-   "titre": "CVE-2026-136071",
-   "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-136071",
-   "resume": "Incorrect Privilege Assignment vulnerability in Tim's Solutions Tim’s Nextcloud SSO OAuth2 tims-nextcloud-sso-oauth2 allows Privilege Escalation.This issue affects Tim’s Nextcloud SSO OAuth2: from n/a before 2.1.0.",
-   "source": "NVD / NIST",
-   "pays": "US",
-   "langue": "en",
-   "date": "2026-12-05T14:17:13.117000+00:00",
-   "theme": "vulnerabilites",
-   "themes": [
-    "vulnerabilites"
-   ],
-   "niveau": "critique",
-   "cve": "CVE-2026-136071",
-   "cvss": 9.8,
-   "gravite": "CRITICAL",
-   "kev": false,
-   "produits": []
-  },
-  {
-   "id": "1be9f33035f8",
-   "titre": "CVE-2026-141050",
-   "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-141050",
-   "resume": "Improper Control of Filename for Include/Require Statement in PHP Program ('PHP Remote File Inclusion') vulnerability in Tangible Inc. Loops & Logic tangible-loops-and-logic allows PHP Local File Inclusion.This issue affects Loops & Logic: from n/a before…",
-   "source": "NVD / NIST",
-   "pays": "US",
-   "langue": "en",
-   "date": "2026-12-05T13:18:20.490000+00:00",
-   "theme": "vulnerabilites",
-   "themes": [
-    "vulnerabilites"
-   ],
-   "niveau": "critique",
-   "cve": "CVE-2026-141050",
-   "cvss": 9.8,
-   "gravite": "CRITICAL",
-   "kev": false,
-   "produits": []
-  },
-  {
-   "id": "f57d35ed2252",
-   "titre": "CVE-2026-141047",
-   "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-141047",
-   "resume": "Deserialization of Untrusted Data vulnerability in Tribulant Software Newsletters newsletters-lite allows Object Injection.This issue affects Newsletters: from n/a before 4.18.3.",
-   "source": "NVD / NIST",
-   "pays": "US",
-   "langue": "en",
-   "date": "2026-12-05T13:18:20.303000+00:00",
-   "theme": "vulnerabilites",
-   "themes": [
-    "vulnerabilites"
-   ],
-   "niveau": "critique",
-   "cve": "CVE-2026-141047",
-   "cvss": 9.8,
-   "gravite": "CRITICAL",
-   "kev": false,
-   "produits": []
-  },
-  {
-   "id": "06b24dba36c9",
-   "titre": "CVE-2026-140992",
-   "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-140992",
-   "resume": "Deserialization of Untrusted Data vulnerability in ThemeREX Flexify flexify allows Object Injection.This issue affects Flexify: from n/a before 1.0.8.",
-   "source": "NVD / NIST",
-   "pays": "US",
-   "langue": "en",
-   "date": "2026-12-05T13:18:17.807000+00:00",
-   "theme": "vulnerabilites",
-   "themes": [
-    "vulnerabilites"
-   ],
-   "niveau": "critique",
-   "cve": "CVE-2026-140992",
-   "cvss": 9.8,
-   "gravite": "CRITICAL",
-   "kev": false,
-   "produits": []
-  },
-  {
-   "id": "cb9c0bcb3f95",
-   "titre": "CVE-2026-138540",
-   "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-138540",
-   "resume": "Deserialization of Untrusted Data vulnerability in Gravity Wiz GP Populate Anything gp-populate-anything allows Object Injection.This issue affects GP Populate Anything: from 2.1.40 through 2.1.83.",
-   "source": "NVD / NIST",
-   "pays": "US",
-   "langue": "en",
-   "date": "2026-12-05T13:18:16.767000+00:00",
-   "theme": "vulnerabilites",
-   "themes": [
-    "vulnerabilites"
-   ],
-   "niveau": "critique",
-   "cve": "CVE-2026-138540",
-   "cvss": 9.8,
-   "gravite": "CRITICAL",
-   "kev": false,
-   "produits": []
-  },
-  {
-   "id": "2b8ca3f72f51",
-   "titre": "CVE-2026-138520",
-   "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-138520",
-   "resume": "Improper Control of Filename for Include/Require Statement in PHP Program ('PHP Remote File Inclusion') vulnerability in e4jvikwp VikBooking Hotel Booking Engine & PMS vikbooking allows PHP Local File Inclusion.This issue affects VikBooking Hotel Booking…",
-   "source": "NVD / NIST",
-   "pays": "US",
-   "langue": "en",
-   "date": "2026-12-05T13:18:16.047000+00:00",
-   "theme": "vulnerabilites",
-   "themes": [
-    "vulnerabilites"
-   ],
-   "niveau": "critique",
-   "cve": "CVE-2026-138520",
-   "cvss": 9.8,
-   "gravite": "CRITICAL",
-   "kev": false,
-   "produits": []
-  },
-  {
-   "id": "8cddd8461c1f",
-   "titre": "CVE-2026-142685",
-   "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-142685",
-   "resume": "The Essential Widgets plugin for WordPress is vulnerable to Privilege Escalation via Administrator Account Takeover in all versions up to, and including, 3.2.1 This is due to the `ew_tags_render_shortcode()` function in…",
-   "source": "NVD / NIST",
-   "pays": "US",
-   "langue": "en",
-   "date": "2026-12-05T10:17:34.993000+00:00",
-   "theme": "vulnerabilites",
-   "themes": [
-    "vulnerabilites"
-   ],
-   "niveau": "critique",
-   "cve": "CVE-2026-142685",
-   "cvss": 9.8,
-   "gravite": "CRITICAL",
-   "kev": false,
-   "produits": [
-    "WordPress"
-   ]
-  },
-  {
-   "id": "160c1bf16398",
-   "titre": "CVE-2026-142640",
-   "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-142640",
-   "resume": "The FireBox – WooCommerce Popup Builder, Exit Intent Popup, Email Optin & Cart Abandonment plugin for WordPress is vulnerable to Privilege Escalation via Administrator Account Takeover in all versions up to, and including, 3.1.17 This is due to the…",
-   "source": "NVD / NIST",
-   "pays": "US",
-   "langue": "en",
-   "date": "2026-12-05T10:17:34.797000+00:00",
-   "theme": "vulnerabilites",
-   "themes": [
-    "vulnerabilites"
-   ],
-   "niveau": "critique",
-   "cve": "CVE-2026-142640",
-   "cvss": 9.8,
-   "gravite": "CRITICAL",
-   "kev": false,
-   "produits": [
-    "WordPress"
-   ]
-  },
-  {
-   "id": "819f28e69b8a",
-   "titre": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
-   "lien": "https://openai.com/index/joint-statement-recent-advances-cryptography",
-   "resume": "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected.",
-   "source": "OpenAI",
-   "pays": "US",
-   "langue": "en",
-   "date": "2026-12-05T09:00:00+00:00",
-   "theme": "ia",
-   "themes": [
-    "ia"
-   ],
-   "niveau": "info",
-   "produits": [
-    "OpenAI"
    ]
   }
  ]
