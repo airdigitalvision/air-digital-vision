@@ -1,5 +1,5 @@
 {
- "genere_le": "2026-12-27T05:15:17.468842+00:00",
+ "genere_le": "2026-12-28T13:34:27.135395+00:00",
  "periode_jours": 21,
  "themes": [
   {
@@ -79,7 +79,7 @@
    "url": "https://www.cert.ssi.gouv.fr/alerte/feed/",
    "theme": "securite",
    "ok": true,
-   "nombre": 7
+   "nombre": 6
   },
   {
    "nom": "CERT-FR — Avis de sécurité",
@@ -93,7 +93,7 @@
    "url": "https://www.cert.ssi.gouv.fr/actualite/feed/",
    "theme": "securite",
    "ok": true,
-   "nombre": 3
+   "nombre": 2
   },
   {
    "nom": "CERT-FR — Menaces et incidents",
@@ -198,7 +198,7 @@
    "url": "https://huggingface.co/blog/feed.xml",
    "theme": "ia",
    "ok": true,
-   "nombre": 23
+   "nombre": 22
   },
   {
    "nom": "Cloudflare",
@@ -254,7 +254,7 @@
    "url": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json",
    "theme": "vulnerabilites",
    "ok": true,
-   "nombre": 55
+   "nombre": 54
   },
   {
    "nom": "NVD / NIST",
@@ -265,6 +265,88 @@
   }
  ],
  "elements": [
+  {
+   "id": "737a57e4663b",
+   "titre": "CVE-2026-160603",
+   "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-160603",
+   "resume": "A vulnerability was detected in Mercury MAX1500G 1.0_1.0.3_Build_20240624_Rel.41062. This vulnerability affects unknown code of the file /bin/dms of the component dms. The manipulation of the argument cmd with the input JSON results in os command injection.…",
+   "source": "NVD / NIST",
+   "pays": "US",
+   "langue": "en",
+   "date": "2026-12-28T07:18:29.130000+00:00",
+   "theme": "vulnerabilites",
+   "themes": [
+    "vulnerabilites"
+   ],
+   "niveau": "critique",
+   "cve": "CVE-2026-160603",
+   "cvss": 10.0,
+   "gravite": "CRITICAL",
+   "kev": false,
+   "produits": []
+  },
+  {
+   "id": "285d3f625b00",
+   "titre": "CVE-2026-160651",
+   "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-160651",
+   "resume": "sshpiper before 1.6.4 contains an authentication bypass vulnerability in the kubernetes and yaml plugins, whose TestPassword() functions return true without configured htpasswd or authorized_keys. Unauthenticated remote attackers connecting with a matching…",
+   "source": "NVD / NIST",
+   "pays": "US",
+   "langue": "en",
+   "date": "2026-12-28T02:19:19.840000+00:00",
+   "theme": "vulnerabilites",
+   "themes": [
+    "vulnerabilites"
+   ],
+   "niveau": "critique",
+   "cve": "CVE-2026-160651",
+   "cvss": 10.0,
+   "gravite": "CRITICAL",
+   "kev": false,
+   "produits": [
+    "Docker / Kubernetes"
+   ]
+  },
+  {
+   "id": "674703975f1a",
+   "titre": "CVE-2026-138599",
+   "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-138599",
+   "resume": "Pexip Infinity before 41.2, plus 42.0, is affected by improper input validation that allows a remote attacker to execute code remotely as an unprivileged user on a Pexip Infinity Conferencing Node.",
+   "source": "NVD / NIST",
+   "pays": "US",
+   "langue": "en",
+   "date": "2026-12-28T02:19:18.320000+00:00",
+   "theme": "vulnerabilites",
+   "themes": [
+    "vulnerabilites"
+   ],
+   "niveau": "critique",
+   "cve": "CVE-2026-138599",
+   "cvss": 9.8,
+   "gravite": "CRITICAL",
+   "kev": false,
+   "produits": []
+  },
+  {
+   "id": "40714f7d5baf",
+   "titre": "CVE-2026-160317",
+   "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-160317",
+   "resume": "A vulnerability was detected in Tektronix Series DPO up to 2.24.4/2.26.13/2.28.19. Affected is an unknown function of the component SetSFPAdapterInfo daemon. Performing a manipulation results in os command injection. Remote exploitation of the attack is…",
+   "source": "NVD / NIST",
+   "pays": "US",
+   "langue": "en",
+   "date": "2026-12-27T22:19:00.697000+00:00",
+   "theme": "vulnerabilites",
+   "themes": [
+    "vulnerabilites"
+   ],
+   "niveau": "critique",
+   "cve": "CVE-2026-160317",
+   "cvss": 10.0,
+   "gravite": "CRITICAL",
+   "kev": false,
+   "produits": []
+  },
   {
    "id": "7247b90fe972",
    "titre": "CVE-2026-160191",
@@ -5902,6 +5984,120 @@
    "gravite": "CRITICAL",
    "kev": false,
    "produit": "google chrome",
+   "produits": [
+    "Google / Android"
+   ]
+  },
+  {
+   "id": "4081c0e0d8ec",
+   "titre": "CVE-2026-153268",
+   "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-153268",
+   "resume": "Use after free in Network in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to potentially execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: Critical)",
+   "source": "NVD / NIST",
+   "pays": "US",
+   "langue": "en",
+   "date": "2026-12-16T00:23:53.287000+00:00",
+   "theme": "vulnerabilites",
+   "themes": [
+    "vulnerabilites"
+   ],
+   "niveau": "critique",
+   "cve": "CVE-2026-153268",
+   "cvss": 9.6,
+   "gravite": "CRITICAL",
+   "kev": false,
+   "produit": "google chrome",
+   "produits": [
+    "Google / Android"
+   ]
+  },
+  {
+   "id": "7118972b42a3",
+   "titre": "CVE-2026-153260",
+   "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-153260",
+   "resume": "Use after free in Core in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: Critical)",
+   "source": "NVD / NIST",
+   "pays": "US",
+   "langue": "en",
+   "date": "2026-12-16T00:23:52.313000+00:00",
+   "theme": "vulnerabilites",
+   "themes": [
+    "vulnerabilites"
+   ],
+   "niveau": "critique",
+   "cve": "CVE-2026-153260",
+   "cvss": 9.6,
+   "gravite": "CRITICAL",
+   "kev": false,
+   "produit": "google chrome",
+   "produits": [
+    "Google / Android"
+   ]
+  },
+  {
+   "id": "01856b6558e2",
+   "titre": "CVE-2026-153256",
+   "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-153256",
+   "resume": "Use after free in TabStrip in Google Chrome prior to 159.0.8154.107 allowed a remote attacker leveraging social engineering to execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+   "source": "NVD / NIST",
+   "pays": "US",
+   "langue": "en",
+   "date": "2026-12-16T00:23:51.833000+00:00",
+   "theme": "vulnerabilites",
+   "themes": [
+    "vulnerabilites"
+   ],
+   "niveau": "critique",
+   "cve": "CVE-2026-153256",
+   "cvss": 9.6,
+   "gravite": "CRITICAL",
+   "kev": false,
+   "produit": "google chrome",
+   "produits": [
+    "Google / Android"
+   ]
+  },
+  {
+   "id": "71174c5b0346",
+   "titre": "CVE-2026-153255",
+   "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-153255",
+   "resume": "Use after free in FileSystem in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to potentially execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+   "source": "NVD / NIST",
+   "pays": "US",
+   "langue": "en",
+   "date": "2026-12-16T00:23:51.713000+00:00",
+   "theme": "vulnerabilites",
+   "themes": [
+    "vulnerabilites"
+   ],
+   "niveau": "critique",
+   "cve": "CVE-2026-153255",
+   "cvss": 9.6,
+   "gravite": "CRITICAL",
+   "kev": false,
+   "produit": "google chrome",
+   "produits": [
+    "Google / Android"
+   ]
+  },
+  {
+   "id": "bd2985bb2fb2",
+   "titre": "CVE-2026-153245",
+   "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-153245",
+   "resume": "Use after free in Omnibox in Google Chrome on on Windows prior to 159.0.8154.107 allowed a remote attacker to potentially execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+   "source": "NVD / NIST",
+   "pays": "US",
+   "langue": "en",
+   "date": "2026-12-16T00:23:50.513000+00:00",
+   "theme": "vulnerabilites",
+   "themes": [
+    "vulnerabilites"
+   ],
+   "niveau": "critique",
+   "cve": "CVE-2026-153245",
+   "cvss": 9.6,
+   "gravite": "CRITICAL",
+   "kev": false,
    "produits": [
     "Google / Android"
    ]
@@ -11716,6 +11912,7 @@
    "cvss": 9.8,
    "gravite": "CRITICAL",
    "kev": false,
+   "produit": "microsoft 365 copilot",
    "produits": [
     "Microsoft"
    ]
@@ -13622,245 +13819,6 @@
    "gravite": "CRITICAL",
    "kev": false,
    "produits": []
-  },
-  {
-   "id": "9beb6dd61bb2",
-   "titre": "CVE-2026-125690",
-   "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-125690",
-   "resume": "Multiple security weaknesses in affected TeamViewer Clients, including improper authentication validation and memory corruption vulnerabilities, could be exploited in combination by an unauthenticated remote attacker. An attacker with knowledge of a target…",
-   "source": "NVD / NIST",
-   "pays": "US",
-   "langue": "en",
-   "date": "2026-12-07T10:17:23.153000+00:00",
-   "theme": "vulnerabilites",
-   "themes": [
-    "vulnerabilites"
-   ],
-   "niveau": "critique",
-   "cve": "CVE-2026-125690",
-   "cvss": 10.0,
-   "gravite": "CRITICAL",
-   "kev": false,
-   "produits": []
-  },
-  {
-   "id": "a01613cb4ee8",
-   "titre": "CVE-2026-69053",
-   "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-69053",
-   "resume": "A use-after-free vulnerability in GPU object management due to improper reference handling when adding objects to a swap list.",
-   "source": "NVD / NIST",
-   "pays": "US",
-   "langue": "en",
-   "date": "2026-12-07T09:18:55.670000+00:00",
-   "theme": "vulnerabilites",
-   "themes": [
-    "vulnerabilites"
-   ],
-   "niveau": "critique",
-   "cve": "CVE-2026-69053",
-   "cvss": 9.8,
-   "gravite": "CRITICAL",
-   "kev": false,
-   "produits": []
-  },
-  {
-   "id": "1cf9d458f67b",
-   "titre": "CVE-2026-48182",
-   "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-48182",
-   "resume": "Incorrect access control in GPU driver memory management due to insufficient permission validation, which may allow unauthorized memory modification.",
-   "source": "NVD / NIST",
-   "pays": "US",
-   "langue": "en",
-   "date": "2026-12-07T09:18:55.427000+00:00",
-   "theme": "vulnerabilites",
-   "themes": [
-    "vulnerabilites"
-   ],
-   "niveau": "critique",
-   "cve": "CVE-2026-48182",
-   "cvss": 9.8,
-   "gravite": "CRITICAL",
-   "kev": false,
-   "produits": []
-  },
-  {
-   "id": "232f09956d08",
-   "titre": "CVE-2026-142118",
-   "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-142118",
-   "resume": "ONLYOFFICE Workspace versions 12.8.0 and earlier use a shared default key to sign authentication tokens. An unauthenticated remote attacker who knows this key can forge authentication tokens and obtain administrator-level access to the Workspace portal.",
-   "source": "NVD / NIST",
-   "pays": "US",
-   "langue": "en",
-   "date": "2026-12-07T09:18:44.847000+00:00",
-   "theme": "vulnerabilites",
-   "themes": [
-    "vulnerabilites"
-   ],
-   "niveau": "critique",
-   "cve": "CVE-2026-142118",
-   "cvss": 9.8,
-   "gravite": "CRITICAL",
-   "kev": false,
-   "produits": []
-  },
-  {
-   "id": "64310c9cbf2e",
-   "titre": "CVE-2026-108991",
-   "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-108991",
-   "resume": "A buffer overflow vulnerability in IMS due to insufficient bounds checking",
-   "source": "NVD / NIST",
-   "pays": "US",
-   "langue": "en",
-   "date": "2026-12-07T09:18:41.023000+00:00",
-   "theme": "vulnerabilites",
-   "themes": [
-    "vulnerabilites"
-   ],
-   "niveau": "critique",
-   "cve": "CVE-2026-108991",
-   "cvss": 9.8,
-   "gravite": "CRITICAL",
-   "kev": false,
-   "produits": []
-  },
-  {
-   "id": "707ceed60b60",
-   "titre": "CVE-2026-108987",
-   "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-108987",
-   "resume": "A heap buffer overflow vulnerability in the IMS SDP parser due to insufficient bounds checking when processing session attributes, where only limited values can be overwritten.",
-   "source": "NVD / NIST",
-   "pays": "US",
-   "langue": "en",
-   "date": "2026-12-07T09:18:39.970000+00:00",
-   "theme": "vulnerabilites",
-   "themes": [
-    "vulnerabilites"
-   ],
-   "niveau": "critique",
-   "cve": "CVE-2026-108987",
-   "cvss": 9.8,
-   "gravite": "CRITICAL",
-   "kev": false,
-   "produits": []
-  },
-  {
-   "id": "efae00180b08",
-   "titre": "CVE-2026-143754",
-   "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-143754",
-   "resume": "In the Linux kernel, the following vulnerability has been resolved: net: bcm4908_enet: order the TX ring index accesses Since the TX interrupt was added, poll_tx() runs in its own NAPI and does not take the TX queue lock, so it and start_xmit() share the TX…",
-   "source": "NVD / NIST",
-   "pays": "US",
-   "langue": "en",
-   "date": "2026-12-07T02:18:48.610000+00:00",
-   "theme": "vulnerabilites",
-   "themes": [
-    "vulnerabilites"
-   ],
-   "niveau": "critique",
-   "cve": "CVE-2026-143754",
-   "cvss": 9.8,
-   "gravite": "CRITICAL",
-   "kev": false,
-   "produits": [
-    "Linux"
-   ]
-  },
-  {
-   "id": "d3ffd7b78985",
-   "titre": "CVE-2026-143522",
-   "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-143522",
-   "resume": "In the Linux kernel, the following vulnerability has been resolved: net: prevent receive header offset overflow during decapsulation Repeated decapsulation can leave skb->data far from skb->head while the remaining packet data is still valid. Since the skb…",
-   "source": "NVD / NIST",
-   "pays": "US",
-   "langue": "en",
-   "date": "2026-12-07T02:18:21.727000+00:00",
-   "theme": "vulnerabilites",
-   "themes": [
-    "vulnerabilites"
-   ],
-   "niveau": "critique",
-   "cve": "CVE-2026-143522",
-   "cvss": 9.8,
-   "gravite": "CRITICAL",
-   "kev": false,
-   "produits": [
-    "Linux"
-   ]
-  },
-  {
-   "id": "47a640ae6b8d",
-   "titre": "Vulnérabilité dans Microsoft Exchange Server Subscription Edition RTM (07 décembre 2026)",
-   "lien": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-019/",
-   "resume": "Le 06 décembre 2026, Microsoft a publié un avis de sécurité concernant la vulnérabilité CVE-2026-145693 affectant Exchange Server Subscription Edition RTM. Elle permet à un attaquant non authentifié de provoquer une injection de code indirecte à distance (XSS) et un contournement de la politique...",
-   "source": "CERT-FR — Alertes",
-   "pays": "FR",
-   "langue": "fr",
-   "date": "2026-12-07T00:00:00+00:00",
-   "theme": "securite",
-   "themes": [
-    "securite",
-    "vulnerabilites"
-   ],
-   "niveau": "critique",
-   "produits": [
-    "Microsoft"
-   ]
-  },
-  {
-   "id": "fac54ced4ba7",
-   "titre": "Bulletin d'actualité CERTFR-2026-ACT-051 (07 décembre 2026)",
-   "lien": "https://www.cert.cyber.gouv.fr/actualite/CERTFR-2026-ACT-051/",
-   "resume": "Ce bulletin d'actualité du CERT-FR revient sur les vulnérabilités significatives de la semaine passée pour souligner leurs criticités. Il ne remplace pas l'analyse de l'ensemble des avis et alertes publiés par le CERT-FR dans le cadre d'une analyse de risques pour prioriser l'application des...",
-   "source": "CERT-FR — Bulletins d'actualité",
-   "pays": "FR",
-   "langue": "fr",
-   "date": "2026-12-07T00:00:00+00:00",
-   "theme": "securite",
-   "themes": [
-    "securite",
-    "vulnerabilites"
-   ],
-   "niveau": "info",
-   "produits": []
-  },
-  {
-   "id": "40bcf391c440",
-   "titre": "Harness Adapters for All, Now!",
-   "lien": "https://huggingface.co/blog/harness-adapters-for-all",
-   "resume": "",
-   "source": "Hugging Face",
-   "pays": "FR",
-   "langue": "en",
-   "date": "2026-12-07T00:00:00+00:00",
-   "theme": "ia",
-   "themes": [
-    "ia"
-   ],
-   "niveau": "info",
-   "produits": []
-  },
-  {
-   "id": "1c3222dc6889",
-   "titre": "CVE-2026-145693 — Microsoft Exchange Server Improper Neutralization of Input During Web Page Generation (Cross-site Scripting) Vulnerability",
-   "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-145693",
-   "resume": "Microsoft Exchange Server contains an improper neutralization of input during web page generation vulnerability in Outlook on the web. An unauthenticated attacker can send a specially crafted email that, when viewed by a user in OWA, can execute attacker-controlled script in the user's session, allowing the attacker…",
-   "source": "CISA — Vulnérabilités exploitées (KEV)",
-   "pays": "US",
-   "langue": "en",
-   "date": "2026-12-07T00:00:00+00:00",
-   "theme": "vulnerabilites",
-   "themes": [
-    "vulnerabilites",
-    "securite"
-   ],
-   "niveau": "critique",
-   "cve": "CVE-2026-145693",
-   "kev": true,
-   "produit": "Microsoft Exchange Server",
-   "rancongiciel": false,
-   "produits": [
-    "Microsoft"
-   ]
   }
  ]
 }
