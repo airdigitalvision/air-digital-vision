@@ -1,5 +1,5 @@
 {
- "genere_le": "2027-01-01T13:03:42.428567+00:00",
+ "genere_le": "2027-01-02T11:40:54.835207+00:00",
  "periode_jours": 21,
  "themes": [
   {
@@ -184,7 +184,7 @@
    "url": "https://openai.com/news/rss.xml",
    "theme": "ia",
    "ok": true,
-   "nombre": 33
+   "nombre": 32
   },
   {
    "nom": "Google AI",
@@ -205,7 +205,7 @@
    "url": "https://blog.cloudflare.com/rss/",
    "theme": "cloud",
    "ok": true,
-   "nombre": 13
+   "nombre": 11
   },
   {
    "nom": "Kubernetes",
@@ -265,6 +265,48 @@
   }
  ],
  "elements": [
+  {
+   "id": "2794f6ea6cb0",
+   "titre": "CVE-2026-156503",
+   "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-156503",
+   "resume": "The TranslatePress – Translate Multilingual sites with AI Translation plugin for WordPress is vulnerable to Sensitive Information Exposure in all versions up to, and including, 3.4.3 via the 'language' parameter of trp-ajax.php. This is due to password reset…",
+   "source": "NVD / NIST",
+   "pays": "US",
+   "langue": "en",
+   "date": "2027-01-01T20:18:34.843000+00:00",
+   "theme": "vulnerabilites",
+   "themes": [
+    "vulnerabilites"
+   ],
+   "niveau": "critique",
+   "cve": "CVE-2026-156503",
+   "cvss": 9.8,
+   "gravite": "CRITICAL",
+   "kev": false,
+   "produits": [
+    "WordPress"
+   ]
+  },
+  {
+   "id": "1a0dcd91075b",
+   "titre": "CVE-2026-160013",
+   "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-160013",
+   "resume": "Improper Control of Generation of Code ('Code Injection') vulnerability in Wasiliy Strecker Contest Gallery contest-gallery allows Remote Code Inclusion.This issue affects Contest Gallery: from n/a before 35.0.3.",
+   "source": "NVD / NIST",
+   "pays": "US",
+   "langue": "en",
+   "date": "2027-01-01T14:18:42.440000+00:00",
+   "theme": "vulnerabilites",
+   "themes": [
+    "vulnerabilites"
+   ],
+   "niveau": "critique",
+   "cve": "CVE-2026-160013",
+   "cvss": 9.9,
+   "gravite": "CRITICAL",
+   "kev": false,
+   "produits": []
+  },
   {
    "id": "e232654e887f",
    "titre": "CVE-2026-156884",
@@ -678,6 +720,42 @@
    "cvss": 9.8,
    "gravite": "CRITICAL",
    "kev": false,
+   "produits": []
+  },
+  {
+   "id": "d26f71e70b4f",
+   "titre": "CVE-2026-162910",
+   "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-162910",
+   "resume": "MikoPBX 2026.1.223 before 2026.12.32 contains a stored cross-site scripting vulnerability that allows attackers with SIP extension credentials to inject scripts via the device User-Agent header. When administrators view the employee page, unescaped User-Agent…",
+   "source": "NVD / NIST",
+   "pays": "US",
+   "langue": "en",
+   "date": "2026-12-31T04:18:03.860000+00:00",
+   "theme": "vulnerabilites",
+   "themes": [
+    "vulnerabilites"
+   ],
+   "niveau": "critique",
+   "cve": "CVE-2026-162910",
+   "cvss": 9.4,
+   "gravite": "CRITICAL",
+   "kev": false,
+   "produits": []
+  },
+  {
+   "id": "5ad9c8e16bd3",
+   "titre": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
+   "lien": "https://huggingface.co/blog/agentic-resource-discovery",
+   "resume": "",
+   "source": "Hugging Face",
+   "pays": "FR",
+   "langue": "en",
+   "date": "2026-12-31T00:00:00+00:00",
+   "theme": "ia",
+   "themes": [
+    "ia"
+   ],
+   "niveau": "info",
    "produits": []
   },
   {
@@ -1208,22 +1286,6 @@
    "produits": [
     "Apache"
    ]
-  },
-  {
-   "id": "5ad9c8e16bd3",
-   "titre": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
-   "lien": "https://huggingface.co/blog/agentic-resource-discovery",
-   "resume": "",
-   "source": "Hugging Face",
-   "pays": "FR",
-   "langue": "en",
-   "date": "2026-12-30T00:00:00+00:00",
-   "theme": "ia",
-   "themes": [
-    "ia"
-   ],
-   "niveau": "info",
-   "produits": []
   },
   {
    "id": "3fa24f10dc88",
@@ -2373,6 +2435,28 @@
    "kev": false,
    "produits": [
     "WordPress"
+   ]
+  },
+  {
+   "id": "1730c8581517",
+   "titre": "CVE-2026-160691",
+   "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-160691",
+   "resume": "Geode Server (geode-sdk/server) 0.39.2 before 0.61.2 treats a GitHub app installation token scoped to a single repository, including a GitHub Actions GITHUB_TOKEN, as proof of the repository owner's identity when the POST /v1/login/github/token endpoint…",
+   "source": "NVD / NIST",
+   "pays": "US",
+   "langue": "en",
+   "date": "2026-12-28T04:18:04.037000+00:00",
+   "theme": "vulnerabilites",
+   "themes": [
+    "vulnerabilites"
+   ],
+   "niveau": "critique",
+   "cve": "CVE-2026-160691",
+   "cvss": 9.5,
+   "gravite": "CRITICAL",
+   "kev": false,
+   "produits": [
+    "GitLab / GitHub"
    ]
   },
   {
@@ -3922,6 +4006,26 @@
    "produits": []
   },
   {
+   "id": "18b75e3441d7",
+   "titre": "CVE-2026-155099",
+   "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-155099",
+   "resume": "A memory-safety weakness in a third-party Java runtime bundled with Ops Manager may be reachable through Base64 decoding of input supplied by an unauthenticated party over the network, on certain CPU hardware. No effect on the confidentiality, integrity, or…",
+   "source": "NVD / NIST",
+   "pays": "US",
+   "langue": "en",
+   "date": "2026-12-22T18:19:38.893000+00:00",
+   "theme": "vulnerabilites",
+   "themes": [
+    "vulnerabilites"
+   ],
+   "niveau": "critique",
+   "cve": "CVE-2026-155099",
+   "cvss": 9.5,
+   "gravite": "CRITICAL",
+   "kev": false,
+   "produits": []
+  },
+  {
    "id": "93006be8272d",
    "titre": "CVE-2026-135104",
    "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-135104",
@@ -4805,6 +4909,26 @@
    "produits": [
     "GitLab / GitHub"
    ]
+  },
+  {
+   "id": "8ac02af3c7cf",
+   "titre": "CVE-2026-156532",
+   "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-156532",
+   "resume": "OpenPanel before 3.16.2 decodes images fetched from caller-supplied URLs in its unauthenticated /misc/og and /misc/favicon endpoints with sharp (libvips), which selects its decoder by magic bytes despite a Content-Type check. Remote attackers can serve…",
+   "source": "NVD / NIST",
+   "pays": "US",
+   "langue": "en",
+   "date": "2026-12-21T15:38:30.633000+00:00",
+   "theme": "vulnerabilites",
+   "themes": [
+    "vulnerabilites"
+   ],
+   "niveau": "critique",
+   "cve": "CVE-2026-156532",
+   "cvss": 9.5,
+   "gravite": "CRITICAL",
+   "kev": false,
+   "produits": []
   },
   {
    "id": "f0e1b9e614a0",
@@ -9530,6 +9654,97 @@
    ]
   },
   {
+   "id": "6d96e404391f",
+   "titre": "CVE-2026-153107",
+   "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-153107",
+   "resume": "Use after free in ServiceWorker in Google Chrome prior to 159.0.8154.107 allowed a remote attacker leveraging social engineering to execute arbitrary code outside the sandbox via a crafted Chrome extension. (Chromium security severity: High)",
+   "source": "NVD / NIST",
+   "pays": "US",
+   "langue": "en",
+   "date": "2026-12-16T00:23:33.627000+00:00",
+   "theme": "vulnerabilites",
+   "themes": [
+    "vulnerabilites"
+   ],
+   "niveau": "critique",
+   "cve": "CVE-2026-153107",
+   "cvss": 9.6,
+   "gravite": "CRITICAL",
+   "kev": false,
+   "produits": [
+    "Google / Android"
+   ]
+  },
+  {
+   "id": "9701eb541729",
+   "titre": "CVE-2026-153105",
+   "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-153105",
+   "resume": "Use after free in Views in Google Chrome prior to 159.0.8154.107 allowed a remote attacker leveraging social engineering to potentially execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+   "source": "NVD / NIST",
+   "pays": "US",
+   "langue": "en",
+   "date": "2026-12-16T00:23:33.377000+00:00",
+   "theme": "vulnerabilites",
+   "themes": [
+    "vulnerabilites"
+   ],
+   "niveau": "critique",
+   "cve": "CVE-2026-153105",
+   "cvss": 9.6,
+   "gravite": "CRITICAL",
+   "kev": false,
+   "produit": "google chrome",
+   "produits": [
+    "Google / Android"
+   ]
+  },
+  {
+   "id": "802bc9341993",
+   "titre": "CVE-2026-153102",
+   "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-153102",
+   "resume": "Use after free in Contextual Tasks in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to potentially execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: Critical)",
+   "source": "NVD / NIST",
+   "pays": "US",
+   "langue": "en",
+   "date": "2026-12-16T00:23:33.023000+00:00",
+   "theme": "vulnerabilites",
+   "themes": [
+    "vulnerabilites"
+   ],
+   "niveau": "critique",
+   "cve": "CVE-2026-153102",
+   "cvss": 9.6,
+   "gravite": "CRITICAL",
+   "kev": false,
+   "produit": "google chrome",
+   "produits": [
+    "Google / Android"
+   ]
+  },
+  {
+   "id": "e768fcc66e3d",
+   "titre": "CVE-2026-153100",
+   "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-153100",
+   "resume": "Use after free in BFCache in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to potentially execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: Critical)",
+   "source": "NVD / NIST",
+   "pays": "US",
+   "langue": "en",
+   "date": "2026-12-16T00:23:32.767000+00:00",
+   "theme": "vulnerabilites",
+   "themes": [
+    "vulnerabilites"
+   ],
+   "niveau": "critique",
+   "cve": "CVE-2026-153100",
+   "cvss": 9.6,
+   "gravite": "CRITICAL",
+   "kev": false,
+   "produit": "google chrome",
+   "produits": [
+    "Google / Android"
+   ]
+  },
+  {
    "id": "cf18618854ed",
    "titre": "Vulnérabilité dans Oracle Database Server (Oracle24Shell) (16 décembre 2026)",
    "lien": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1739/",
@@ -10384,6 +10599,28 @@
    ]
   },
   {
+   "id": "443a5604d49b",
+   "titre": "CVE-2026-127434",
+   "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-127434",
+   "resume": "Vulnerability in the Oracle Business Process Management Suite product of Oracle Fusion Middleware (component: Human Workflow). Supported versions that are affected are 12.2.1.4.0 and 14.1.2.0.0. Easily exploitable vulnerability allows low privileged attacker…",
+   "source": "NVD / NIST",
+   "pays": "US",
+   "langue": "en",
+   "date": "2026-12-15T22:19:14.147000+00:00",
+   "theme": "vulnerabilites",
+   "themes": [
+    "vulnerabilites"
+   ],
+   "niveau": "critique",
+   "cve": "CVE-2026-127434",
+   "cvss": 9.6,
+   "gravite": "CRITICAL",
+   "kev": false,
+   "produits": [
+    "Oracle"
+   ]
+  },
+  {
    "id": "87f5dcf5dba1",
    "titre": "CVE-2026-127430",
    "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-127430",
@@ -10645,6 +10882,26 @@
    "produits": []
   },
   {
+   "id": "e3767e7aa542",
+   "titre": "CVE-2026-127227",
+   "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-127227",
+   "resume": "A flaw was found in Keycloak. When completing an identity provider broker login flow, Keycloak records that the flow was finished in the authentication session without tracking which user completed it. A remote attacker with a valid brokered account can…",
+   "source": "NVD / NIST",
+   "pays": "US",
+   "langue": "en",
+   "date": "2026-12-15T16:18:04.720000+00:00",
+   "theme": "vulnerabilites",
+   "themes": [
+    "vulnerabilites"
+   ],
+   "niveau": "critique",
+   "cve": "CVE-2026-127227",
+   "cvss": 9.6,
+   "gravite": "CRITICAL",
+   "kev": false,
+   "produits": []
+  },
+  {
    "id": "1f0500997857",
    "titre": "How GitHub Copilot Fusion can save energy on coding agent tasks",
    "lien": "https://blog.github.com/ai-and-ml/github-copilot/how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks/",
@@ -10677,6 +10934,26 @@
     "ia"
    ],
    "niveau": "info",
+   "produits": []
+  },
+  {
+   "id": "5566e26120c5",
+   "titre": "CVE-2026-5421",
+   "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-5421",
+   "resume": "A SSRF vulnerability was identified in Nokia NPC SBI Service. The exploitation of the vulnerability could lead to remote code execution by an attacker with previous access to the SBI.",
+   "source": "NVD / NIST",
+   "pays": "US",
+   "langue": "en",
+   "date": "2026-12-15T15:18:19.630000+00:00",
+   "theme": "vulnerabilites",
+   "themes": [
+    "vulnerabilites"
+   ],
+   "niveau": "critique",
+   "cve": "CVE-2026-5421",
+   "cvss": 9.6,
+   "gravite": "CRITICAL",
+   "kev": false,
    "produits": []
   },
   {
@@ -11940,6 +12217,29 @@
    ]
   },
   {
+   "id": "e5bee71272f1",
+   "titre": "CVE-2026-112574",
+   "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-112574",
+   "resume": "An authorization issue was addressed with improved state management. This issue is fixed in macOS Golden Gate 27.2, macOS Sequoia 15.8.4, macOS Tahoe 26.7.4. A malicious app may be able to break out of its sandbox.",
+   "source": "NVD / NIST",
+   "pays": "US",
+   "langue": "en",
+   "date": "2026-12-14T22:18:02.080000+00:00",
+   "theme": "vulnerabilites",
+   "themes": [
+    "vulnerabilites"
+   ],
+   "niveau": "critique",
+   "cve": "CVE-2026-112574",
+   "cvss": 9.6,
+   "gravite": "CRITICAL",
+   "kev": false,
+   "produit": "apple macos",
+   "produits": [
+    "Apple"
+   ]
+  },
+  {
    "id": "a69b2e4dea08",
    "titre": "CVE-2026-112564",
    "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-112564",
@@ -12068,6 +12368,28 @@
    "gravite": "CRITICAL",
    "kev": false,
    "produits": []
+  },
+  {
+   "id": "e5a18ab9e175",
+   "titre": "CVE-2026-115487",
+   "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-115487",
+   "resume": "Missing authentication for critical function in Google MCP Toolbox (genai-toolbox) versions 0.26.0 through 1.14.0 allows unauthenticated remote attackers to execute privileged tools and modify downstream Google Cloud resources via tool-level Authorized()…",
+   "source": "NVD / NIST",
+   "pays": "US",
+   "langue": "en",
+   "date": "2026-12-14T18:19:39.930000+00:00",
+   "theme": "vulnerabilites",
+   "themes": [
+    "vulnerabilites"
+   ],
+   "niveau": "critique",
+   "cve": "CVE-2026-115487",
+   "cvss": 9.5,
+   "gravite": "CRITICAL",
+   "kev": false,
+   "produits": [
+    "Google / Android"
+   ]
   },
   {
    "id": "250fe17bbcbb",
@@ -12478,380 +12800,6 @@
    "niveau": "critique",
    "cve": "CVE-2026-130877",
    "cvss": 9.9,
-   "gravite": "CRITICAL",
-   "kev": false,
-   "produits": []
-  },
-  {
-   "id": "fcb5a3df8dc7",
-   "titre": "CVE-2025-8387",
-   "lien": "https://nvd.nist.gov/vuln/detail/CVE-2025-8387",
-   "resume": "The Zombify plugin for WordPress is vulnerable to arbitrary file uploads due to missing file type validation in the zf_createFileFromChunks function in all versions up to, and including, 1.7.5. This makes it possible for unauthenticated attackers to upload…",
-   "source": "NVD / NIST",
-   "pays": "US",
-   "langue": "en",
-   "date": "2026-12-12T10:19:00.047000+00:00",
-   "theme": "vulnerabilites",
-   "themes": [
-    "vulnerabilites"
-   ],
-   "niveau": "critique",
-   "cve": "CVE-2025-8387",
-   "cvss": 9.8,
-   "gravite": "CRITICAL",
-   "kev": false,
-   "produits": [
-    "WordPress"
-   ]
-  },
-  {
-   "id": "b589f2ebdf00",
-   "titre": "CVE-2026-8246",
-   "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-8246",
-   "resume": "XML::LibXML versions before 2.0210_11 for Perl abort on an integer overflow when joining more than 2 GiB of SAX character data. With the join-character-data SAX feature enabled, XML::LibXML::SAX buffers each run of character data and joins it in…",
-   "source": "NVD / NIST",
-   "pays": "US",
-   "langue": "en",
-   "date": "2026-12-12T03:17:05.670000+00:00",
-   "theme": "vulnerabilites",
-   "themes": [
-    "vulnerabilites"
-   ],
-   "niveau": "critique",
-   "cve": "CVE-2026-8246",
-   "cvss": 9.8,
-   "gravite": "CRITICAL",
-   "kev": false,
-   "produits": []
-  },
-  {
-   "id": "e0fc2fbfc0e2",
-   "titre": "CVE-2026-150496",
-   "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-150496",
-   "resume": "A flaw was found in the OpenShift Lightspeed operator. An authenticated tenant user can exploit improper Role-Based Access Control (RBAC) handling within custom resources to perform unauthorized actions. By creating specifically crafted custom resources, an…",
-   "source": "NVD / NIST",
-   "pays": "US",
-   "langue": "en",
-   "date": "2026-12-12T00:17:54.110000+00:00",
-   "theme": "vulnerabilites",
-   "themes": [
-    "vulnerabilites"
-   ],
-   "niveau": "critique",
-   "cve": "CVE-2026-150496",
-   "cvss": 9.9,
-   "gravite": "CRITICAL",
-   "kev": false,
-   "produits": []
-  },
-  {
-   "id": "90c972ad4207",
-   "titre": "CVE-2026-62261",
-   "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-62261",
-   "resume": "Open Access Management (OpenAM) is an access management solution. Prior to 16.1.2, server-side Groovy script compilation permits compile-time transformations such as @groovy.transform.ASTTest and @Grab to execute arbitrary code before the runtime-only…",
-   "source": "NVD / NIST",
-   "pays": "US",
-   "langue": "en",
-   "date": "2026-12-11T23:17:53.947000+00:00",
-   "theme": "vulnerabilites",
-   "themes": [
-    "vulnerabilites"
-   ],
-   "niveau": "critique",
-   "cve": "CVE-2026-62261",
-   "cvss": 9.9,
-   "gravite": "CRITICAL",
-   "kev": false,
-   "produits": []
-  },
-  {
-   "id": "8abd12fdde62",
-   "titre": "CVE-2026-86037",
-   "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-86037",
-   "resume": "Receipt Wrangler is an application for managing receipts. Prior to 7.1.0, IMAP attachment handling in api/imap-client/imap_client.py uses the raw MIME Content-Disposition filename in os.path.join without restricting the result to the temporary directory. When…",
-   "source": "NVD / NIST",
-   "pays": "US",
-   "langue": "en",
-   "date": "2026-12-11T22:18:24.790000+00:00",
-   "theme": "vulnerabilites",
-   "themes": [
-    "vulnerabilites"
-   ],
-   "niveau": "critique",
-   "cve": "CVE-2026-86037",
-   "cvss": 9.8,
-   "gravite": "CRITICAL",
-   "kev": false,
-   "produits": []
-  },
-  {
-   "id": "c72c6c1bc005",
-   "titre": "CVE-2026-84984",
-   "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-84984",
-   "resume": "Hestia Control Panel is a lightweight and powerful control panel for the modern web. Prior to 1.9.7, a low-privilege HestiaCP user can create a quote-bearing directory path and store it in the CUSTOM_DOCROOT, CUSTOM_PHPROOT, or FTP_PATH field of web.conf.…",
-   "source": "NVD / NIST",
-   "pays": "US",
-   "langue": "en",
-   "date": "2026-12-11T21:20:52.183000+00:00",
-   "theme": "vulnerabilites",
-   "themes": [
-    "vulnerabilites"
-   ],
-   "niveau": "critique",
-   "cve": "CVE-2026-84984",
-   "cvss": 9.9,
-   "gravite": "CRITICAL",
-   "kev": false,
-   "produits": []
-  },
-  {
-   "id": "8a3041bd8955",
-   "titre": "CVE-2026-84981",
-   "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-84981",
-   "resume": "Hestia Control Panel is a lightweight and powerful control panel for the modern web. Prior to 1.9.5, an authenticated HestiaCP user can store crafted values in cron.conf, DNS TXT records, or mail forward addresses that are later processed by func/main.sh…",
-   "source": "NVD / NIST",
-   "pays": "US",
-   "langue": "en",
-   "date": "2026-12-11T21:20:51.660000+00:00",
-   "theme": "vulnerabilites",
-   "themes": [
-    "vulnerabilites"
-   ],
-   "niveau": "critique",
-   "cve": "CVE-2026-84981",
-   "cvss": 9.9,
-   "gravite": "CRITICAL",
-   "kev": false,
-   "produits": []
-  },
-  {
-   "id": "08596e38d99e",
-   "titre": "CVE-2026-84979",
-   "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-84979",
-   "resume": "Hestia Control Panel is a lightweight and powerful control panel for the modern web. Prior to 1.9.5, an authenticated low-privilege HestiaCP user can submit a cron command that bin/v-add-cron-job processes with an unquoted echo invocation, allowing newline…",
-   "source": "NVD / NIST",
-   "pays": "US",
-   "langue": "en",
-   "date": "2026-12-11T21:20:51.313000+00:00",
-   "theme": "vulnerabilites",
-   "themes": [
-    "vulnerabilites"
-   ],
-   "niveau": "critique",
-   "cve": "CVE-2026-84979",
-   "cvss": 9.9,
-   "gravite": "CRITICAL",
-   "kev": false,
-   "produits": []
-  },
-  {
-   "id": "f0327b9a613c",
-   "titre": "CVE-2026-84976",
-   "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-84976",
-   "resume": "Hestia Control Panel is a lightweight and powerful control panel for the modern web. From 1.9.0 until 1.9.6, when the web terminal is enabled, an unauthenticated attacker can place a user|s: serialized field marker in an HTTP header that web/inc/main.php…",
-   "source": "NVD / NIST",
-   "pays": "US",
-   "langue": "en",
-   "date": "2026-12-11T21:20:50.547000+00:00",
-   "theme": "vulnerabilites",
-   "themes": [
-    "vulnerabilites"
-   ],
-   "niveau": "critique",
-   "cve": "CVE-2026-84976",
-   "cvss": 9.8,
-   "gravite": "CRITICAL",
-   "kev": false,
-   "produits": []
-  },
-  {
-   "id": "4345bcdf0990",
-   "titre": "CVE-2026-137009",
-   "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-137009",
-   "resume": "Hestia Control Panel is a lightweight and powerful control panel for the modern web. From 1.9.0 until 1.9.8, an authenticated non-admin HestiaCP user can supply crafted snapshot or restore-target values to web/schedule/restore/incremental/index.php.…",
-   "source": "NVD / NIST",
-   "pays": "US",
-   "langue": "en",
-   "date": "2026-12-11T21:20:07.973000+00:00",
-   "theme": "vulnerabilites",
-   "themes": [
-    "vulnerabilites"
-   ],
-   "niveau": "critique",
-   "cve": "CVE-2026-137009",
-   "cvss": 9.9,
-   "gravite": "CRITICAL",
-   "kev": false,
-   "produits": []
-  },
-  {
-   "id": "a0beaac744c1",
-   "titre": "Introducing GPT‑6.3 Astra",
-   "lien": "https://openai.com/index/introducing-gpt-6-3-astra",
-   "resume": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.",
-   "source": "OpenAI",
-   "pays": "US",
-   "langue": "en",
-   "date": "2026-12-11T19:00:00+00:00",
-   "theme": "ia",
-   "themes": [
-    "ia"
-   ],
-   "niveau": "info",
-   "produits": []
-  },
-  {
-   "id": "3a1331a0f30a",
-   "titre": "CVE-2026-136498",
-   "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-136498",
-   "resume": "PostgreSQL Anonymizer provides SECURITY DEFINER functions, owned by the role that installed the extension and executable by PUBLIC, that use unqualified type casts: anon.hash() and anon.random_hash() cast to BYTEA in anon.digest(), and the anon.pseudo_*()…",
-   "source": "NVD / NIST",
-   "pays": "US",
-   "langue": "en",
-   "date": "2026-12-11T18:23:12.307000+00:00",
-   "theme": "vulnerabilites",
-   "themes": [
-    "vulnerabilites"
-   ],
-   "niveau": "critique",
-   "cve": "CVE-2026-136498",
-   "cvss": 9.9,
-   "gravite": "CRITICAL",
-   "kev": false,
-   "produits": []
-  },
-  {
-   "id": "8eb0350b85a7",
-   "titre": "CVE-2026-136494",
-   "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-136494",
-   "resume": "PostgreSQL Anonymizer contains a vulnerability that allows any login role to execute arbitrary code with the privileges of the PostgreSQL superuser who installed the extension. The eight anon.pseudo_*() pseudonymization functions are declared SECURITY…",
-   "source": "NVD / NIST",
-   "pays": "US",
-   "langue": "en",
-   "date": "2026-12-11T18:23:11.807000+00:00",
-   "theme": "vulnerabilites",
-   "themes": [
-    "vulnerabilites"
-   ],
-   "niveau": "critique",
-   "cve": "CVE-2026-136494",
-   "cvss": 9.9,
-   "gravite": "CRITICAL",
-   "kev": false,
-   "produits": []
-  },
-  {
-   "id": "30126e4f3c9d",
-   "titre": "CVE-2026-125938",
-   "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-125938",
-   "resume": "In Sungrow Logger1000A, the password recovery mechanism relies on hardcoded cryptographic material and predictable inputs. An attacker with knowledge of device-specific information may be able to generate valid password reset credentials and gain unauthorized…",
-   "source": "NVD / NIST",
-   "pays": "US",
-   "langue": "en",
-   "date": "2026-12-11T18:22:07.573000+00:00",
-   "theme": "vulnerabilites",
-   "themes": [
-    "vulnerabilites"
-   ],
-   "niveau": "critique",
-   "cve": "CVE-2026-125938",
-   "cvss": 9.9,
-   "gravite": "CRITICAL",
-   "kev": false,
-   "produits": []
-  },
-  {
-   "id": "6c02ab89d426",
-   "titre": "CVE-2026-149052",
-   "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-149052",
-   "resume": "The Google provider's BigQueryToMySqlOperator rendered its dataset_id and table_id template fields twice. When a Dag passes a value a user controls (a Dag param, the Dag run conf, or an upstream task's output) into one of these fields, a user who can trigger…",
-   "source": "NVD / NIST",
-   "pays": "US",
-   "langue": "en",
-   "date": "2026-12-11T17:20:42.317000+00:00",
-   "theme": "vulnerabilites",
-   "themes": [
-    "vulnerabilites"
-   ],
-   "niveau": "critique",
-   "cve": "CVE-2026-149052",
-   "cvss": 9.8,
-   "gravite": "CRITICAL",
-   "kev": false,
-   "produits": [
-    "Google / Android"
-   ]
-  },
-  {
-   "id": "21edf935ab9d",
-   "titre": "Ahead of the deadline: How Cloudflare is upgrading your domain's cryptography",
-   "lien": "https://blog.cloudflare.com/pq-your-domain/",
-   "resume": "Newly disclosed cryptographic weaknesses are driving an urgent migration to post-quantum cryptography, and browsers will start rejecting P-256 CA keys starting in March 2027. Here is how Cloudflare is protecting your domains today and steps you can take for better security.",
-   "source": "Cloudflare",
-   "pays": "US",
-   "langue": "en",
-   "date": "2026-12-11T15:59:41+00:00",
-   "theme": "cloud",
-   "themes": [
-    "cloud"
-   ],
-   "niveau": "info",
-   "produits": [
-    "Cloudflare"
-   ]
-  },
-  {
-   "id": "5577f0c93ed0",
-   "titre": "CVE-2026-143989",
-   "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-143989",
-   "resume": "Incorrect Privilege Assignment vulnerability in Jonathan Daggerhart OpenID Connect Generic Client daggerhart-openid-connect-generic allows Privilege Escalation.This issue affects OpenID Connect Generic Client: from n/a before 3.11.7.",
-   "source": "NVD / NIST",
-   "pays": "US",
-   "langue": "en",
-   "date": "2026-12-11T15:19:08.730000+00:00",
-   "theme": "vulnerabilites",
-   "themes": [
-    "vulnerabilites"
-   ],
-   "niveau": "critique",
-   "cve": "CVE-2026-143989",
-   "cvss": 9.8,
-   "gravite": "CRITICAL",
-   "kev": false,
-   "produits": []
-  },
-  {
-   "id": "e0d5fc18a0e9",
-   "titre": "Open-sourcing Infire: Lessons from building an inference engine in Rust",
-   "lien": "https://blog.cloudflare.com/open-sourcing-infire/",
-   "resume": "We built Infire in Rust with disaggregated prefill over RDMA to push GPU efficiency, achieving up to 44% faster prefill than SGLang on Kimi K2.7 Code. Now, we’re open-sourcing it as a reference implementation and sharing what we learned.",
-   "source": "Cloudflare",
-   "pays": "US",
-   "langue": "en",
-   "date": "2026-12-11T14:00:00+00:00",
-   "theme": "cloud",
-   "themes": [
-    "cloud"
-   ],
-   "niveau": "info",
-   "produits": []
-  },
-  {
-   "id": "0c5e14e8e1cc",
-   "titre": "CVE-2026-141082",
-   "lien": "https://nvd.nist.gov/vuln/detail/CVE-2026-141082",
-   "resume": "Deserialization of Untrusted Data vulnerability in Ruben Garcia AutomatorWP automatorwp allows Object Injection.This issue affects AutomatorWP: from n/a before 6.1.6.",
-   "source": "NVD / NIST",
-   "pays": "US",
-   "langue": "en",
-   "date": "2026-12-11T13:17:49.793000+00:00",
-   "theme": "vulnerabilites",
-   "themes": [
-    "vulnerabilites"
-   ],
-   "niveau": "critique",
-   "cve": "CVE-2026-141082",
-   "cvss": 9.8,
    "gravite": "CRITICAL",
    "kev": false,
    "produits": []
